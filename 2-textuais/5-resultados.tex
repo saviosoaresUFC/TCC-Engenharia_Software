@@ -1,8 +1,386 @@
 \chapter{Resultados}
 \label{chap:resultados}
 
-\section{Resultados do Experimento A}
-\label{sec:resultados-do-experimento-a}
+\revatual{Este capítulo apresenta os resultados obtidos nas três etapas empíricas previstas na Metodologia, respondendo sequencialmente ao primeiro, ao segundo e ao terceiro objetivos específicos da monografia. Na Seção \ref{sec:analise-documental-ppc}, expõe-se a análise documental dos Projetos Pedagógicos do Curso de Engenharia de Software (matrizes de 2019 a 2023 e de 2023/2024). Na Seção \ref{sec:resultados-docentes}, examinam-se qualitativamente as percepções dos seis docentes entrevistados, tanto nos eixos transversais quanto de maneira isolada para cada projeto. Na Seção \ref{sec:resultados-estudantes}, apresentam-se os indicadores estatísticos, a estratificação por PIES e a categorização temática das respostas dos 40 estudantes que vivenciaram as disciplinas.}
 
-\section{Resultados do Experimento B}
-\label{sec:resultados-do-experimento-b}
+\section{\revatual{Análise Documental dos Projetos Pedagógicos do Curso (PPCs 2019 e 2023/2024)}}\label{sec:analise-documental-ppc}
+
+\begin{revisaoatual}
+O curso de Bacharelado em Engenharia de Software da UFC, Campus de Quixadá, tem como finalidade formar profissionais aptos a especificar, projetar, desenvolver, verificar, implantar e manter sistemas de software, articulando fundamentos de Computação com práticas de engenharia e gestão \cite{ufc2019ppc, ufc2023ppc}. No período investigado, convivem no campus duas estruturas curriculares que abrangem o corpo discente participante deste estudo: o PPC vigente para os estudantes ingressantes entre 2019 e 2023 \cite{ufc2019ppc} e a atualização curricular implantada para os ingressantes a partir de 2023/2024 \cite{ufc2023ppc}. Em ambas as matrizes, os Projetos Integrados em Engenharia de Software (PIES 1, PIES 2 e PIES 3) figuram como componentes obrigatórios de 32 horas semestrais (dois créditos cada), vinculados à curricularização da extensão e concebidos como eixo integrador entre os saberes teóricos e o desenvolvimento colaborativo de soluções reais para demandas externas.
+
+O exame integral das diretrizes pedagógicas e normativas do PPC \cite{ufc2019ppc} revelou quatro aspectos institucionais decisivos para compreender o funcionamento prático dos PIES e explicar parte dos problemas relatados posteriormente por docentes e discentes:
+\begin{enumerate}
+	\item Previsão formal de coordenação conjunta e bancas integradas: na seção normativa dedicada aos projetos integradores, o PPC estabelece que os professores das disciplinas paralelas do semestre devem participar conjuntamente da definição do que se espera dos trabalhos, cabendo aos grupos desenvolverem um projeto integrado sob supervisão e coordenação compartilhada desses docentes \cite{ufc2019ppc}. De modo complementar, a seção de procedimentos de avaliação do curso prevê expressamente a realização de apresentações em bancas compostas pelos professores das disciplinas que contribuíram diretamente para o projeto. Constata-se, porém, uma lacuna operacional no texto: embora o documento atribua essa corresponsabilidade coletiva, não designa formalmente quem lidera a convocação do alinhamento no início do semestre nem estabelece marcos unificados obrigatórios entre os componentes;
+	\item Política institucional de pré-requisitos mínimos: ao fundamentar a arquitetura da matriz curricular, o PPC adota explicitamente o princípio de estabelecer o mínimo possível de pré-requisitos para ampliar a flexibilidade de matrícula e reduzir retenções no fluxo do curso \cite{ufc2019ppc}. Como efeito colateral direto dessa diretriz, nenhum dos três PIES exige pré-requisitos formais na matriz (nem mesmo o PIES anterior), o que permite que estudantes cursem o PIES 3 sem terem concluído o PIES 1 ou se matriculem em mais de um PIES no mesmo período letivo, apoiando toda a articulação técnica imediata na figura de correquisitos concomitantes;
+	\item Planos de ensino e desdobramento de turmas práticas: o documento determina o cadastro obrigatório dos planos de ensino pelos docentes nos sistemas institucionais da universidade (SIPPA e SIGAA) no início de cada semestre letivo, mas não prevê vínculo sistêmico que compartilhe automaticamente os cronogramas entre disciplinas correquisito. Além disso, o PPC autoriza o desdobramento de turmas quando a natureza prática exigir acompanhamento constante das equipes, respaldo institucional utilizado atualmente pela coordenação do curso para dividir turmas numerosas de PIES;
+	\item Mudança na área de Desenvolvimento Web na atualização de 2023/2024: a comparação entre as duas matrizes evidencia uma alteração curricular com reflexo direto sobre o PIES 2. No currículo de 2019 \cite{ufc2019ppc}, ofertava-se no 5º semestre uma única disciplina obrigatória de Desenvolvimento de Software para Web (64 horas), cuja ementa cobria desde HTML, CSS e JavaScript no cliente até programação no lado do servidor, padrões MVC e DAO e uso de \textit{frameworks}. Já na atualização curricular de 2023/2024 \cite{ufc2023ppc}, esse conteúdo foi desmembrado em duas disciplinas: Desenvolvimento de Software para Web 1 (obrigatória e integrada ao PIES 2, concentrada nos fundamentos de \textit{front-end} com HTML, CSS e JavaScript básico) e Desenvolvimento de Software para Web 2 (voltada ao \textit{back-end} e a \textit{frameworks} modernos de mercado, alocada como optativa para o curso de Engenharia de Software).
+\end{enumerate}
+
+Analisando especificamente cada disciplina integradora no ementário oficial \cite{ufc2019ppc, ufc2023ppc}, observa-se a seguinte configuração curricular:
+
+Na primeira disciplina (PIES 1, 4º semestre), os estudantes planejam e constroem um software \textit{desktop} completo ao longo do semestre. Na matriz curricular, o PIES 1 não possui pré-requisitos e vincula-se oficialmente a dois correquisitos do 4º semestre: Projeto Detalhado de Software (PDS), que aborda coesão, acoplamento, tratamento de exceções, persistência e padrões de projeto (\textit{design patterns}), e Fundamentos de Bancos de Dados (FBD), dedicado à modelagem conceitual e relacional e à linguagem SQL em Sistemas Gerenciadores de Banco de Dados (SGBDs). A ementa de PIES 1 prevê ainda a interligação com conhecimentos prévios de Requisitos de Software e Análise e Projeto de Sistemas (ambas do 3º semestre) e com Gerência de Configuração (ofertada no 4º semestre sem vínculo formal de correquisito), incluindo testes unitários e prototipação de interfaces. Destaca-se na matriz a ausência de qualquer componente curricular dedicado à programação de interfaces gráficas para aplicações \textit{desktop}.
+
+Na segunda disciplina (PIES 2, 5º semestre), o escopo volta-se à construção de um sistema \textit{web} baseado na arquitetura \textit{Model-View-Controller} (MVC). O componente não exige pré-requisitos formais e possui como correquisitos oficiais Desenvolvimento de Software para Web (Web 1 na matriz atualizada) e Verificação e Validação (V\&V), que trabalha revisões, análise estática e testes unitários, funcionais e de integração. Sua ementa articula também conteúdos anteriores de Interação Humano-Computador (1º semestre) e Gerência de Configuração (4º semestre), mas especifica literalmente o desenvolvimento de um cliente \textit{web} baseado em JavaScript, sem menção aberta a bibliotecas e \textit{frameworks} contemporâneos. Observa-se que outras cadeiras do 5º semestre, como Empreendedorismo, não possuem vínculo curricular com o PIES 2.
+
+Na terceira disciplina (PIES 3, 6º semestre), os projetos concentram-se em aplicações para dispositivos móveis apoiadas em arquitetura orientada a serviços, integração contínua com análise estática e refatoração. Os correquisitos formais na matriz são Desenvolvimento de Software para Dispositivos Móveis e Qualidade de Software (voltada a normas ISO/IEC, modelos CMMI e MPS.BR e avaliação de processos). Adicionalmente, o texto da ementa de PIES 3 inclui de modo expresso a integração com Arquitetura de Software (obrigatória do 6º semestre). Embora Gerência de Projetos de Software também seja obrigatória no 6º semestre e aborde escopo, cronograma, riscos e métodos ágeis como Scrum \cite{sutherland2019scrum}, ela não consta como correquisito oficial nem na ementa do PIES 3, ao passo que componentes de aprofundamento em experiência do usuário (\textit{User Experience}) figuram na matriz apenas como optativos.
+\end{revisaoatual}
+
+O Quadro \ref{qua:organizacao-curricular-pies} consolida o modelo curricular identificado na análise documental das duas matrizes do curso.
+
+\begin{quadro}[!htb]
+	\centering
+	\Caption{\label{qua:organizacao-curricular-pies} Síntese documental da organização curricular dos PIES 1, 2 e 3 nos PPCs de Engenharia de Software da UFC, Campus Quixadá.}
+	\UFCqua{}{
+		\footnotesize
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|>{\raggedright\arraybackslash}p{1.8cm}|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{3.9cm}|>{\raggedright\arraybackslash}p{4.8cm}|}
+			\hline
+			\textbf{\revatual{Disciplina (Sem.)}} & \textbf{Escopo técnico na ementa} & \textbf{Correquisitos oficiais na matriz} & \textbf{\revatual{Demais vínculos na ementa e observações entre os PPCs (2019 e 2023/2024)}} \\
+			\hline
+			\textbf{PIES 1 (4º sem.)} & Software \textit{desktop}, testes unitários e prototipação de interface. & Projeto Detalhado de Software (PDS); Fundamentos de Bancos de Dados (FBD). & \revatual{Articula Requisitos e Análise e Projeto (3º sem.) e Gerência de Configuração (4º sem.). Sem pré-requisitos e sem cadeira de interface gráfica \textit{desktop}.} \\
+			\hline
+			\textbf{PIES 2 (5º sem.)} & Software \textit{web}, padrão MVC e cliente \textit{web} em JavaScript. & Desenvolvimento de Software para Web \revatual{(Web 1 em 2023/2024)}; Verificação e Validação (V\&V). & \revatual{Articula IHC (1º sem.) e GC (4º sem.). Na matriz 2023/2024, \textit{back-end} e \textit{frameworks} migraram para Web 2 (optativa em ES).} \\
+			\hline
+			\textbf{PIES 3 (6º sem.)} & Aplicações móveis, serviços, integração contínua e refatoração. & Desenvolvimento para Dispositivos Móveis; Qualidade de Software. & \revatual{Ementa inclui Arquitetura de Software (6º sem.); Gerência de Projetos (6º sem.) apoia na prática. Sem trava que exija PIES 1 e 2 prévios.} \\
+			\hline
+		\end{tabular}
+	}{
+		\Fonte{\revatual{Elaborado pelo autor com base nos PPCs do curso \cite{ufc2019ppc, ufc2023ppc}.}}
+	}
+\end{quadro}
+
+\section{Percepções dos Docentes sobre a Integração Curricular nos PIES}\label{sec:resultados-docentes}
+
+Nesta seção são analisadas qualitativamente as entrevistas semiestruturadas realizadas com os seis professores do curso (Docente 1 a Docente 6). Seguindo a orientação da Análise de Conteúdo \cite{bardin2016analise}, prioriza-se o exame interpretativo do sentido das práticas, das tensões curriculares e das diferenças pedagógicas entre ofertas, ilustrados por trechos representativos das falas originais.
+
+\subsection{Papel Formativo e Governança da Articulação Docente}\label{subsec:docentes-papel-formativo}
+
+Há convergência substantiva nas entrevistas quanto à vocação formativa dos PIES como espaço de transição entre o estudo teórico compartimentado e a prática profissional de Engenharia de Software. Mais do que produzir código isolado, os docentes compreendem os projetos integrados como a oportunidade de vivenciar o ciclo completo de desenvolvimento junto a demandas reais da comunidade, exercitando comunicação, negociação de escopo e trabalho colaborativo. O Docente 1 sintetiza a lógica pedagógica original que motivou a criação desse eixo integrador na matriz:
+
+\begin{citacao}
+\revatual{\enquote{Imagina no quarto semestre se não existisse Projeto Integrado 1: vocês teriam PDS, onde fariam um projeto, e teriam Banco de Dados, onde fariam outro projeto separado, o que aumentaria a carga de trabalho. [...] O projeto integrado surge muito nesse propósito: ao invés de dividir esforços, vamos juntar num projeto só, coloca-se um professor para acompanhar esse projeto e ele passa a ser compartilhado entre as outras disciplinas} (Docente 1).}
+\end{citacao}
+
+Complementando essa dimensão integradora, o Docente 2 enfatiza que o caráter extensionista dos PIES obriga as equipes a traduzirem demandas de clientes externos (de áreas como saúde, nutrição, química e esportes) em produtos mínimos viáveis (\textit{MVPs}) funcionais, desenvolvendo fortemente comunicação, trabalho em equipe e gestão de tempo. Na mesma direção, o Docente 5 observa que a continuidade de um projeto robusto ao longo de todo o semestre proporciona um amadurecimento profissional visivelmente superior ao de trabalhos finais convencionais, preparando o estudante para o estágio supervisionado, enquanto o Docente 6 destaca a reflexão crítica sobre o próprio processo de engenharia e o entendimento das necessidades e riscos do cliente.
+
+Contudo, ao confrontar esse propósito formativo com a governança cotidiana entre os professores do semestre, os relatos evidenciam que a supervisão conjunta prevista no texto do PPC raramente se concretiza de maneira institucionalizada. O Docente 2 classifica a articulação entre docentes como o elo mais frágil atual da proposta:
+
+\begin{citacao}
+\revatual{\enquote{A articulação não necessariamente é um dos nossos pontos fortes; na verdade, eu acho que é um dos pontos mais fracos que existe. Porque, como cada professor tem sua metodologia e tem o seu processo, acaba que às vezes não se casam as entregas de projeto com o que o professor está lecionando ou pretendendo receber como trabalho da disciplina} (Docente 2).}
+\end{citacao}
+
+As entrevistas revelam três fatores estruturais que explicam por que essa articulação falha mesmo estando mencionada no PPC. O primeiro fator é a ausência de um responsável formal pela condução do rito de alinhamento, conforme critica o Docente 4:
+
+\begin{citacao}
+\revatual{\enquote{Quando a pessoa assume uma disciplina dessas, ela precisa ver as entregas conjuntas, e é responsabilidade desse professor de Projeto Integrado integrar as outras disciplinas, não são as disciplinas que têm que se integrar sozinhas. [...] Mas em ES fica cada um por si, o professor fica só com dois créditos e acaba não tendo esse trabalho de juntar} (Docente 4).}
+\end{citacao}
+
+\revatual{Cabe esclarecer também a nuance relatada pelo Docente 3 ao lecionar o PIES 2 pela primeira vez: embora os estudantes tenham aproveitado o mesmo tema de projeto oriundo de levantamentos anteriores de requisitos e aplicado os conhecimentos aprendidos em Desenvolvimento Web, não houve integração formal entre os docentes do semestre no sentido de planejamento conjunto prévio ou compartilhamento de avaliações entre as disciplinas, circunstância que o entrevistado associou à rotatividade semestral entre mais de 60 professores do campus e à sua alocação recente na cadeira.}
+
+O segundo fator estrutural diz respeito à complexidade logística de turmas heterogêneas em apenas dois créditos semanais, conforme detalhado pelo Docente 6. Ao relatar sua primeira experiência na disciplina, o entrevistado recordou ter tentado alinhar entregas com colegas, mas esbarrou em múltiplos fluxos curriculares dentro da mesma sala: estudantes que já haviam cumprido o correquisito em semestres anteriores, grupos divididos entre diferentes professores em turmas paralelas da disciplina correlata e restrições tecnológicas distintas. \revatual{Naquela oferta anterior, esse quadro foi agravado pelo fato de se tratar de uma turma única com mais de 40 matriculados; embora atualmente a coordenação do curso já realize a divisão das turmas de PIES quando há elevado número de alunos, persistem o limite de apenas dois créditos semanais de aula e o espalhamento dos integrantes das equipes em turmas distintas dos correquisitos. Tanto é assim que, em uma segunda oferta com turma menor, o Docente 6 conseguiu manter diálogo contínuo com o professor parceiro e unificar a entrega final.}
+
+Como consequência dessa ausência de coordenação sistemática, emerge o terceiro fator, identificado pelo Docente 5: mesmo quando há contato inicial pontual entre professores (como o alinhamento bem-sucedido que realizou com o docente de Dispositivos Móveis no PIES 3, chegando a gerar artigos publicados), na rotina semanal os próprios discentes assumem informalmente o encargo de mediar os cronogramas:
+
+\begin{citacao}
+\revatual{\enquote{No decorrer do semestre, quem vai canalizando essa comunicação do que está acontecendo em paralelo são os próprios alunos, que trazem: \enquote*{professor, esse componente aqui a gente não utilizou ainda, então não dá para fazer esse requisito}. Os próprios alunos funcionam como uma ponte entre os dois professores} (Docente 5).}
+\end{citacao}
+
+\subsection{\revatual{Análise Isolada das Percepções Docentes por Disciplina: PIES 1, PIES 2 e PIES 3}}\label{subsec:docentes-por-pies}
+
+\begin{revisaoatual}
+A análise separada de cada projeto integrado permitiu identificar que os gargalos de integração curricular assumem naturezas distintas conforme a etapa do curso.
+
+No PIES 1 (4º semestre), examinado a partir das vivências dos Docentes 1, 2 e 4, concentraram-se os problemas mais agudos de preparação técnica inicial e de assincronia com correquisitos. Por um lado, os professores reconhecem que os alunos chegam aptos a exercitar levantamento de requisitos, prototipação de telas (herdada de IHC) e diagramas de casos de uso e de classes (vistos em Análise e Projeto de Sistemas). Por outro lado, ocorrem dois choques simultâneos. O primeiro é o descompasso temporal com Projeto Detalhado de Software (PDS): princípios SOLID e padrões de projeto GoF só são consolidados na reta final do semestre, quando a base de código do PIES 1 já está extensa. O segundo choque decorre da exigência de construir um sistema \textit{desktop} sem nenhuma disciplina no currículo que ensine interfaces gráficas \textit{desktop}, gerando distorções diretas entre os componentes do semestre, como relatou o Docente 4:
+\end{revisaoatual}
+
+\begin{citacao}
+\revatual{\enquote{O problema quando eu ministrei é que o pessoal não sabia desenvolver um produto para \textit{desktop}. Eles desenvolviam \textit{web} e faziam engenharia reversa para gerar um \textit{desktop}; metade desenvolvia no \textit{framework} Electron usando TypeScript e JavaScript. [...] Aí, quando ia para a disciplina de PDS, como é que o aluno ia identificar os padrões de projeto em Java se não tinha desenvolvido o sistema em Java?} (Docente 4).}
+\end{citacao}
+
+\begin{revisaoatual}
+No PIES 2 (5º semestre), analisado pelos Docentes 2, 3, 4, 5 e 6, observa-se maior maturidade dos grupos quanto à modelagem de banco de dados e à organização básica de requisitos, o que levou os Docentes 3 e 5 a relatarem menor índice de travamento estrutural em comparação ao primeiro projeto. Todavia, os Docentes 2 e 4 evidenciaram um gargalo curricular específico acentuado pela atualização de 2023/2024: como o PIES 2 possui carga extensionista com clientes externos reais, as equipes precisam entregar um sistema \textit{web} completo em produção (\textit{front-end}, \textit{back-end} e persistência), mas cursam em paralelo apenas Desenvolvimento de Software para Web 1, focada na base de HTML, CSS e JavaScript, enquanto \textit{frameworks} modernos e construção de \textit{back-end} ficaram restritos a Web 2 (optativa na matriz de ES):
+\end{revisaoatual}
+
+\begin{citacao}
+\revatual{\enquote{Dentro de ES dividiram Web 1 e Web 2. Em Web 1 é mais HTML, CSS e JavaScript, algo mais introdutório, só que é essa disciplina que faz integração com o PIES 2. [...] Como os projetos integrados têm carga de extensão e cliente externo real, eu preciso entregar um produto funcional, nem que seja um MVP. O interessante seria o PIES 2 estar integrado com Web 2, e não apenas com Web 1} (Docente 2).}
+\end{citacao}
+
+\begin{revisaoatual}
+Adicionalmente, o Docente 4 criticou o engessamento da ementa do PIES 2 ao citar nominalmente JavaScript, relatando que, na prática, precisou flexibilizar o uso de \textit{frameworks} modernos (como Vue.js, React e Next.js) e hospedagem em nuvem, mas ainda observou forte dificuldade das equipes na integração entre \textit{front-end} e \textit{back-end}.
+
+Já no PIES 3 (6º semestre), investigado junto aos Docentes 1, 2, 5 e 6, os alunos apresentam maior bagagem de programação (muitos já inseridos em estágios ou bolsas), deslocando o foco das tensões para o alinhamento metodológico e arquitetural entre as disciplinas do 6º semestre e para a gestão de escopo com clientes. O Docente 2 relatou incompatibilidade temporal ao cobrar a documentação arquitetural no primeiro mês do PIES 3 enquanto a disciplina de Arquitetura de Software ainda apresentava conceitos introdutórios, além de divergência metodológica quando a disciplina de Dispositivos Móveis exigia o \textit{back-end} pronto antes do aplicativo, em oposição às entregas incrementais por \textit{sprints} do PIES 3. O Docente 6 corroborou esse diagnóstico ao apontar que muitas equipes especificam logo no início funcionalidades móveis que só serão ensinadas no fim do semestre em Mobile ou que extrapolam o escopo daquela cadeira. Em contrapartida, a experiência relatada pelo Docente 5 demonstrou como o desenho didático pode mitigar esses conflitos no PIES 3: ao combinar com o docente de Arquitetura a adoção do padrão \textit{Model-View-ViewModel} (MVVM), mais aderente ao contexto móvel do que microsserviços complexos, e ao orientar as primeiras \textit{sprints} apenas com componentes iniciais já estudados em Mobile, o projeto transcorreu com alto desempenho, restando como principal contratempo a demora de parceiros externos (como uma liga acadêmica de cardiologia) na entrega de conteúdos específicos no fim do semestre.
+\end{revisaoatual}
+
+\subsection{Acompanhamento Pedagógico, Inteligência Artificial, Avaliação e Retrabalho}\label{subsec:docentes-acompanhamento}
+
+No acompanhamento das turmas, nenhum dos seis entrevistados utiliza provas teóricas tradicionais, mas suas estratégias dividem-se entre ciclos iterativos semanais inspirados no Scrum (Docentes 1, 2, 3, 5 e 6) e entregas sequenciais estruturadas em repositório GitHub, protótipos no Figma, testes automatizados e \textit{deploy} (Docente 4). Mais importante do que o artefato final isolado, os Docentes 1, 2, 5 e 6 convergem na necessidade de avaliar o processo decisório e a argumentação técnica dos alunos. Como resume o Docente 6:
+
+\begin{citacao}
+\revatual{\enquote{A entrega do software é uma evidência importante, mas não considero suficiente para avaliar a aprendizagem. Procuro observar principalmente se os estudantes conseguem explicar e justificar suas decisões, a organização do projeto, os canais de comunicação utilizados, as interações com o cliente e o conhecimento das necessidades do projeto e dos riscos} (Docente 6).}
+\end{citacao}
+
+Para enfrentar a participação desigual dentro dos grupos e superar a dificuldade apontada pelo Docente 3 de mensurar quem efetivamente codificou em equipe, o Docente 5 destacou a eficácia da avaliação 360 graus, na qual cada integrante avalia criteriosamente a contribuição dos próprios pares a cada ciclo. Já o Docente 3 chamou atenção para uma barreira cultural discente na ABP: estudantes habituados apenas a aulas expositivas por vezes interpretam equivocadamente as semanas reservadas ao desenvolvimento autônomo orientado como ausência de aula.
+
+Outro achado qualitativo relevante reside na percepção docente sobre o impacto recente dos Grandes Modelos de Linguagem (LLMs). Enquanto o Docente 4 lecionou antes da popularização da IA generativa no campus, os demais vivenciaram diretamente essa transição: o Docente 3 levantou a hipótese de que a redução de travamentos de código observada recentemente decorre do auxílio pesado de IA; o Docente 1 alertou que reuniões semanais de acompanhamento tornaram-se indispensáveis justamente para impedir que equipes gerem todo o sistema por IA na véspera da entrega final; e o Docente 5 defendeu enfrentar o tema com método pedagógico estruturado, relatando a adoção experimental do desenvolvimento guiado por especificações (\textit{Spec-Driven Software Development}):
+
+\begin{citacao}
+\revatual{\enquote{O uso de LLMs pode ser um grande trunfo para o aluno ou pode ser um grande vilão. [...] Não tem como fugir e não podemos impedir que o aluno use, porque a realidade das empresas também é essa. Então dividimos em três \textit{sprints} de código e especificamos como usar LLMs em cada uma, alinhado a \textit{Spec-Driven Software Development}, em que eles precisavam especificar antes e ainda colocar a mão no código para ajustar o que a ferramenta não atendia} (Docente 5).}
+\end{citacao}
+
+Quanto ao retrabalho, a análise qualitativa das falas permitiu superar uma visão puramente negativa do fenômeno. Os Docentes 1 e 6 enfatizaram que é preciso distinguir o retrabalho disfuncional, gerado por pressa em codificar sem planejar, falhas de comunicação entre disciplinas ou improvisação tecnológica (como o uso de Electron no PIES 1 relatado pelo Docente 4), da refatoração formativa inerente ao amadurecimento técnico do estudante ao longo do semestre:
+
+\begin{citacao}
+\revatual{\enquote{O desenvolvedor de hoje não é o mesmo depois de dois meses a mais de experiência, caso ele continue praticando. É importante diferenciar aqui o retrabalho decorrente de problemas de planejamento daquele que faz parte do processo natural de aprendizagem. Revisar uma arquitetura ou refatorar um código após compreender melhor determinados conceitos também pode ser uma experiência formativa importante} (Docente 6).}
+\end{citacao}
+
+Por fim, quanto às melhorias propostas pelo corpo docente, emergiram recomendações convergentes em três frentes: (i) na matriz e nas ementas, converter conteúdos estruturantes em pré-requisitos (Docentes 1 e 6), criar travas sequenciais entre os PIES e antecipar noções de gerência (Docente 2), migrar o PIES 1 de \textit{desktop} para \textit{web} (Docentes 1 e 4) e redigir ementas genéricas sem amarras tecnológicas para durarem ao menos dez anos (Docente 4); (ii) na governança docente, atribuir formalmente ao professor de PIES a unificação inicial do cronograma com acompanhamento ativo da coordenação por cerca de três anos até consolidar a cultura (Docente 4), definir marcos comuns (\textit{milestones}) entre as disciplinas (Docente 6), compartilhar automaticamente planos de ensino no SIGAA (Docente 5) e observar boas práticas dos projetos integrados do curso de Design Digital do campus (Docente 4); e (iii) na condução pedagógica, combinar escalonamento de \textit{sprints}, avaliação 360 graus, conscientização sobre autonomia discente (Docente 3) e diretrizes de \textit{Spec-Driven Development} para o uso responsável de IA (Docente 5). O Quadro \ref{qua:sintese-entrevistas-docentes} sintetiza as percepções dos seis docentes.
+
+\begin{quadro}[!htb]
+	\centering
+	\Caption{\label{qua:sintese-entrevistas-docentes} Síntese qualitativa das percepções dos seis docentes entrevistados sobre os PIES.}
+	\UFCqua{}{
+		\footnotesize
+		\renewcommand{\arraystretch}{1.2}
+		\begin{tabular}{|>{\raggedright\arraybackslash}p{2.1cm}|>{\raggedright\arraybackslash}p{3.9cm}|>{\raggedright\arraybackslash}p{3.9cm}|>{\raggedright\arraybackslash}p{3.9cm}|}
+			\hline
+			\textbf{Docente (PIES)} & \textbf{Integração e ritmo teoria-prática} & \textbf{Acompanhamento, IA e retrabalho} & \textbf{Principais propostas de melhoria} \\
+			\hline
+			\textbf{Docente 1} \newline (PIES 1 e 3) & PIES une esforços do semestre. Em PIES 1, padrões SOLID/GoF vistos no fim de PDS geram refatoração; falta cadeira de interface \textit{desktop}. & Reuniões semanais de processo evitam sistema gerado por IA na última semana; refatorar após PDS gera aprendizado do \enquote{antes e depois}. & Converter bases críticas em pré-requisitos; substituir exigência \textit{desktop} no PIES 1 por \textit{web} ou \textit{mobile}. \\
+			\hline
+			\textbf{Docente 2} \newline (PIES 1, 2 e 3) & Articulação docente é o elo mais fraco. Web 1 superficial frente ao MVP real do PIES 2 (Web 2 é optativa); choque com Arquitetura e Mobile no PIES 3. & Avalia software incremental, justificativa crítica e papéis (PO, QA); desalinhamento entre cadeiras e quebra de grupos geram desgaste. & Planejamento conjunto metodológico; integrar PIES 2 com escopo de Web 2; travar matrícula simultânea em PIES 1 e 3. \\
+			\hline
+			\textbf{Docente 3} \newline (PIES 2) & Alunos aproveitaram tema prévio de requisitos e base de Web, mas sem nota conjunta nem reunião docente (+60 professores e rotatividade). & Atua como PO no Scrum com foco em requisitos e entregas; pouco retrabalho no PIES 2; observa forte uso de IA no código entregue. & Padrão mínimo de atividades integradas; regulamentar uso de IA; orientar alunos sobre autonomia prática nos PIES. \\
+			\hline
+			\textbf{Docente 4} \newline (PIES 1 e 2) & Sem cobrança formal, cada docente atua isolado. Grupos sem base \textit{desktop} usavam Electron no PIES 1, conflitando com padrões Java em PDS. & Entregas estruturadas (GitHub, Figma, Jest e \textit{deploy}); lecionou antes da difusão de LLMs; dificuldade de integrar \textit{front-end} e \textit{back-end}. & Docente de PIES responsável por unir entregas com cobrança da coordenação por $\sim$3 anos; ementas genéricas para 10 anos; olhar Design. \\
+			\hline
+			\textbf{Docente 5} \newline (PIES 2 e 3) & Prepara para o estágio. Alinhou Mobile e MVVM no PIES 3, mas alunos atuam como ponte semanal. Priorizar componentes iniciais reduziu atritos. & Acompanhamento semanal (2 créditos), inspeção de código e avaliação 360 graus; atrasos por indisponibilidade de clientes externos. & Contato inicial rápido entre docentes; compartilhamento automático de planos no SIGAA; \textit{Spec-Driven Development} para LLMs. \\
+			\hline
+			\textbf{Docente 6} \newline (PIES 2 e 3) & Dispersão dos alunos em turmas distintas de correquisitos e apenas 2 créditos dificultam alinhar \revatual{(turmas +40 antes; hoje coordenação divide)}. & Avalia justificativas, comunicação, cliente e riscos além do código. Distingue falta de planejamento da refatoração natural do aprendizado. & Planejamento sistemático com marcos comuns (\textit{milestones}) e entregas integradas; tornar bases essenciais pré-requisitos. \\
+			\hline
+		\end{tabular}
+	}{
+		\Fonte{Elaborado pelo autor com base nas entrevistas realizadas (2026).}
+	}
+\end{quadro}
+
+\section{Percepções dos Estudantes sobre a Integração Curricular nos PIES}\label{sec:resultados-estudantes}
+
+\revatual{Nesta seção apresentam-se os resultados do questionário respondido pelos $N = 40$ estudantes válidos do curso de Engenharia de Software da UFC, Campus de Quixadá, todos com concordância registrada no TCLE e experiência efetiva em ao menos uma disciplina de Projeto Integrado (\texttt{E1} a \texttt{E40}).}
+
+\subsection{Perfil Acadêmico dos Respondentes}\label{subsec:perfil-estudantes}
+
+A Tabela \ref{tab:perfil-estudantes} apresenta a caracterização acadêmica dos 40 estudantes participantes quanto ao semestre em curso, às disciplinas de PIES cursadas (ou em andamento) e ao ano de ingresso apurado na rodada complementar do instrumento.
+
+\begin{table}[!htb]
+	\centering
+	\Caption{\label{tab:perfil-estudantes} \revatual{Perfil acadêmico dos estudantes participantes da pesquisa ($N = 40$).}}
+	\UFCtab{}{
+		\small
+		\begin{tabular}{p{8.2cm}cc}
+			\toprule
+			\textbf{Variável / Categoria} & \textbf{Frequência ($n$)} & \textbf{Percentual (\%)} \\
+			\midrule \midrule
+			\textbf{Semestre atual no curso ($N = 40$)} & & \\
+			\hspace{0.4cm} \revatual{4º Semestre} & \revatual{10} & \revatual{25,0\%} \\
+			\hspace{0.4cm} \revatual{5º Semestre} & \revatual{4} & \revatual{10,0\%} \\
+			\hspace{0.4cm} \revatual{6º Semestre} & \revatual{11} & \revatual{27,5\%} \\
+			\hspace{0.4cm} \revatual{7º Semestre} & \revatual{7} & \revatual{17,5\%} \\
+			\hspace{0.4cm} \revatual{8º Semestre} & \revatual{8} & \revatual{20,0\%} \\
+			\midrule
+			\textbf{\revatual{Disciplinas de PIES cursadas ou em curso ($N = 40$)}} & & \\
+			\hspace{0.4cm} \revatual{Cursou PIES 1, PIES 2 e PIES 3} & \revatual{24} & \revatual{60,0\%} \\
+			\hspace{0.4cm} \revatual{Cursou apenas PIES 1} & \revatual{12} & \revatual{30,0\%} \\
+			\hspace{0.4cm} \revatual{Cursou PIES 1 e PIES 2} & \revatual{2} & \revatual{5,0\%} \\
+			\hspace{0.4cm} \revatual{Cursou apenas PIES 3} & \revatual{2} & \revatual{5,0\%} \\
+			\midrule
+			\textbf{\revatual{Ano de ingresso registrado no bloco complementar ($n = 16$)}} & & \\
+			\hspace{0.4cm} \revatual{Ingressou em 2023 (transição entre matrizes)} & \revatual{4} & \revatual{25,0\%} \\
+			\hspace{0.4cm} \revatual{Ingressou em 2024 ou posterior (matriz 2023/2024)} & \revatual{12} & \revatual{75,0\%} \\
+			\midrule
+			\textbf{\revatual{Total da amostra válida}} & \textbf{\revatual{40}} & \textbf{\revatual{100,0\%}} \\
+			\bottomrule
+		\end{tabular}
+	}{
+		\Fonte{Dados da pesquisa (2026).}
+	}
+\end{table}
+
+\revatual{Conforme evidencia a Tabela \ref{tab:perfil-estudantes}, a totalidade dos 40 participantes encontra-se matriculada entre o 4º e o 8º semestre do curso, sendo que $65,0\%$ ($n = 26$) já estão do 6º ao 8º semestre. Destaca-se que exatamente $60,0\%$ da amostra ($n = 24$) vivenciaram as três disciplinas da sequência (PIES 1, PIES 2 e PIES 3), enquanto $30,0\%$ ($n = 12$) cursaram apenas o PIES 1, $5,0\%$ ($n = 2$) cursaram PIES 1 e PIES 2 e outros $5,0\%$ ($n = 2$) cursaram exclusivamente o PIES 3 sem terem passado pelo PIES 1 ou pelo PIES 2. Esse último dado comprova empiricamente o efeito da ausência de pré-requisitos sequenciais identificada na análise documental do PPC e alertada pelo Docente 2. Quanto ao vínculo curricular, o registro explícito de ingresso no bloco complementar ($n = 16$) somado à distribuição de estudantes de 7º e 8º semestres na primeira rodada assegura que a amostra contempla tanto discentes formados sob o PPC de 2019 quanto ingressantes da matriz atualizada de 2023/2024.}
+
+\subsection{Análise Quantitativa Global e Estratificada por PIES}\label{subsec:analise-quantitativa-estudantes}
+
+A Tabela \ref{tab:likert-estudantes} apresenta a distribuição completa das respostas dos 40 estudantes aos oito itens centrais em Escala Likert de 1 a 5 (na qual 1 representa \textit{Discordo totalmente} e 5 representa \textit{Concordo totalmente}), indicando a frequência em cada ponto, o percentual de concordância (soma das notas 4 e 5) e a média aritmética.
+
+\begin{table}[!htb]
+	\centering
+	\Caption{\label{tab:likert-estudantes} \revatual{Distribuição das respostas dos estudantes aos itens em Escala Likert de 1 a 5 ($N = 40$).}}
+	\UFCtab{}{
+		\footnotesize
+		\begin{tabular}{p{7.1cm}cccccccc}
+			\toprule
+			\textbf{Afirmação investigada} & \textbf{$n$} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{\% Conc. (4+5)} & \textbf{Média} \\
+			\midrule \midrule
+			\textbf{Bloco A: Ensino em disciplinas isoladas} & & & & & & & & \\
+			A1. Tenho dificuldade em perceber como os conteúdos de diferentes disciplinas se relacionam entre si. & \revatual{40} & \revatual{9} & \revatual{10} & \revatual{6} & \revatual{8} & \revatual{7} & \revatual{37,5\%} & \revatual{2,85} \\
+			A2. Conteúdos de disciplinas anteriores nem sempre são retomados ou aplicados em disciplinas seguintes. & \revatual{40} & \revatual{5} & \revatual{10} & \revatual{6} & \revatual{11} & \revatual{8} & \revatual{47,5\%} & \revatual{3,18} \\
+			A3. Tenho dificuldade em identificar a aplicação prática de conteúdos quando eles são apresentados de forma isolada. & \revatual{40} & \revatual{2} & \revatual{6} & \revatual{3} & \revatual{15} & \revatual{14} & \revatual{72,5\%} & \revatual{3,83} \\
+			\midrule
+			\textbf{Bloco B: Experiência e integração nos PIES} & & & & & & & & \\
+			B1. No PIES, consegui identificar como conhecimentos de diferentes disciplinas se relacionam na construção do sistema. & 40 & 1 & 0 & 4 & 14 & 21 & 87,5\% & 4,35 \\
+			B2. Os conteúdos das disciplinas ligadas ao PIES foram ensinados em um momento adequado para eu aplicá-los no projeto. & 40 & 5 & 4 & 4 & 12 & 15 & 67,5\% & 3,70 \\
+			B3. Durante o projeto, precisei usar conhecimentos que eu ainda não tinha estudado ou não me sentia preparado para aplicar. & 40 & 1 & 0 & 5 & 6 & 28 & 85,0\% & 4,50 \\
+			B4. Percebi alinhamento entre o que era pedido no PIES e as atividades das disciplinas relacionadas. & 40 & 3 & 3 & 9 & 11 & 14 & 62,5\% & 3,75 \\
+			B5. Em comparação com disciplinas isoladas, percebo que minha aprendizagem no PIES foi mais significativa. & 40 & 0 & 1 & 5 & 12 & 22 & 85,0\% & 4,38 \\
+			\bottomrule
+		\end{tabular}
+	}{
+		\Fonte{Dados da pesquisa (2026).}
+	}
+\end{table}
+
+\revatual{Os resultados do Bloco A na Tabela \ref{tab:likert-estudantes} confirmam empiricamente os limites da fragmentação disciplinar apontados pela literatura \cite{oliveira2012interdisciplinaridade, ribeiro2025interdisciplinaridade}. Embora apenas $37,5\%$ dos estudantes afirmem ter dificuldade conceitual para perceber que conteúdos de disciplinas distintas se relacionam (item A1, média $2,85$), $72,5\%$ (29 de 40 respondentes, média $3,83$) relatam dificuldade concreta para enxergar a aplicação prática dos conteúdos quando apresentados de maneira isolada (item A3), e $47,5\%$ apontam descontinuidade na retomada de assuntos anteriores (item A2, média $3,18$).}
+
+\revatual{Ao analisar o Bloco B, sobressai primeiramente um achado central: mesmo diante das dificuldades operacionais vivenciadas, os estudantes avaliam de forma amplamente positiva o papel formativo dos PIES. Expressivos $87,5\%$ (35 de 40 alunos, média $4,35$) concordam que conseguiram compreender na prática como os saberes de diferentes disciplinas se articulam na construção do software (item B1), e $85,0\%$ (34 de 40 alunos, média $4,38$, sem nenhum registro de discordância total) consideram que sua aprendizagem nos PIES foi mais significativa do que em componentes isolados (item B5). Esse reconhecimento é corroborado no bloco complementar ($n = 16$, respondentes \texttt{E25} a \texttt{E40}), no qual $100,0\%$ concordaram que construir um sistema do início ao fim ajudou a consolidar conteúdos antes conhecidos apenas na teoria (média $4,88$), $93,8\%$ valorizaram as entregas parciais e os \textit{feedbacks} docentes na revisão do trabalho (média $4,75$), $93,8\%$ destacaram o ganho de envolvimento trazido pela autonomia (média $4,50$) e $75,0\%$ apontaram a importância da troca técnica entre colegas de equipe (média $4,25$).}
+
+Em contrapartida, os itens B2, B3 e B4 dimensionam quantitativamente o descompasso temporal dos correquisitos. A concordância recua para $67,5\%$ quanto à adequação do momento em que os conteúdos foram ensinados (item B2, média $3,70$, com nove discordâncias) e para $62,5\%$ quanto ao alinhamento percebido entre as cobranças do PIES e das disciplinas correlatas (item B4, média $3,75$). O item B3 sintetiza a raiz dessa tensão: $85,0\%$ dos estudantes (34 de 40, sendo 28 com nota máxima 5; média $4,50$) afirmam ter precisado aplicar durante o projeto conhecimentos que ainda não haviam estudado em aula.
+
+\begin{revisaoatual}
+Para aprofundar essa leitura de maneira não apenas coletiva, realizou-se o recorte estratificado dos indicadores do Bloco B comparando os estudantes que vivenciaram apenas o PIES 1 ($n = 12$) com os veteranos que percorreram toda a trilha de PIES 1, PIES 2 e PIES 3 ($n = 24$). Nos dois grupos, o reconhecimento da conexão interdisciplinar (B1: $91,7\%$ no grupo PIES 1; $83,3\%$ no ciclo completo) e da aprendizagem significativa (B5: $83,3\%$ em ambos, subindo de média $4,08$ para $4,42$ no ciclo completo) manteve-se elevado, assim como a necessidade de utilizar conteúdos ainda não estudados (B3: $83,3\%$ em ambos os recortes, médias $4,50$ e $4,42$). Contudo, a percepção de alinhamento entre o PIES e as disciplinas paralelas (item B4) foi substancialmente menor entre os cursistas exclusivos do PIES 1 ($41,7\%$ de concordância, média $3,50$) do que entre os concluintes das três disciplinas ($70,8\%$, média $3,83$), ocorrendo o mesmo quanto ao momento adequado de ensino (B2: $58,3\%$ no PIES 1 contra $66,7\%$ no ciclo completo). Esses dados demonstram que o choque inicial de desarticulação é sentido de forma mais severa na entrada do PIES 1, enquanto nos projetos subsequentes a bagagem acumulada atenua parcialmente a percepção de desalinhamento, sem eliminar a cobrança precoce de conteúdos inéditos nos correquisitos de Web e Mobile.
+
+No bloco complementar ($n = 16$), as disciplinas apontadas como mais efetivamente utilizadas nos projetos foram Fundamentos de Bancos de Dados ($93,8\%$, $n = 15$) e Projeto Detalhado de Software ($75,0\%$, $n = 12$), seguidas por Desenvolvimento para Dispositivos Móveis ($56,3\%$, $n = 9$), Desenvolvimento para Web ($43,8\%$, $n = 7$), Verificação e Validação ($43,8\%$, $n = 7$) e Qualidade de Software ($31,3\%$, $n = 5$). Entre os focos de atuação técnica nos grupos, predominaram \textit{Full-Stack} ($56,3\%$), \textit{Front-end} ($43,8\%$), \textit{Mobile} ($43,8\%$), Banco de Dados ($31,3\%$) e Gestão/\textit{Scrum Master} ($31,3\%$). Quanto às maiores dificuldades de integração, lideraram \textit{aplicar conteúdos ainda não vistos} ($75,0\%$) e \textit{gestão do tempo e carga de trabalho} ($62,5\%$), seguidas por \textit{comunicação e divisão de tarefas} ($43,8\%$) e \textit{conectar banco de dados, back-end e front-end} ($37,5\%$). Já entre os motivos de retrabalho, destacaram-se \textit{mudança de requisitos} ($62,5\%$), \textit{decisões iniciais de arquitetura ou design} ($50,0\%$), \textit{falta de tempo ou organização da equipe} ($43,8\%$) e \textit{falta de conteúdo ainda não estudado} ($37,5\%$). Quando instados a apontar melhorias prioritárias, $87,5\%$ assinalaram \textit{reorganizar a ordem das disciplinas para que os conteúdos sejam vistos antes} e $81,3\%$ marcaram \textit{maior alinhamento e planejamento conjunto entre os professores}.
+\end{revisaoatual}
+
+Essa demanda por preparação prévia reflete-se diretamente na Tabela \ref{tab:momento-adequado-pies}, que consolida a posição dos 40 estudantes sobre o momento ideal para o início dos PIES na matriz.
+
+\begin{table}[!htb]
+	\centering
+	\Caption{\label{tab:momento-adequado-pies} Opinião dos estudantes sobre o momento mais adequado para iniciar os PIES ($N = 40$).}
+	\UFCtab{}{
+		\small
+		\begin{tabular}{p{9.2cm}cc}
+			\toprule
+			\textbf{Opção escolhida pelo estudante} & \textbf{Frequência ($n$)} & \textbf{Percentual (\%)} \\
+			\midrule \midrule
+			Após os alunos adquirirem conhecimentos básicos das disciplinas iniciais & 35 & 87,5\% \\
+			Desde os primeiros semestres do curso & 3 & 7,5\% \\
+			Apenas nos semestres finais do curso & 2 & 5,0\% \\
+			\midrule
+			\textbf{Total} & \textbf{40} & \textbf{100,0\%} \\
+			\bottomrule
+		\end{tabular}
+	}{
+		\Fonte{Dados da pesquisa (2026).}
+	}
+\end{table}
+
+Conforme mostra a Tabela \ref{tab:momento-adequado-pies}, $87,5\%$ dos respondentes (35 de 40) defendem que os Projetos Integrados se iniciem somente após a consolidação dos conhecimentos básicos iniciais, enquanto apenas $5,0\%$ postergariam a experiência para o final da graduação, confirmando que o alunado valoriza projetos distribuídos ao longo do curso, desde que precedidos dos pré-requisitos técnicos necessários.
+
+\subsection{Análise de Conteúdo das Respostas Abertas e Síntese por PIES}\label{subsec:analise-qualitativa-estudantes}
+
+Ao todo, 24 dos 40 estudantes redigiram relatos discursivos abertos detalhando as dificuldades vivenciadas em cada projeto e sugerindo mudanças curriculares e pedagógicas. Pela Análise de Conteúdo temática \cite{bardin2016analise}, os depoimentos foram estruturados em quatro categorias, apresentadas no Quadro \ref{qua:categorias-estudantes}.
+
+\begin{quadro}[!htb]
+	\centering
+	\Caption{\label{qua:categorias-estudantes} Categorias temáticas identificadas nas respostas abertas dos estudantes ($N = 40$).}
+	\UFCqua{}{
+		\footnotesize
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\raggedright\arraybackslash}p{6.2cm}|>{\raggedright\arraybackslash}p{4.1cm}|}
+			\hline
+			\textbf{Categoria temática} & \textbf{Síntese analítica dos relatos discentes} & \textbf{\revatual{Códigos dos respondentes}} \\
+			\hline
+			\textbf{1. Assincronia entre correquisitos e entregas de cada PIES} & Cobrança prática de modelagem física de banco de dados, padrões SOLID/GoF, JavaScript/\textit{web}, Mobile e \textit{Git} nos PIES antes de o conteúdo ser lecionado na disciplina paralela. & \revatual{\texttt{E8}, \texttt{E13}, \texttt{E19}, \texttt{E21}, \texttt{E25}, \texttt{E26}, \texttt{E27}, \texttt{E33}, \texttt{E34}} \\
+			\hline
+			\textbf{2. Lacuna de base tecnológica no PIES 1 e limitação em Web no PIES 2} & Salto abrupto de exercícios de terminal para aplicação \textit{desktop} completa no PIES 1 sem disciplina de suporte, somado à ausência de \textit{frameworks} em Web 1 no PIES 2. & \revatual{\texttt{E11}, \texttt{E14}, \texttt{E21}, \texttt{E22}, \texttt{E24}, \texttt{E26}, \texttt{E28}, \texttt{E37}, \texttt{E38}} \\
+			\hline
+			\textbf{3. Comunicação, escopo com clientes e assimetria na equipe} & Dificuldades de comunicação interna e alinhamento com clientes externos, sobrecarga concentrada em poucos membros e montagem tardia das partes (\enquote{quebra-cabeça}). & \revatual{\texttt{E4}, \texttt{E9}, \texttt{E10}, \texttt{E14}, \texttt{E15}, \texttt{E25}, \texttt{E30}, \texttt{E31}, \texttt{E34}, \texttt{E36}} \\
+			\hline
+			\textbf{4. Propostas discentes para a matriz, ementas e diálogo docente} & Converter correquisitos em pré-requisitos, ensinar \textit{Git}, FBD e Web previamente, migrar o PIES 1 para \textit{web} e alinhar as cobranças entre os professores do semestre. & \revatual{\texttt{E19}, \texttt{E25}, \texttt{E26}, \texttt{E27}, \texttt{E28}, \texttt{E31}, \texttt{E32}, \texttt{E33}, \texttt{E34}, \texttt{E35}, \texttt{E36}, \texttt{E37}, \texttt{E38}, \texttt{E39}, \texttt{E40}} \\
+			\hline
+		\end{tabular}
+	}{
+		\Fonte{Elaborado pelo autor com base nos dados da pesquisa (2026).}
+	}
+\end{quadro}
+
+Na Categoria 1 (Assincronia entre correquisitos e entregas de cada PIES), os depoimentos discentes detalham exatamente como o descompasso temporal se manifesta em cada uma das três disciplinas. Em relação ao PIES 1, o estudante \texttt{E8} (7º semestre, concluinte dos três PIES) descreveu o impacto direto de estudar princípios SOLID e padrões GoF apenas ao final de PDS, enquanto \texttt{E19} (4º semestre, cursando PIES 1) destacou a falta de contato prévio com controle de versão (\textit{Git}) em Gerência de Configuração:
+
+\begin{citacao}
+\enquote{Em Projeto Integrado I, fizemos paralelamente à disciplina de Projeto Detalhado de Software, que na prática é interessante, mas somente ao final de ambas as disciplinas que meu grupo entendeu melhor o conceito de boas práticas e padrões de projeto (SOLID, GoF...). Nesse momento, o projeto desenvolvido em PIES I já se encontrava em um nível de complexidade alta que custaria tempo significativo para ser refatorado aplicando o que foi aprendido na disciplina complementar. Nos futuros PIES, isso não aconteceu pois agora tínhamos conhecimento quanto a isso} (\revatual{\texttt{E8}}).
+\end{citacao}
+
+\begin{citacao}
+\enquote{Atualmente, fazendo PIES 1, encontramos dificuldade por estarmos aprendendo GC (\textit{Git}) apenas agora, então temos que correr atrás do tempo perdido para entender como usar e aplicar nesse trabalho. Tem muitas coisas que são pedidas como conhecimento prévio que estão sendo vistas em conjunto com a disciplina, mas acredito que se isso for visto um pouco antes para aí sim aplicarmos em um projeto prático seria bem mais proveitoso} (\revatual{\texttt{E19}}).
+\end{citacao}
+
+A mesma tensão temporal estende-se ao PIES 2 e ao PIES 3, conforme demonstram os depoimentos de \texttt{E13} e \texttt{E21} (ambos do 6º semestre, com passagem pelas três disciplinas):
+
+\begin{citacao}
+\enquote{Você faz cadeiras que são correquisitos, mas você precisa colocar em prática antes de aprender realmente. Em PI 1, precisávamos criar o banco muito antes de aprendermos a fazer isso em FBD; em PI 2, precisávamos desenvolver um projeto \textit{web} desde o começo de PI, mas na disciplina de Web a gente só viu JS [JavaScript] no final da cadeira, sendo que precisávamos aplicar desde o começo [...]. A ideia foi muito boa, mas tudo foi muito mal planejado} (\revatual{\texttt{E13}}).
+\end{citacao}
+
+\begin{citacao}
+\enquote{Em PIES 2, a ideia de colocar a disciplina de Desenvolvimento Web como correquisito não funciona, porque enquanto estamos ainda vendo a base de HTML, já estamos na segunda entrega da \textit{Sprint} 2 no PIES 2. O mesmo problema citado anteriormente se repete para PIES 3} (\revatual{\texttt{E21}}).
+\end{citacao}
+
+Na Categoria 2 (Lacuna de base tecnológica no PIES 1 e limitação em Web no PIES 2), os estudantes expõem o hiato entre exercícios introdutórios em terminal nos semestres iniciais e a exigência repentina de construir um sistema \textit{desktop} completo no PIES 1 (\texttt{E22}, \texttt{E24}), bem como o efeito do desmembramento de Web 1 no PIES 2 (\texttt{E14}). Além disso, o relato de \texttt{E37} revela uma assimetria de equidade pedagógica importante, ao mostrar que o modelo atual do PIES 1 favorece quem já estudou tecnologias autonomamente fora da universidade, enquanto \texttt{E38} aponta como falhas iniciais em histórias de usuário desencadeiam retrabalho em cascata:
+
+\begin{citacao}
+\enquote{Em PI 1 não tem uma disciplina própria de programação durante o semestre para auxiliar no desenvolvimento do projeto \textit{desktop}, em Projeto II a disciplina \textit{web} só ensina o básico de \textit{web} e ignora \textit{frameworks} que hoje são usados para desenvolvimento, e agora em PI 3 parece um pouco desconexo} (\revatual{\texttt{E14}}).
+\end{citacao}
+
+\begin{citacao}
+\enquote{A maior dificuldade é começar o projeto sem nenhum conhecimento prévio de programação \textit{web} e afins. Mesmo que PIES 1 seja \textit{desktop}, se você já tem um projeto pessoal prévio ou conhecimento adequado essa cadeira fica uma moleza. Em contrapartida, para aqueles que nunca viram protocolos como HTTP/HTTPS, tratamento de erros, requisições e até \textit{frameworks} conhecidos de cada linguagem acabam ficando perdidos diante das entregas da cadeira. Isso foi o que aconteceu comigo e com colegas durante Projeto Integrado 1} (\revatual{\texttt{E37}}).
+\end{citacao}
+
+\begin{citacao}
+\enquote{A elaboração de histórias de usuários foi a principal dificuldade, pois a partir das elaborações mal feitas tudo vira retrabalho} (\revatual{\texttt{E38}}).
+\end{citacao}
+
+Na Categoria 3 (Comunicação, escopo com clientes e assimetria na equipe), emergem os desafios interpessoais e gerenciais da aprendizagem cooperativa \cite{johnson1994learning, lemos2019ensino}. O estudante \texttt{E15} (4º semestre, PIES 1) descreveu a concentração de tarefas em poucos membros e a integração tardia do sistema na véspera da entrega, problema reiterado por \texttt{E30}, ao passo que \texttt{E31} (6º semestre, concluinte dos três PIES) evidenciou a complexidade de gerir expectativas e pressões de clientes reais:
+
+\begin{citacao}
+\enquote{Basicamente aquilo de trabalhos em grupo: muito comum 2 ou 3 pessoas fazerem tudo que uma equipe de 5 deveria fazer, aí muitos ficam escorados. E é muito comum também aquele clássico quebra-cabeça, cada um faz sua parte e depois monta tudo no final (que é o dia da entrega)} (\revatual{\texttt{E15}}).
+\end{citacao}
+
+\begin{citacao}
+\enquote{Comunicação eficiente com o cliente, alinhamento de expectativas do projeto, gestão de tempo e equipe, e o fato de precisarmos lidar com pressões externas que afetavam o projeto} (\revatual{\texttt{E31}}).
+\end{citacao}
+
+Por fim, na Categoria 4 (Propostas discentes para a matriz, ementas e diálogo docente), as sugestões redigidas espontaneamente pelos estudantes convergiram em converter correquisitos estruturantes em pré-requisitos (\texttt{E27}, \texttt{E33}, \texttt{E34}), alinhar as cobranças entre os professores do semestre e o regente do PIES para evitar trabalhos duplicados (\texttt{E26}, \texttt{E35}) e substituir o escopo \textit{desktop} do PIES 1 pela plataforma \textit{web} (\texttt{E28}):
+
+\begin{citacao}
+\enquote{Colocar os correquisitos como pré-requisitos} (\revatual{\texttt{E27}}).
+\end{citacao}
+
+\begin{citacao}
+\enquote{Principalmente isso de reorganizar a ordem das disciplinas para que a gente já chegue no projeto aplicando algo visto na teoria antes, e também que os professores das disciplinas combinem minimamente o que vão pedir, para que a gente não precise fazer trabalhos diferentes para cadeiras diferentes} (\revatual{\texttt{E26}}).
+\end{citacao}
+
+\begin{citacao}
+\enquote{Acredito que PI 1 deveria ser \textit{web} e não \textit{desktop}, já que os alunos do curso geralmente estudam para essa \textit{stack}} (\revatual{\texttt{E28}}).
+\end{citacao}
+
+\revatual{Para consolidar de forma isolada os resultados obtidos sobre cada uma das três disciplinas integradoras ao longo deste capítulo, o Quadro \ref{qua:sintese-por-pies} reúne o diagnóstico específico do PIES 1, do PIES 2 e do PIES 3 integrando a leitura dos PPCs, dos docentes e dos estudantes.}
+
+\begin{quadro}[!htb]
+	\centering
+	\Caption{\label{qua:sintese-por-pies} \revatual{Síntese comparativa isolada dos resultados por disciplina integradora (PIES 1, PIES 2 e PIES 3).}}
+	\UFCqua{}{
+		\footnotesize
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|>{\raggedright\arraybackslash}p{1.7cm}|>{\raggedright\arraybackslash}p{3.9cm}|>{\raggedright\arraybackslash}p{4.1cm}|>{\raggedright\arraybackslash}p{4.1cm}|}
+			\hline
+			\textbf{\revatual{Disciplina}} & \textbf{\revatual{Contribuições percebidas}} & \textbf{\revatual{Principais gargalos de integração}} & \textbf{\revatual{Evidências empíricas no estudo}} \\
+			\hline
+			\textbf{\revatual{PIES 1}} \newline \revatual{(4º sem.)} & \revatual{Primeiro contato com ciclo completo, clientes externos, prototipação (IHC) e modelagem real (Requisitos e APS). Reconhecimento de conexão de $91,7\%$ no subgrupo exclusivo de PIES 1.} & \revatual{Salto brusco do terminal para \textit{desktop} sem disciplina de interface gráfica; uso improvisado de Electron conflitando com PDS em Java; criação do BD antes de FBD; padrões SOLID/GoF no fim; \textit{Git} simultâneo.} & \revatual{Menor índice de alinhamento percebido ($41,7\%$ em B4 no subgrupo PIES 1); relatos dos \textbf{Docentes 1, 2 e 4} e depoimentos de \texttt{E8}, \texttt{E13}, \texttt{E19}, \texttt{E22}, \texttt{E28}, \texttt{E37} e \texttt{E38}.} \\
+			\hline
+			\textbf{\revatual{PIES 2}} \newline \revatual{(5º sem.)} & \revatual{Consolidação de requisitos, persistência de dados, testes (V\&V), prototipação no Figma e entrega de MVP \textit{web} funcional para demandas reais de extensão.} & \revatual{Desmembramento em 2023/2024 deixou apenas Web 1 (HTML, CSS e JS básico) em paralelo ao PIES 2, enquanto \textit{frameworks} e \textit{back-end} ficaram em Web 2 (optativa); entregas do PIES 2 avançam antes de JS em Web 1; ementa rígida.} & \revatual{Análise dos PPCs 2019 e 2023/2024; relatos dos \textbf{Docentes 2, 3 e 4} e depoimentos de \texttt{E13}, \texttt{E14} e \texttt{E21}; $37,5\%$ no bloco complementar citaram integrar BD, \textit{back-end} e \textit{front-end}.} \\
+			\hline
+			\textbf{\revatual{PIES 3}} \newline \revatual{(6º sem.)} & \revatual{Maior maturidade técnica e preparação direta para o estágio obrigatório; integração bem-sucedida quando combinados componentes iniciais de Mobile, padrão MVVM e Gerência de Projetos.} & \revatual{Cobrança de documentação arquitetural no início antes do avanço de Arquitetura de Software; escolha de recursos móveis vistos só no fim de Mobile; dependência de clientes externos; matrícula sem PIES 1 e 2 prévios.} & \revatual{Dois respondentes ($5,0\%$) cursaram apenas PIES 3; maior alinhamento acumulado no ciclo completo ($70,8\%$ em B4); relatos dos \textbf{Docentes 2, 5 e 6} e de \texttt{E14}, \texttt{E21} e \texttt{E31}.} \\
+			\hline
+		\end{tabular}
+	}{
+		\Fonte{\revatual{Elaborado pelo autor com base nos dados documentais e empíricos da pesquisa (2026).}}
+	}
+\end{quadro}

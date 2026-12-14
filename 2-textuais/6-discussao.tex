@@ -1,0 +1,112 @@
+\chapter{Triangulação dos Dados e Recomendações}
+\label{chap:discussao}
+
+\revatual{A exposição dos resultados no capítulo anterior permitiu examinar separadamente as diretrizes dos Projetos Pedagógicos do Curso (PPCs de 2019 e de 2023/2024), as percepções dos seis docentes entrevistados e os dados quantitativos e qualitativos dos 40 estudantes participantes. Neste capítulo, realiza-se a triangulação sistemática dessas três fontes empíricas em diálogo direto com o referencial teórico e com os trabalhos relacionados \cite{yin2015estudo, creswell2010projeto}, atendendo ao quarto objetivo específico desta monografia por meio da identificação de convergências, divergências e recomendações concretas de melhoria para o curso de Engenharia de Software da UFC, Campus de Quixadá.}
+
+\section{\revatual{Valor Formativo dos PIES e Assincronia Temporal dos Correquisitos}}\label{sec:discussao-correquisitos}
+
+\begin{revisaoatual}
+O primeiro resultado estruturante revelado pela triangulação consiste na forte convergência entre documentos curriculares, corpo docente e corpo discente quanto à relevância formativa dos PIES. Enquanto os PPCs do curso concebem os projetos integrados como eixo de articulação prática e extensionista \cite{ufc2019ppc, ufc2023ppc}, os seis docentes entrevistados confirmam que essas disciplinas simulam o ambiente real da indústria, promovem competências socioemocionais e amadurecem o aluno para o estágio supervisionado. Na mesma direção, o questionário com os 40 estudantes mostrou que $72,5\%$ sentem dificuldade para visualizar aplicação prática em disciplinas isoladas (item A3), mas $87,5\%$ conseguiram compreender nos PIES como os conteúdos do curso se conectam (item B1) e $85,0\%$ consideraram sua aprendizagem mais significativa do que em aulas tradicionais (item B5), alcançando $100,0\%$ de concordância no bloco complementar quanto ao benefício de construir um sistema completo. Esses achados corroboram empiricamente os estudos de \citeonline{bender2014aprendizagem}, \citeonline{bacich2018metodologias}, \citeonline{santiago2023proposta} e \citeonline{ribeiro2025interdisciplinaridade}, demonstrando que a Aprendizagem Baseada em Projetos aliada a demandas reais da comunidade \cite{bentes2024integracao} supera o chamado \enquote{ensino em caixinhas} \cite{oliveira2012interdisciplinaridade}.
+
+Entretanto, o cruzamento das três fontes expõe por que esse ganho formativo convive com elevado desgaste operacional. A análise documental do PPC \cite{ufc2019ppc} revelou que a matriz curricular foi desenhada sob a diretriz institucional de pré-requisitos mínimos para flexibilizar a matrícula, razão pela qual os PIES 1, 2 e 3 não possuem travas sequenciais entre si (o que permitiu que dois respondentes da amostra cursassem apenas o PIES 3 sem terem passado pelos anteriores) e dependem fortemente de correquisitos concomitantes. Conforme advertem \citeonline{scherer2011interdisciplinaridade} e \citeonline{lemos2019ensino}, alocar disciplinas lado a lado no mesmo semestre não produz interdisciplinaridade automática quando os tempos pedagógicos da teoria e da prática divergem.
+
+Na prática das três disciplinas, tanto as entrevistas docentes quanto os dados discentes comprovam essa assincronia temporal. No questionário ($N = 40$), $85,0\%$ dos estudantes afirmaram ter precisado utilizar conhecimentos que ainda não haviam estudado (item B3, média $4,50$), enquanto a percepção de alinhamento caiu para $62,5\%$ no geral (item B4) e atingiu apenas $41,7\%$ entre os alunos que cursaram exclusivamente o PIES 1. No PIES 1, os relatos dos Docentes 1 e 4 convergem exatamente com os depoimentos de \texttt{E8}, \texttt{E13}, \texttt{E19} e \texttt{E38}: as equipes precisam modelar o banco de dados relacional, usar controle de versão (\textit{Git}) e estruturar o código nas semanas iniciais, mas só estudam esses fundamentos mais adiante em Fundamentos de Bancos de Dados, Gerência de Configuração e Projeto Detalhado de Software (SOLID e padrões GoF). No PIES 2, o avanço rápido das \textit{sprints} cobra interatividade em JavaScript quando a disciplina de Web ainda aborda HTML inicial (\texttt{E13}, \texttt{E21}). No PIES 3, a exigência precoce de documentação arquitetural e a definição de recursos móveis colidem com o cronograma gradual de Arquitetura de Software e Dispositivos Móveis (Docentes 2 e 6; \texttt{E21}).
+
+Ao mesmo tempo, a triangulação evidencia uma divergência instrutiva entre ofertas: diferentemente dos travamentos relatados nos Docentes 2 e 6, o Docente 5 obteve fluidez no PIES 3 ao combinar previamente o padrão \textit{Model-View-ViewModel} (MVVM) com o professor de Arquitetura e orientar o escopo das primeiras \textit{sprints} apenas com componentes iniciais já ensinados em Mobile. Dialogando com a sequência didática progressiva defendida por \citeonline{santiago2023proposta} e com o ciclo iterativo do Scrum \cite{sutherland2019scrum, cruz2024metodologia}, conclui-se que a superação desse problema exige duas ações combinadas: converter fundamentos de base imediata em pré-requisitos (como respaldam os $87,5\%$ de estudantes na Tabela \ref{tab:momento-adequado-pies}, os Docentes 1 e 6 e discentes como \texttt{E27} e \texttt{E34}) e escalonar pedagogicamente as entregas iniciais daqueles componentes que permanecerem como correquisitos.
+\end{revisaoatual}
+
+\section{\revatual{Adequação Tecnológica das Ementas e Efeitos da Atualização Curricular}}\label{sec:discussao-tecnologia}
+
+\begin{revisaoatual}
+O segundo eixo da triangulação confronta as ementas prescritas nos PPCs com as condições técnicas reais de execução no PIES 1 e no PIES 2. No PIES 1, o PPC exige a construção de um sistema \textit{desktop}, mas omite qualquer disciplina de programação de interfaces gráficas \textit{desktop} na matriz \cite{ufc2019ppc, ufc2023ppc}. Cruzando as falas dos Docentes 1, 2 e 4 com os depoimentos de \texttt{E14}, \texttt{E22}, \texttt{E28} e \texttt{E37}, constata-se um duplo prejuízo formativo: além de provocar uma transição abrupta desde exercícios simples de terminal e favorecer desigualmente estudantes que já possuíam projetos pessoais externos (\texttt{E37}), essa lacuna levou diversas equipes a improvisarem aplicações \textit{web} encapsuladas em Electron, inviabilizando a aplicação direta de padrões de projeto em Java cobrada no correquisito de PDS (Docente 4).
+
+A triangulação permite também qualificar teoricamente o fenômeno do retrabalho nos projetos. Conforme convergiram os Docentes 1 e 6 e o relato discente de \texttt{E8}, revisar uma decisão de projeto ou refatorar código após amadurecer conceitualmente ao longo do semestre integra o ciclo construtivo da Aprendizagem Baseada em Projetos \cite{bender2014aprendizagem, coutinho2006prototipagem}. Entretanto, o retrabalho causado por improvisação tecnológica no PIES 1 (Docente 4) ou por especificação inicial precária de histórias de usuário (\texttt{E38}) decorre de desalinhamento curricular evitável.
+
+No caso do PIES 2, o exame comparativo entre os dois PPCs explicou documentalmente a insatisfação convergente de professores (Docentes 2 e 4) e alunos (\texttt{E14}). Enquanto o PPC de 2019 concentrava cliente, servidor e noções de \textit{frameworks} em uma única disciplina obrigatória de Web \cite{ufc2019ppc}, a atualização de 2023/2024 dividiu o conteúdo em Web 1 (restrita a HTML, CSS e JavaScript básico, alocada junto ao PIES 2) e Web 2 (\textit{back-end} e \textit{frameworks} modernos, tornada optativa na matriz de Engenharia de Software) \cite{ufc2023ppc}. Como os projetos integrados possuem natureza extensionista e exigem a entrega de um produto funcional completo para clientes reais (Docente 2), a restrição da ementa a tecnologias básicas entrou em choque com as demandas práticas do projeto, contribuindo para os $37,5\%$ de equipes do bloco complementar que apontaram dificuldade em integrar banco de dados, \textit{back-end} e \textit{front-end}. À luz dos Referenciais de Formação da Sociedade Brasileira de Computação \cite{zorzo2017referenciais}, confirma-se a pertinência da proposta do Docente 4: ementas de graduação devem descrever competências arquiteturais e de engenharia de forma agnóstica, evitando fixar linguagens ou plataformas que envelhecem rapidamente frente à indústria \cite{sommerville2011engenharia}.
+\end{revisaoatual}
+
+\section{\revatual{Governança Docente, Equidade nas Equipes e Mediação do Uso de IA}}\label{sec:discussao-governanca}
+
+\begin{revisaoatual}
+O terceiro eixo da triangulação revela uma descoberta institucional importante ao confrontar a percepção docente com o texto literal do PPC. Nas entrevistas, predominou a leitura de que o documento do curso não estabeleceria responsabilidade pelo planejamento conjunto (Docentes 1, 2 e 4). Todavia, a análise documental realizada na Seção \ref{sec:analise-documental-ppc} demonstrou que o PPC prevê expressamente que os professores do semestre definam e supervisionem conjuntamente os projetos integrados e avaliem as equipes em bancas compostas pelos docentes das disciplinas contribuintes \cite{ufc2019ppc}. Por que, então, $81,3\%$ dos estudantes do bloco complementar ainda reivindicam maior alinhamento entre professores, discentes como \texttt{E26} e \texttt{E35} queixam-se de trabalhos paralelos desconexos e os próprios alunos acabam atuando como ponte informal semanal entre docentes (Docente 5)?
+
+A triangulação aponta três causas operacionais precisas: primeiro, uma responsabilidade atribuída genericamente a todos os docentes do semestre sem designar o professor do PIES como articulador focal dilui-se diante da alta rotatividade entre mais de 60 professores do campus (Docente 3) e da carga restrita de dois créditos semanais (Docente 4); segundo, ainda que a coordenação do curso hoje já divida turmas numerosas de PIES (superando o cenário anterior de salas únicas acima de 40 alunos relatado pelo Docente 6), os integrantes de uma mesma equipe continuam matriculados em turmas e professores distintos nos correquisitos (Docente 6); e terceiro, os planos de ensino cadastrados no SIPPA e no SIGAA não possuem compartilhamento cruzado automático entre correquisitos (Docente 5).
+
+Na dinâmica interna dos grupos, os relatos discentes sobre sobrecarga concentrada em poucos membros e integração de última hora (\texttt{E15}, \texttt{E30}), somados aos $25,0\%$ do bloco complementar que não perceberam troca técnica efetiva na equipe e à dificuldade docente de individualizar contribuições (Docente 3), evidenciam falhas na responsabilidade individual exigida pela aprendizagem cooperativa \cite{johnson1994learning} e reportada em estudos similares de Engenharia de Software \cite{lemos2019ensino}. Nesse ponto, a avaliação 360 graus entre pares adotada pelo Docente 5, aliada aos \textit{feedbacks} parciais valorizados por $93,8\%$ dos estudantes e à aprendizagem entre pares \cite{mazur1996peer}, mostra-se um instrumento pedagógico consistente para restaurar a equidade nas notas. De modo análogo, as dificuldades de escopo com parceiros externos (Docentes 5 e 6; \texttt{E31}) e o estranhamento de alguns alunos diante de aulas práticas sem preleção tradicional (Docente 3) reforçam a necessidade de pactuar desde a primeira semana o papel ativo do estudante na ABP \cite{bender2014aprendizagem, bacich2018metodologias}.
+
+Por fim, quanto ao uso de Grandes Modelos de Linguagem (LLMs), o cruzamento entre o alerta do Docente 1 (risco de geração integral do sistema na última semana), a percepção do Docente 3 (código entregue sem aparentes bloqueios técnicos) e a experiência estruturada do Docente 5 dialoga diretamente com os achados empíricos de \citeonline{choudhuri2024how}. Como a IA generativa acelera a escrita de código mas pode mascarar lacunas severas de compreensão arquitetural, sua proibição mostra-se inócua frente à prática profissional; em vez disso, a combinação de acompanhamento processual semanal, exigência de justificativas orais e documentais sobre riscos e decisões (Docentes 1, 2 e 6) e diretrizes explícitas de desenvolvimento guiado por especificações (\textit{Spec-Driven Software Development}, proposta pelo Docente 5) preserva o protagonismo cognitivo do estudante.
+\end{revisaoatual}
+
+\section{Síntese da Triangulação entre PPC, Docentes e Estudantes}\label{sec:triangulacao-discussao}
+
+O Quadro \ref{qua:triangulacao-resultados} consolida a matriz de triangulação entre os documentos curriculares \cite{ufc2019ppc, ufc2023ppc}, as seis entrevistas docentes e os dados dos 40 estudantes que cursaram os PIES.
+
+\begin{quadro}[!htb]
+	\centering
+	\Caption{\label{qua:triangulacao-resultados} Matriz de triangulação entre os PPCs do curso, as percepções dos docentes e as percepções dos estudantes ($N = 40$).}
+	\UFCqua{}{
+		\footnotesize
+		\renewcommand{\arraystretch}{1.22}
+		\begin{tabular}{|>{\raggedright\arraybackslash}p{2.2cm}|>{\raggedright\arraybackslash}p{3.5cm}|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{4.1cm}|}
+			\hline
+			\textbf{Eixo analisado} & \textbf{\revatual{Currículo prescrito (PPCs 2019 e 2023/2024)}} & \textbf{Percepção dos docentes (6 entrevistas)} & \textbf{\revatual{Percepção dos estudantes ($N = 40$)}} \\
+			\hline
+			\textbf{Valor formativo dos PIES} & Define os PIES 1, 2 e 3 como componentes obrigatórios de integração prática e extensão (32h). & \textbf{Convergência plena:} simulam a indústria, desenvolvem \textit{soft skills}, trato com clientes e preparam para o estágio (\textbf{Docentes 1 a 6}). & \textbf{Convergência plena:} $87,5\%$ identificam a conexão entre cadeiras (B1), $85,0\%$ têm aprendizagem mais significativa (B5) e $100,0\%$ valorizam fazer o sistema completo ($n=16$). \\
+			\hline
+			\textbf{Pré-requisitos e sincronia dos correquisitos} & Adota política de pré-requisitos mínimos (sem travas entre PIES) e apoia cada projeto em correquisitos do mesmo semestre. & \textbf{Tensão com nuances:} SOLID/GoF no fim de PDS (\textbf{Doc. 1}), Arquitetura e Mobile tardios no PIES 3 (\textbf{Doc. 2 e 6}); escalonar \textit{sprints} e MVVM reduz atrito (\textbf{Doc. 5}). & \textbf{Convergência na crítica:} $85,0\%$ usaram conteúdos ainda não estudados (B3); menor alinhamento no PIES 1 ($41,7\%$ em B4); $87,5\%$ pedem base prévia antes dos PIES (\texttt{E8}, \texttt{E13}, \texttt{E19}, \texttt{E21}). \\
+			\hline
+			\textbf{Ementas e matriz tecnológica} & Exige \textit{desktop} no PIES 1 (sem cadeira gráfica); em 2023/2024 dividiu Web 1 (básico, com PIES 2) e Web 2 (\textit{frameworks}, optativa). & \textbf{Convergência:} uso de Electron no PIES 1 conflita com PDS em Java (\textbf{Doc. 4}); Web 1 é insuficiente para MVP real do PIES 2 (\textbf{Doc. 2}); pedem PIES 1 \textit{web} e ementas genéricas. & \textbf{Convergência:} choque ao sair do terminal para \textit{desktop} (\texttt{E22}, \texttt{E37}), crítica a Web 1 sem \textit{frameworks} (\texttt{E14}) e pedido de migrar PIES 1 para \textit{web} (\texttt{E28}). \\
+			\hline
+			\textbf{Governança docente, equipes e uso de IA} & Prevê supervisão conjunta e bancas integradas, mas não nomeia articulador nem integra planos no SIGAA; turmas práticas divisíveis. & \textbf{Lacuna operacional:} sem rito formal, alunos viram ponte semanal (\textbf{Doc. 5}); dispersão em turmas de correquisitos e 2 créditos dificultam (\textbf{Doc. 6}); propõem avaliação 360° e \textit{Spec-Driven} para IA. & \textbf{Convergência parcial:} aprovam \textit{feedbacks} ($93,8\%$), mas $81,3\%$ pedem alinhamento docente contra trabalhos duplicados (\texttt{E26}, \texttt{E35}) e relatam sobrecarga desigual (\texttt{E15}, \texttt{E30}). \\
+			\hline
+		\end{tabular}
+	}{
+		\Fonte{Elaborado pelo autor com base nos dados da pesquisa (2026).}
+	}
+\end{quadro}
+
+\clearpage
+\section{\revatual{Recomendações Práticas para o Curso de Engenharia de Software}}\label{sec:recomendacoes-praticas}
+
+\begin{revisaoatual}
+A partir das evidências trianguladas neste estudo de caso, estruturaram-se seis recomendações práticas e exequíveis destinadas ao Núcleo Docente Estruturante (NDE), à Coordenação do Curso e ao colegiado docente dos PIES da UFC, Campus de Quixadá, diferenciando ações pedagógicas imediatas (que independem de reforma curricular) e ajustes estruturais para revisão do PPC:
+
+\begin{enumerate}
+	\item Reorganização de pré-requisitos estruturantes e travas sequenciais na matriz (Médio/Longo prazo, NDE): converter conhecimentos exigidos já nas primeiras semanas de projeto, especialmente Gerência de Configuração (\textit{Git}), modelagem inicial de Banco de Dados e noções básicas de organização ágil, em pré-requisitos ou trabalhá-los em semestres anteriores ao PIES 1, além de instituir pré-requisito sequencial entre PIES 1, PIES 2 e PIES 3 para impedir matrículas invertidas ou simultâneas sem base prévia;
+	\item Modernização tecnológica do PIES 1, readequação de Web no PIES 2 e ementas agnósticas (Médio prazo, NDE): substituir a obrigatoriedade de aplicações \textit{desktop} no PIES 1 por desenvolvimento \textit{web} introdutório (ou reequilibrar a oferta obrigatória de Web 1 e Web 2 antes/durante o PIES 2) e redigir as ementas dos três PIES com foco em competências arquiteturais e de engenharia, sem fixar linguagens ou \textit{frameworks} específicos \cite{zorzo2017referenciais};
+	\item Escalonamento pedagógico das \textit{sprints} e marcos comuns com correquisitos (Curto prazo, Docentes de PIES e Correquisitos): planejar as entregas iniciais de cada PIES cobrando nas primeiras \textit{sprints} apenas os componentes introdutórios já ministrados nas disciplinas paralelas, estabelecendo marcos comuns (\textit{milestones}) ao longo do semestre e priorizando padrões arquiteturais compatíveis com o tempo letivo (como o padrão MVVM em aplicações móveis no PIES 3);
+	\item Institucionalização do rito de alinhamento docente e compartilhamento de planos (Curto/Médio prazo, Coordenação e Docentes): formalizar em diretriz interna do curso o papel do docente regente do PIES como responsável por conduzir uma reunião objetiva de alinhamento com os professores das disciplinas correlatas na semana de planejamento pedagógico, unificando ao menos o projeto prático e a banca final previstos no PPC, com acompanhamento sistemático da coordenação e compartilhamento cruzado dos planos de ensino cadastrados no SIGAA/SIPPA;
+	\item Adoção padronizada da avaliação 360 graus e pactuação de escopo extensionista (Curto prazo, Docentes de PIES): aplicar ao final de cada \textit{sprint} ou entrega parcial instrumentos de avaliação 360 graus entre pares para ponderar a nota individual conforme a contribuição efetiva no grupo \cite{johnson1994learning}, apresentar na primeira semana o contrato pedagógico de autonomia da ABP e validar previamente com clientes externos um escopo mínimo viável (\textit{MVP}) compatível com dois créditos semanais;
+	\item Diretrizes pedagógicas para uso responsável de IA generativa (Curto prazo, Colegiado e Docentes de PIES): regulamentar o uso de LLMs nos projetos por meio de práticas de desenvolvimento guiado por especificações (\textit{Spec-Driven Software Development}) \cite{choudhuri2024how}, exigindo especificação prévia dos requisitos e testes por \textit{sprint}, histórico rastreável de \textit{commits} semanais e defesa oral das decisões técnicas adotadas pela equipe.
+\end{enumerate}
+
+O Quadro \ref{qua:recomendacoes-praticas} sintetiza o plano de recomendações segundo o horizonte de implementação, os atores responsáveis e os problemas diretamente endereçados.
+\end{revisaoatual}
+
+\begin{quadro}[!htb]
+	\centering
+	\Caption{\label{qua:recomendacoes-praticas} \revatual{Síntese das recomendações práticas para o aprimoramento dos PIES na UFC, Campus Quixadá.}}
+	\UFCqua{}{
+		\footnotesize
+		\renewcommand{\arraystretch}{1.22}
+		\begin{tabular}{|>{\raggedright\arraybackslash}p{2.9cm}|>{\raggedright\arraybackslash}p{2.1cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{6.2cm}|}
+			\hline
+			\textbf{\revatual{Recomendação}} & \textbf{\revatual{Horizonte}} & \textbf{\revatual{Instância responsável}} & \textbf{\revatual{Ação operacional proposta}} \\
+			\hline
+			\textbf{\revatual{1. Escalonamento de \textit{sprints} e marcos comuns}} & \revatual{Curto prazo (imediato)} & \revatual{Docentes de PIES e correquisitos} & \revatual{Alinhar o \textit{backlog} inicial aos tópicos já vistos em PDS, Web 1 e Mobile, definir \textit{milestones} conjuntos e usar arquiteturas enxutas (como MVVM no PIES 3).} \\
+			\hline
+			\textbf{\revatual{2. Rito de governança e planos compartilhados}} & \revatual{Curto a médio prazo} & \revatual{Coordenação do curso e regentes de PIES} & \revatual{Designar o docente de PIES para convocar alinhamento inicial, compartilhar planos de ensino (SIGAA/SIPPA) e unificar a entrega/banca final prevista no PPC.} \\
+			\hline
+			\textbf{\revatual{3. Avaliação 360° e contrato de autonomia/MVP}} & \revatual{Curto prazo (imediato)} & \revatual{Docentes de PIES} & \revatual{Adotar avaliação entre pares por \textit{sprint} para coibir sobrecarga desigual, esclarecer a dinâmica prática da ABP na 1ª aula e fechar escopo de MVP com clientes.} \\
+			\hline
+			\textbf{\revatual{4. Política de IA via \textit{Spec-Driven Development}}} & \revatual{Curto prazo (imediato)} & \revatual{Colegiado e docentes de PIES} & \revatual{Regulamentar o uso de LLMs exigindo especificação prévia por \textit{sprint}, acompanhamento semanal de repositório e justificativa oral das decisões técnicas.} \\
+			\hline
+			\textbf{\revatual{5. Flexibilização tecnológica das ementas}} & \revatual{Médio prazo (revisão PPC)} & \revatual{NDE e Colegiado do curso} & \revatual{Migrar o PIES 1 de \textit{desktop} para \textit{web}, articular o conteúdo de Web 2 ao PIES 2 e tornar as ementas dos três PIES livres de amarras a tecnologias fixas.} \\
+			\hline
+			\textbf{\revatual{6. Remanejamento de pré-requisitos e travas}} & \revatual{Médio a longo prazo (PPC)} & \revatual{NDE e instâncias superiores} & \revatual{Antecipar \textit{Git} (GC) e bases de Banco de Dados antes do PIES 1 e instituir pré-requisito sequencial obrigatório entre PIES 1, PIES 2 e PIES 3.} \\
+			\hline
+		\end{tabular}
+	}{
+		\Fonte{\revatual{Elaborado pelo autor com base na triangulação dos dados (2026).}}
+	}
+\end{quadro}

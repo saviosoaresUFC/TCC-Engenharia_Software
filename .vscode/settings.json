@@ -1,0 +1,40 @@
+{
+  // Receita de compilação sem latexmk (o latexmk do MiKTeX exige Perl, que não está instalado)
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "pdflatex ➞ bibtex ➞ glossário/índice ➞ pdflatex ×2",
+      "tools": ["pdflatex", "bibtex", "makeindex-glossario", "makeindex-indice", "pdflatex", "pdflatex"]
+    },
+    {
+      "name": "pdflatex (rápido)",
+      "tools": ["pdflatex"]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "pdflatex",
+      "command": "pdflatex",
+      "args": ["-synctex=1", "-interaction=nonstopmode", "-file-line-error", "%DOC%"]
+    },
+    {
+      "name": "bibtex",
+      "command": "bibtex",
+      "args": ["%DOCFILE%"]
+    },
+    {
+      "name": "makeindex-glossario",
+      "command": "makeindex",
+      "args": ["-s", "%DOCFILE%.ist", "-t", "%DOCFILE%.glg", "-o", "%DOCFILE%.gls", "%DOCFILE%.glo"]
+    },
+    {
+      "name": "makeindex-indice",
+      "command": "makeindex",
+      "args": ["%DOCFILE%.idx"]
+    }
+  ],
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.rootFile.useSubFile": false,
+  "latex-workshop.latex.rootFile.doNotPrompt": true,
+  "latex-workshop.latex.search.rootFiles.include": ["documento.tex"]
+}
+

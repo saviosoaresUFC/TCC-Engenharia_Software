@@ -23,6 +23,10 @@
 \usepackage[font=singlespacing,format=plain,justification=justified,skip=0pt,singlelinecheck = false]{caption}            % Altera o comportamento da tag caption
 
 \usepackage[alf, abnt-emphasize=bf, recuo=0cm, abnt-etal-cite=2, abnt-etal-list=0, abnt-etal-text=it]{abntex2cite}  % Citações padrão ABNT
+\usepackage[alf, abnt-emphasize=bf, recuo=0cm, abnt-etal-cite=2, abnt-etal-list=0, abnt-etal-text=it]{abntex2cite}  % Citações padrão ABNT (NBR 10520:2023)
+\bibliographystyle{lib/ufc-abntex2-alf}
+\def\UrlLeft{}
+\def\UrlRight{}
 %\usepackage[bottom]{footmisc}                      % Mantém as notas de rodapé sempre na mesma posição
 %\usepackage{times}                                 % Usa a fonte Times
 %%%%%%%%%%%%%%%%%%% AVISO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -43,9 +47,58 @@
 %\usepackage{upgreek}         % Fonte letras gregas
 \usepackage{appendix}         % Gerar o apendice no final do documento
 \usepackage{paracol}          % Criar paragrafos sem identacao
+
+% =========================================================================
+% MARCAÇÃO DE ALTERAÇÕES DA REVISÃO
+% Para remover todas as marcações do PDF final, basta alterar para \marcaralteracoesfalse
+% =========================================================================
+\newif\ifmarcaralteracoes
+\marcaralteracoesfalse % Altere para \marcaralteracoesfalse para deixar todo o texto na cor padrão (preto)
+% \marcaralteracoestrue % Altere para \marcaralteracoesfalse para deixar todo o texto na cor padrão (preto)
+
+\definecolor{corRevisao}{RGB}{0, 70, 160}
+\definecolor{CORREVISAO}{RGB}{0, 70, 160}
+\definecolor{corRevisaoRoxo}{RGB}{120, 20, 160}
+\definecolor{CORREVISAOROXO}{RGB}{120, 20, 160}
+\definecolor{corRevisaoVerde}{RGB}{0, 120, 50}
+\definecolor{CORREVISAOVERDE}{RGB}{0, 120, 50}
+\definecolor{corRevisaoLaranja}{RGB}{195, 85, 0}
+\definecolor{CORREVISAOLARANJA}{RGB}{195, 85, 0}
+\definecolor{corRevisaoAtual}{RGB}{0, 80, 180}
+\definecolor{CORREVISAOATUAL}{RGB}{0, 80, 180}
+
+% Revisões anteriores desativadas (ficam em preto normal)
+\DeclareRobustCommand{\rev}[1]{#1}
+\newenvironment{revisao}{}{}
+\DeclareRobustCommand{\revroxo}[1]{#1}
+\newenvironment{revisaoroxo}{}{}
+\DeclareRobustCommand{\revverde}[1]{#1}
+\newenvironment{revisaoverde}{}{}
+\DeclareRobustCommand{\revlaranja}[1]{#1}
+\newenvironment{revisaolaranja}{}{}
+
+% Apenas as alterações atuais ficam destacadas em cor
+\DeclareRobustCommand{\revatual}[1]{%
+	\texorpdfstring{%
+		\ifmarcaralteracoes
+			{\color{corRevisaoAtual}#1}%
+		\else
+			#1%
+		\fi
+	}{#1}%
+}
+
+\newenvironment{revisaoatual}{%
+	\ifmarcaralteracoes
+		\color{corRevisaoAtual}%
+	\fi
+}{%
+}
+
 \usepackage{lib/ufctex}	      % Biblioteca com as normas da UFC para trabalhos academicos
 \usepackage{pdfpages}         % Incluir pdf no documento
 \usepackage{amsmath}          % Usar equacoes matematicas
+\usepackage[autostyle=true]{csquotes}
 
 \makeglossaries % Organiza e gera a lista de abreviaturas, simbolos e glossario
 \makeindex      % Gera o Indice do documento         

@@ -1,0 +1,1248 @@
+Eu
+acho que o meu navegador estava
+travando. Deu certo.
+Pronto. Bom, estou gravando já.
+A primeira pergunta é só para
+saber quais semestre você leciona
+ou lecionou os PIS, né? PIS 1 ou 2
+ou 3.
+E quais dessas disciplinas você
+ministrou?
+Eu já ministrei PIS 2.
+PIS 2 eu ministrei, acho que duas
+vezes.
+Duas vezes. Agora você está
+ministrando o quê?
+Agora eu estou ministrando PIS 1 e
+PIS 3, a primeira vez.
+1 e 3.
+Entendi. A primeira vez 1 e o 3, né?
+A primeira vez 1 eo3.
+O Jefferson quase sempre pegava
+1 todo ano, né?
+Só esse ano que ele não pegou.
+PIS 1. É, mandou para mim. É,
+mandou para a senhora.
+Foi pronto.
+Na sua visão, quais
+conhecimentos, habilidades?
+E competências, os estudantes,
+eles devem desenvolver ao longo
+do PIS?
+A principal é comunicação e
+trabalho em equipe.
+Essas são as que eles mais
+desenvolvem.
+A segunda é gestão de tempo.
+Eles precisam, eles precisam se
+organizar entre time para
+conseguir entregar,
+né, cada sprint e as suas
+respectivas entregas.
+Então, acredito que são essas
+duas. As principais
+habilidades, comunicação e
+trabalho em equipe e gestão de
+tempo.
+Gestão de tempo, certo.
+Agora eu quero passar para a parte
+de integração curricular.
+Como, por exemplo, as disciplinas
+que são relacionadas,
+né, de acordo com o PPC do curso.
+E como é que acontece essa
+articulação entre o PIS e
+as disciplinas que são relacionadas
+a cada etapa do projeto?
+Tá. Ah. articulação
+não necessariamente é um dos
+nossos pontos fortes. Na verdade,
+eu acho que é um dos pontos mais
+fracos que existe.
+Porque como cada professor, ele
+tem essa metodologia,
+tem o seu processo, acaba que às
+vezes não se casa,
+né, as entregas de projeto com o
+que o professor está lecionando
+ou o que o professor está
+pretendendo
+receber como um projeto, né,
+como trabalho da disciplina.
+Então, esse eu acho que é o ponto
+mais fraco.
+Dentro desse elo que a gente tem
+de projetos integrados.
+O que eu faço?
+Normalmente, quando eu conheço
+o professor, eu falo com ele, né,
+digo assim, olha, eu estou
+planejando fazer isso ou pedir tal
+entrega
+em determinado período para ver
+se casa com os conhecimentos
+que
+o aluno vai adquirir.
+Aí, vamos fazer alguns parenteses.
+Como eu ministrei as três
+disciplinas,
+eu vou dizer em cada uma delas,
+né. Sim.
+A disciplina de PIE.
+Em o grande maior problema é
+porque eles não têm,
+na curricularização do semestre,
+disciplina de desenvolvimento.
+Então, em PIE 1, eles têm que
+desenvolver, vamos dizer assim,
+dos
+conhecimentos que eles já têm
+adquiridos ou eles buscarem por
+fora,
+porque não tem nenhuma
+integralização com o professor.
+Pontos positivos. Como eles estão
+fazendo, por exemplo, APS,
+algumas disciplinas de gestão.
+Gestão não, né, mas de
+modelagem.
+Então, eles conseguem fazer toda
+a questão de, por exemplo,
+diagrama de caso de uso, de
+classe, de sequência.
+Então, eles conseguem colocar
+em prática esses conhecimentos
+em um trabalho real, né.
+Não é só, ah, desenhe um
+diagrama de classe.
+Hipotético. Eles têm que fazer para
+o programa o sistema
+real que está sendo desenvolvido.
+Então, isso é legal.
+Em projeto 2, é web.
+Em web, dentro de ES, eles
+dividiram web 1 e web 2.
+Eu acho que na tua época não foi
+dividida,
+mas nessa eles foram.
+Então, em web 1, é mais HTML,
+CSS e JavaScript.
+Então, é algo mais superficial.
+Só que é nessa disciplina,
+que é essa disciplina em web 1,
+que faz integração com PIES.
+E aí, os alunos, eles também
+precisam... Eles muito por fora.
+Mas, pelo menos, já tem um
+professor que consegue, né, apoiar
+no desenvolvimento.
+Né, por quê? O que seria
+interessante?
+Ser PIES 2 com projeto web 2.
+Isso mesmo. E não web 1.
+No atual currículo, né, que acho
+que é 2023.
+O meu era o antigo, 2019. É, o teu
+era o antigo.
+O meu não tinha web 2 no meu
+currículo.
+Só que eu fiz como opcional. Mas,
+só depois de web 2.
+Ou, só depois de PIES 2, né.
+Então, web 1, ele foi muito fraco.
+Porque, como a Sarah falou, foi só
+HTML, CSS e JavaScript.
+Só que, chegar no PIES, tinha que
+fazer um projeto real.
+E, meio que, para fazer isso, era
+muito complicado.
+E tinha que usar frameworks, né.
+Al, ficava bem complexo.
+Você pegou um ponto muito
+importante.
+Projetos integrados, eles, de fato,
+por eles terem uma carga de
+extensão
+muito grande, a gente tem um
+cliente externo, de fato,
+eu preciso produzir,
+nem que seja um MVP, mas é um
+produto real.
+Não é um produto fake, que eu
+estou só articulando
+os conhecimentos que eu estou
+adquirindo. Então,
+como eu tenho um cliente real, eu
+preciso entregar um produto
+funcional.
+Então, as disciplinas, elas precisam
+estar muito
+alinhadas em relação a essa
+expectativa do cliente.
+receber, né, o produto.
+Projeto 3 é mobile.
+Projeto 3, eu tive um problema
+porque eu pedi documento
+arquitetural,
+né. A arquitetura do software. E a
+gente,
+a gente, eu faço assim, projeto 1 é
+mais modelagem
+mesmo, né. O desenho dos
+diagramas.
+Projeto 2 é aquela
+documentação
+mais extensa, documento de
+requisitos e tal.
+E projeto 3, eu quero um
+documentação... documentação
+maior, né.
+Então, eu aproveito muito. Al, eu
+tentei fazer integração
+com a arquitetura da informação
+com a disciplina do semestre.
+Mas só que aí eles disseram,
+Leonardo,
+tu está pedindo uma coisa que a
+gente ainda não aprendeu, né.
+Você está pedindo no começo do
+semestre,
+sei lá, na primeira semana, no
+primeiro mês.
+Sendo que o professor ainda
+vai ensinar e a gente só vai ter esse
+conhecimento no final.
+No final. Do semestre. Então,
+temos essa incompatibilidade.
+Compatibilidade, às vezes, né. Às
+vezes. eu preciso.
+eu acho que é o maior insight que
+eu tenho,
+que eu deveria integrar
+conhecimentos já adquiridos.
+E não conhecimentos que eu estou
+adquirindo.
+Pode falar.
+Aí, no caso, teria que ter uma boa
+comunicação entre os professores
+de PIS e os professores das
+disciplinas concomitantes,
+né. Precisaria ter uma integração
+de metodologia também.
+Não só a integração de áreas de
+conhecimento para os alunos.
+Mas a integração entre os
+professores nos procedimentos
+metodológicos.
+Nos procedimentos, isso. O que eu
+lembro é que eu fiz arquitetura
+junto com o PIS 3 e ele
+meio que no começo era só
+explicando,
+mas, tipo, você não entrava de fato
+fazer arquitetura,
+pegar um sistema arquitetural. E
+ele dava, tipo, inúmeras
+arquiteturas.
+Então, ele dava, sei lá, uma semana
+uma arquitetura diferente, né.
+Demorava bastante.
+Pois é. Demora. E aí, o
+conhecimento que eu quero no
+começo,
+porque eu preciso ter
+documentação no começo e não
+no final do desenvolvimento,
+só vai ser adquirido no final da
+disciplina de arquitetura.
+Sim. Essa é até uma das minhas
+perguntas,
+né. Que eu ia perguntar como é
+você avalia
+a relação entre o momento em que
+os conteúdos
+são ensinados e o momento em
+que os estudantes precisam
+utilizá-los de fato ali nos PIS.
+Por exemplo, um contraponto.
+Gerência de projetos, né. Gerência
+de projetos.
+Que é uma disciplina que vocês
+fazem ao mesmo
+tempo de PIS 3. Ela é muito legal.
+Por quê? Porque vocês fazem o
+projeto e aproveitam
+e vejam a parte da gestão
+desse projeto que conversa com a
+habilidade que eu falei, né.
+Que é a habilidade de gestão
+mesmo de tempo da equipe.
+Então, gestão de projetos seria
+uma disciplina que eu diria,
+ah, muito interessante. Ela fazer de
+forma paralela, né, as duas juntas.
+Porque vocês conseguem adquirir
+o conhecimento e aplicar o
+conhecimento no mesmo
+momento.
+Agora, por exemplo, a arquitetura
+da informação é
+uma que eu acredito que tem que
+ser um conhecimento prévio.
+Eu tenho que saber a arquitetura
+da informação para
+que eu possa usar em projeto
+integrado, né. Sim.
+Deixa eu ver outro.
+Mais uma coisa, web, né. Web é...
+Web 1 eu preciso ter.
+Mas web 2 eu acho que enquanto
+eu tiver...
+Se eu pudesse aprender no web 2,
+daria para desenvolver o sistema.
+Então, assim, tem uns, e aí
+depende muito do objetivo de
+cada um.
+E, novamente, da integração entre
+os professores das metodologias.
+Tem uns que dá para ser junto,
+tem uns que precisa ser anterior à
+aplicação de projeto.
+É, como, por exemplo,
+programação,
+né, que a senhora citou em PIS 1.
+Exato. Porque pessoa...
+Quando chega em PIS 1, você só
+viu, acho que, fundamentos
+de programação e estrutura de
+dados.
+Acho que estrutura de Eu acho
+que sim. Mas não é concomitante,
+né. Não.
+Então,
+como é que acontece essa
+articulação entre PIS e as
+disciplinas relacionadas
+a cada etapa do projeto?
+Tipo, existe algum planejamento
+conjunto entre os docentes?
+Se sim, como é ela acontece?
+Isso é oficial ou vai de cada
+professor?
+Vai de cada professor.
+Eu, por exemplo, não conversei
+com nenhum professor.
+Não. E é um dos problemas que eu
+estou enfrentando.
+Em mobile, né, mobile e PIS 3.
+Porque o professor planeja a
+metodologia de um jeito.
+Por exemplo, o professor quer que
+entregue todo o back-end logo.
+E como eu uso o Scrum, eu quero
+incrementar.
+Então, eu não quero só o back-end.
+Eu quero um back-end com front-
+end, uma parte funcional da
+aplicação.
+E aí, a gente integra,
+vai fazendo interativa e
+incrementar ao longo do semestre
+até finalização do...
+do desenvolvimento.
+Então, totalmente apartado. O
+acontece? Os alunos têm que
+correr por fora.
+Outra questão é...
+E aí, é um dos principais
+problemas enfrentados, né?
+Existem alunos que reprovam a
+disciplina e aí não pode fazer...
+Por exemplo, pode fazer PIS,
+mas não está fazendo gerência de
+projetos. Sim.
+Então, a equipe, ela fica...
+Ela acaba ficando granularizada
+demais e acaba não aproveitando
+o mesmo projeto,
+que seria um projeto integrado,
+em todas as disciplinas que eu
+estou fazendo.
+Então, tem alunos que não estão
+fazendo...
+Estão fazendo um projeto em PIS,
+mas estão fazendo outro em
+mobile, outro em gerência,
+outro em arquitetura, porque não
+conseguem integrar.
+Porque a equipe está... Sabe? Tem
+pessoas, não tem pessoas e
+acabam...
+Al tem também até o contrário,
+né? Uns que já fizeram PIS e não
+fizeram... E outro, né?
+Exato. E um que já fizeram o outro,
+já tem uma bagagem grande e
+vai, vai, deixa PIS lá pro final.
+Porque, como essas disciplinas,
+elas só são...
+Como é que eu posso dizer?
+Não é com requisito.
+Elas não têm nenhuma barra uma
+entre as outras. Sim.
+Então, eu posso fazer na frente ou
+atrás, eu não vou fazer,
+enfim, né? Al fica toda essa
+dificuldade de gerir.
+Aí, quem fica com essa
+dificuldade? Acaba sendo os
+alunos. Os
+alunos ficam nessa de negociar
+com os professores das outras
+disciplinas,
+se eles conseguem ou não
+aproveitar o projeto de projeto
+integrado.
+Sim, sim. Eu lembro que teve até
+uma...
+Acho que a Leonara, quando eu
+estava em gerência, na metade,
+por meio, ela não queria aceitar o
+PIS 3.
+A Rainara. É, a Rainara.
+É, a Rainara. Aí, da metade pro fim,
+ela, não, então, bora aceitar o
+projeto de PIS 3.
+Ah, professor, na metade do
+caminho, abandona.
+Então... Tipo isso. Então, quais são
+as dificuldades,
+assim, que a senhora observa
+quando os estudantes,
+eles precisam aplicar no projeto,
+conteúdos estudados em outras
+disciplinas?
+Quais são, assim, o que é que a
+senhora vê,
+assim, de dificuldades que eles
+sentem?
+Assim, a dificuldade mesmo é mais
+a sobrecarga,
+de ter que fazer muitos trabalhos,
+né?
+Vocês fazem, eu acho que, seis,
+cinco, seis disciplinas,
+normalmente, na grava.
+Como não ter a integração, de fato,
+com o projeto integrado,
+acaba que tem bastante outros
+trabalhos concorrendo com a
+execução do projeto.
+Mas, assim,
+eu percebo que acabam eles vindo
+muito maduros, né?
+Porque como a disciplina não é
+uma disciplina teórica,
+mas é uma disciplina prática,
+e aí a gente tem todo um
+momento,
+né, uma orientação pro
+desenvolvimento,
+eu vejo essa maturidade, né, no
+realizar.
+Só que é... É realizar, vamos dizer
+assim, mais lento,
+por causa da sobrecarga. Sim.
+Sobrecarga. É mesmo. Uma pessoa
+ficar fazendo projetos diferentes,
+faz quatro projetos de uma vez...
+Exato.
+Ainda tem as outras disciplinas
+que não são concomitantes,
+né? E tem a parte teórica que você
+tem que aprender,
+então tem muita coisa, né,
+concorrendo al com o tempo.
+Talvez eu quase reprove em IA, por
+causa disso.
+Fiz, peguei oito matérias e...
+Tem, oito. É muito. É, eu fiz demais.
+Sim, agora eu vou sair dessa parte,
+né, de integração, agora eu vou pra
+parte de acompanhamento
+dos projetos e a aprendizagem dos
+alunos.
+Com isso eu pergunto, quais são as
+evidências,
+quais evidências você costuma
+observar pra identificar se os
+estudantes,
+se eles compreenderam
+e conseguiram aplicar os
+conhecimentos trabalhados nas
+disciplinas?
+Tá.
+Conhecimento, ele é uma coisa
+muito subjetiva, né?
+Então, assim, eu não tenho
+questões teóricas
+sendo realizadas ao longo da
+minha aula.
+O que eu digo pra eles, né?
+Eu preciso ver o código
+funcionando.
+Como você fez isso, dá teus pulos.
+Mas o que eu uso de evidência.
+Eu questiono, né, por que isso foi
+feito desta forma.
+O que... Eu vou resumir.
+Eu quero que o aluno, ele tenha...
+Um pensamento crítico. Não é só
+me entregar um sistema
+funcionando.
+Não é só me entregar um sistema
+bonito.
+Eu quero entender as decisões que
+foram tomadas.
+Por que isso daqui foi feito dessa
+forma, né?
+E aí eles começam a explicar do
+jeito de cada um, né? Vai depender
+de cada um.
+Mas eles começam a explicar por
+que o requisito tal pede,
+por que a, sei lá, da arquitetura...
+A que a gente desenhou tem que
+ser desse jeito,
+por que um framework ou
+um API não está disponível.
+Então, eu consigo compreender a
+articulação, não no que ele
+entregou,
+mas na tomada de decisão que foi
+feita pra
+que ele me entregasse aquele
+produto final.
+E isso pode parecer até
+despretensioso,
+mas é muito...
+Consome muito do aluno.
+Porque ele... Ele tem que entender
+o que ele fez,
+por que ele fez e por que aquilo
+funciona, né?
+Então, ele tem que se apossar e se
+apropriar do projeto dele.
+Isso é uma das coisas.
+As outras coisas que eu...
+Outra coisa que eu faço é estipular
+papéis. Então, por exemplo,
+atualmente,
+eu estou estipulando papel pra
+cada um dentro do time.
+Então, quem é o pior? É você?
+Então, me diga.
+Não entregou esse card. Por que
+esse card não entregou?
+Vamos entender o que foi que
+aconteceu.
+Não é só não entregou porque não
+teve tempo,
+mas por que não teve tempo? Por
+causa disso, disso e disso.
+Quem é o que há? Me traz aqui o
+plano de teste.
+Passou todo? Não passou? Voltou?
+Criou isso? Então, assim,
+tudo tem que estar em harmonia.
+O time todo tem que estar em
+harmonia.
+Então, o que eu quero, né?
+Se a pessoa aprendeu a
+desenvolver, isso é papel do
+professor?
+professor de web, de mobile, que
+está lá ensinando, certo?
+Se a pessoa aprendeu a fazer
+teste, isso é o professor de V&V
+que está avaliando.
+O que eu quero? Saber se eles
+conseguem trabalhar em equipe,
+fazer um planejamento e entregar
+o que planejou da
+forma como eles disseram que ia
+fazer, com qualidade,
+dentro do tempo, né? Então, são
+essas questões que eu avalio.
+Eu não vou avaliar, ah, você
+aprendeu a fazer um crude.
+Isso é o professor de
+desenvolvimento.
+Eu quero saber, mas por que você
+fez esse crude?
+Por que isso deveria ser feito
+dessa forma, dentro do projeto,
+sabe?
+Então, a minha visão é de um
+gestor de projeto e produto.
+Não é gestor de conhecimentos
+técnicos.
+Isso fica nas casinhas dos
+professores.
+Mas a gente consegue ver, porque
+se ele não sabe explicar,
+ele não sabe executar.
+Sim. A Sari falou um pouco ali
+sobre, gerência de configuração,
+gerência de projeto, né? Essa parte
+de divisão aí de papéis, né?
+P.O., dev, front, dev, back, enfim.
+Isso é parte de gerência.
+Só que aí, ela só, a gente, né?
+Os estudantes só pegam ela junto
+com PIS 3. 3.
+3. Só que 1 e 2 não pegam. É.
+Esse é um problema, sabe? Eu
+acredito que gerência de projetos,
+ele poderia ser antes, né?
+Ou durante Projeto 1.
+Pra eu aprender a ter uma gestão
+do meu projeto. E aí, por exemplo,
+se faz junto
+com o Projeto 1, Projeto 2 e
+Projeto 3, eu já aprendi.
+Eu só aplico aquilo que eu aprendi.
+Não faz sentido eu passar pro
+Projeto 1, Projeto 2,
+e só aprender gestão em Projeto 3.
+Sendo que, quando eu comecei
+Projeto 3 esse semestre,
+eu peguei minha turma de Projeto
+2, do semestre passado.
+Então, eles já estavam
+acostumados com a minha
+metodologia.
+O que eu disse pra eles?
+Eu não vou ensinar a vocês algo
+que eu ensinei no semestre
+passado.
+A ideia é que a gente esteja
+construindo, né?
+Conhecimento, uma base de
+conhecimento.
+Então, por exemplo, no semestre
+passado, Projeto 2, eu ensinei
+a fazer o play de poker, né?
+Eu ensinei a fazer o play mesmo
+da...
+do... da sprint.
+Então, como é a gente faz um play,
+como funciona,
+como a gente divide os papéis e tal
+e tal.
+Essa, eu disse assim, vocês
+aprenderam. Então, vocês
+apliquem.
+Eu não vou ficar cobrando, a cada
+semestre, um play.
+Vocês precisam fazer.
+Então, a ideia é que nós, né?
+Nós consigamos consolidar,
+porque se o aluno passou, significa
+que eu estou atestando
+que ele tem o conhecimento
+necessário pra seguir em frente.
+Então, consolidei a disciplina de
+gerência de projeto,
+eu preciso mais dois, três projetos
+pela frente.
+Então, eu uso esse conhecimento.
+Se eu jogar lá pro final, acaba que
+eu desperdicei
+os dois projetos anteriores, porque
+eles não sabiam gerenciá-los.
+Gerencia. É, é tanto que... É,
+muitos equipes fazem isso.
+Estudam...
+Tipo, aí a senhora ensinou,
+né? Eles a seguir toda a cerimônia
+do Scrum.
+Al, tem equipes que elas
+descobrem sozinhas, né?
+Estudando.
+Estudando, tem o manual lá do
+Scrum.
+Aí, ou seja, pega o PIS
+1, PIS 2, aí chega lá na gerência de
+projeto junto,
+que é junto com o PIS 3,
+e já sabe tudo sobre o Scrum, né?
+Al, chega lá, meio que fica fácil pra
+eles.
+Mas, seria bom se eles
+aprendessem junto
+com o PIS 1, ou antes, né? Exato.
+E tem várias disciplinas que seria
+bom que isso acontecesse,
+concorda?
+Concordo.
+Bom, que tipo, assim, de...
+Você vê retrabalho nos PIS que a
+senhora dá.
+Tipo, que tipo de retrabalho você
+costuma observar durante os
+projetos?
+Na sua percepção, quais são as
+principais causas dessa situação?
+É porque eu tive um aluno que ele
+fez um relato,
+né? Que ele falou que teve
+bastante retrabalho,
+principalmente em PIS 1.
+Porque alguns conceitos só foram
+compreendidos ao final da...
+Tipo, por exemplo, de projeto
+detalhado,
+né? E chegou em PIS 1, no final da
+disciplina,
+como ele não sabia algumas
+práticas,
+né? Então, ele teve que... Ele gerou
+alta complexidade e retrabalho.
+Então, é por isso que eu quero
+fazer essa pergunta.
+É, pronto. A percepção
+do aluno, ela casa muito com isso
+que a gente estava falando.
+Que tem algumas disciplinas que a
+gente só vai aprender o conceito lá
+no final do semestre.
+Só que projeto está rodando e eu
+não tenho ainda essa maturidade,
+esse conhecimento. Sim.
+E aí, o retrabalho é desenvolver
+todo um fluxo com o
+conhecimento
+que eu tinha no momento, só que
+eu adquiri ele depois.
+Então, eu tive que refazer muita
+coisa,
+principalmente porque esses
+alunos... Como a gente tem
+clientes externos,
+normalmente a gente tem clientes
+externos, a gente faz o quê?
+Esse cliente acaba acompanhando
+a equipe durante todos os três
+projetos, né?
+Então, projeto 1, aí eu evoluo para
+projeto 2,
+evoluo para projeto 3. De acordo
+com as tecnologias que são...
+Exigidas em cada um desses
+projetos.
+E aí, tem um retrabalho de quê? De
+refazer,
+porque agora eu vou recorrigir, né?
+Melhorar o código, melhorar
+estrutura.
+Então, acredito que o retrabalho
+seja isso.
+É transparente para mim, né? Para
+mim, Leonara,
+que não peço para ver código, eu
+quero ver funcionando.
+Isso acaba sendo transparente.
+Mas para uma qualidade de
+código,
+e principalmente para quem pede
+código como professor nas
+disciplinas,
+pede, aí eles vão ter que refatorar
+tudo para
+se adequar que é pedido.
+Entendeu?
+Porque assim, sem projeto, logo na
+primeira...
+Na primeira semana, não.
+Mas no começo do primeiro mês, a
+gente já pede entrega.
+Então, é entrega, entrega, entrega,
+entrega, entrega. Porque não tem
+aula teórica.
+É entrega, entrega, entrega,
+entrega, Aí o professor,
+normalmente, o que ele faz? O
+professor das disciplinas teóricas.
+A primeira parte do semestre, já
+dois meses,
+essa teoria, teoria, teoria, teoria.
+Teoria, provas.
+Al projeto fica lá no último.
+Só que eu já venho entregando
+aqui, ó.
+Al eu aprendi uma coisa lá,
+sei lá, no fim do terceiro mês.
+Tudo que eu fiz, por mais que
+funcione,
+está errado para o professor de
+teoria.
+Porque ele ensina uma coisa
+depois. E aí eles têm que refatorar.
+Tem que refatorar no final. Exato.
+Por isso era bom a pessoa saber
+antes do que entrar.
+Exato. poupar retrabalho.
+Por exemplo, em PIS 1, né? Até
+como o Jefferson disse.
+Ele falou que em PIS 1, parece que
+requisito é antes.
+O povo, quando chega no PIS 1, ele
+faz o requisito bom.
+Só que quando você vai para PDS,
+que é junto, PDS só ensina no final.
+Ou seja, a pessoa tem um
+retrabalho ali na parte de
+modelagem,
+né? Exato. parte detalhada ali de
+software.
+Eu senti, por exemplo, no projeto
+1, eu senti muito o detalhamento
+dos diagramas muito fracos. Fraco.
+Aí agora, no meio do semestre,
+agora, né? Semana passada.
+Eu pedi uma segunda versão do
+diagrama. Eu ainda não corrigi.
+Mas eu vou até ver. Eu tenho
+certeza que a maturidade
+aumentou.
+Aumentou. Eles melhoraram. Já
+está no final, né? É.
+E aí que entra o retrabalho,
+né? Até a parte de diagrama pode
+mudar.
+Exato. Exato. Bom, acho que
+vamos para as duas perguntas
+finais.
+Eu quero saber se a sua tem
+alguma mudanças na
+organização do currículo, no
+planejamento entre docentes
+ou nas práticas pedagógicas que
+podem melhorar,
+que poderiam melhorar a
+integração
+entre as disciplinas e a experiência
+de aprendizagem dos estudantes.
+Lógico que sim. Primeiro, né?
+Como a gente já sabe que na grade
+tem projetos integrados, né?
+O ideal seria os professores que
+estão alocados nas disciplinas
+que são integradas
+com o projeto integrado ter um
+planejamento coletivo,
+né? Sabe?
+O planejamento onde todo mundo
+possa concordar
+no que aquilo, como aquilo deve
+ser ministrado.
+Eu vou dar exemplo novamente.
+Mobile, o professor quer todo o
+beck.
+Eu não posso pedir só beck, né?
+Eu tenho que pedir incrementos.
+Então,
+se existisse um planejamento
+coletivo, por exemplo, projeto
+3, projeto 3, mobile, arquitetura e
+qualidade.
+Não, qualidade não, é gerência.
+Se essas quatro disciplinas, nós
+professores sentássemos.
+Ah, eu planejo isso, vou fazer
+tantas sprints.
+Ah, então
+eu posso, você pode cobrar isso de
+gerência nessa sprint aqui.
+Isso de arquitetura nessa daqui.
+Opa, eu preciso da documentação
+no primeiro mês,
+porque eu não posso desenvolver
+sem documentar.
+Se dá, você está dando
+arquitetura.
+O que é eu posso pedir aqui? Dá
+certo.
+Ah, então eu vou antecipar essa
+aula aqui para
+dar tempo para eles aprenderem.
+Entendeu? Então, eu acho que a
+minha sugestão, temos projetos
+integrados.
+Ok, já faz parte do currículo. Então,
+vamos traçar métodos que apoiem
+o planejamento estratégico dos
+professores.
+O alinhamento do que é a
+disciplina,
+para que os alunos eles não
+sofram tanto.
+Não tenham tanto retrabalho.
+Nesse sentido. O segundo ponto
+que eu acho,
+que é justamente o que a gente
+falou.
+De não conseguir aproveitar
+nessas disciplinas.
+Eu acho que falta uma amarração
+entre
+as disciplinas para que eu faça o
+projeto integrado.
+Então, por exemplo. Tem gente que
+está fazendo PS1
+comigo, que já está fazendo a
+disciplina de gerência
+de projetos, que é lá de PS3. Está
+na frente.
+Então, quando ele fizer PS3, ele já
+vai ter feito.
+Então, não faz sentido.
+Al, eu acho que precisaria, sabe,
+ter uma amarração.
+Faz essa para poder fazer essa.
+Que são os pré-requisitos.
+Eu não sei se tudo deve ser pré-
+requisito de tudo.
+Porque senão, também, se você
+reprovar
+uma, você fica 10 anos na
+universidade.
+Mas não tem nenhum. Tipo assim,
+nenhum é pré-requisito de nada.
+Tanto é que eu tenho aluno que
+está fazendo PS1 e PS3
+no mesmo semestre. Al,
+eu digo, como é que pode?
+Por quê? Porque em PS3, eu vou
+cobrar essa maturidade.
+PS1, eu vou cobrar essa
+maturidade.
+São maturidades diferentes. Como
+é você está fazendo no mesmo
+semestre?
+Não é legal.
+Então, eu acho que não pode ser
+nem 8, não ter nada.
+Nem 80 ser tudo. Tem que ter
+alguma liga
+aqui que faça essa engrenagem,
+sabe, girar perfeitamente.
+Em relação ao ponto 1, eu tenho
+uma dúvida.
+Tipo, em PS1, que a senhora dá...
+Não. É, PS1 e PS3
+que a senhora dá e PS2 que a
+senhora deu.
+Vocês, docentes.
+A senhora, antes de iniciar, tipo,
+antes da primeira semana de aula.
+A senhora, tipo, faz um
+planejamento sozinha.
+Então, a senhora acha que poderia
+ter, tipo, nessa semana de
+planejamento.
+A senhora, tipo, poderia ser feita
+uma reunião com os professores
+das disciplinas que vão auxiliar os PIES.
+Vocês poderiam fazer uma reunião,
+né? Isso poderia ser, sei lá, de
+acordo com o PPC.
+Poderia botar lá e fazer uma
+reunião de planejamento de vocês.
+De todos os docentes que vão
+auxiliar o PIS.
+E também ter, tipo, sei lá, um
+grupo.
+Porque sempre o PIS tem um
+grupo com todos os alunos.
+E bota os professores das
+disciplinas para poder, sei lá.
+Para poder, por exemplo, vocês
+terem uma maior comunicação,
+não é não? Entre os docentes.
+É uma boa... Pois é, acho que o
+problema
+aí é justamente a comunicação
+entre os docentes.
+A gente não tem. Mas, antes da
+gente conversar. Disciplina.
+Todos os professores. Eles fazem o
+seu planejamento.
+Qual dia eu vou dar qual aula. Qual
+dia vai ser prova.
+Qual dia vai ser isso e aquilo outro.
+E eu tenho o meu também, né?
+Deixa eu até ver aqui. Eu te mostro
+se eu achar rápido.
+Até porque a gente tem feriado.
+A gente tem muitas coisas. Opa,
+cadê?
+Muitas coisas que podem
+influenciar o nosso calendário.
+E está tudo bem. Entendeu? Sim.
+E aí, por exemplo.
+Eu vou compartilhar minha tela, tá
+bom? Tá bom.
+Está vendo? Estou, estou vendo.
+Aqui, olha.
+Os dias, né? Das aulas.
+Aí eu digo o que é o planejamento,
+o que é eu quero.
+Que seja dado, cobrado.
+Aqui é o entregável. Ou seja, nesse
+dia.
+Está aqui, olha. A arquitetura de
+software.
+Eu pedi logo na terceira aula ver o
+documento arquitetura.
+Eles ficaram loucos.
+Por quê? Porque o Siddhartha, que
+é o professor,
+não tinha dado ainda nenhum
+conteúdo
+que ajudasse eles a fazerem esse
+documento.
+E aqui eu boto o peso.
+Por exemplo, essa entrega vai valer
+esse peso aqui.
+A gente tem duas avaliações, AV1 e
+AV2, com seus respectivos pesos.
+Então, tudo isso eu planejo antes.
+Não é chegar no dia sem saber o
+que fazer, né?
+Então, todos os professores, eles
+fazem isso.
+Dessa forma ou de uma forma
+diferente, mas eles fazem.
+E aí, todos os alunos,
+eles recebem, né? De todas as
+disciplinas.
+Só que recebe no primeiro dia de
+aula.
+E o que é importante, eu acho,
+sabe assim?
+Antes disso, os professores,
+quando estivessem planejando
+isso aqui, eles
+se conversassem para que
+estivesse tudo alinhado.
+Al, o Siddhartha ia dizer, não,
+não dá para ver um de arquitetura
+ser agora.
+Sei lá, troca, pede primeiro os
+requisitos,
+pede primeiro a prototipação e
+depois a arquitetura.
+porque ai daria um tempo para eu
+ensinar ele.
+Mas só que eu não sabia, sabe?
+Eu não tinha essa percepção,
+porque não houve essa
+comunicação.
+Então, eu acho que sim, ter essa
+comunicação e
+esse planejamento prévio com os
+professores é importantíssimo.
+Prévio e durante, né? Prévio e
+durante.
+Bom, existe algum aspecto da sua
+experiência com os PIS que você
+considera
+importante para essa pesquisa e
+não foi abordado nas perguntas
+anteriores?
+Qualquer adicional que possa se
+ajudar.
+Assim, como professora de PIS,
+né? Eu vejo que é muito
+importante essa
+disciplina para a consolidação do
+conhecimento,
+principalmente porque a gente
+tem essa carga de extensão
+e a gente tem clientes reais, né?
+Sim.
+Para os alunos,
+eu vejo que como também não
+tem uma carga teórica...
+Só um minuto. Tá.
+Como não tem carga teórica,
+só tem carga prática, os alunos,
+eles têm que, de fato,
+ter uma maturidade maior. Então,
+eu acho que isso ajuda muito, né?
+Eles a desenvolverem essas skills.
+Tanto hard skills como soft skills,
+né?
+As hard skills são esses
+conhecimentos técnicos
+que eu acho que eles já adquirem
+nas disciplinas,
+mas o fator principal
+de PIS é que eles desenvolvem as
+soft skills.
+E isso nenhuma disciplina ensina.
+É. Ensina não.
+Então, as soft skills, que é
+comunicação, trabalho
+em equipe, gestão de tempo,
+gestão de custo.
+É. Gestão de...
+Até mesmo conversar
+com o cliente, você saber
+comunicar, né?
+Imagina, tu é da computação, teu
+cliente...
+Eu tenho um pessoal que é cliente
+da química,
+o cliente é da nutrição.
+Então, fala-se línguas diferentes e
+você tem que transformar
+esse connecimento,
+né? Em algo que se torne
+requisitos e depois que se torne...
+E produto.
+É uma habilidade, assim, impar,
+que eu acho que PIS,
+ela favorece demais esse
+desenvolvimento, né?
+Então, eu acho que é isso.
+O que eu não falei antes e que eu
+gostaria de reforçar,
+o desenvolvimento das soft skills
+dos alunos.
+Você ver alunos mais maduros ao
+longo do semestre,
+né? E eu que peguei,
+por exemplo, alunos de PIS 2
+semana passada e estou
+continuando
+com eles, eu já vi uma maturidade
+muito grande deles, né? Então,
+todos eles agora sabem fazer o
+playing poker, sabe fazer a playing,
+sabe quebrar cards quando temos
+cards grandes,
+sabe ver questão de eles não
+serem...
+Eles serem cards...
+Como é eu posso dizer? Que não
+são...
+Que não são dependentes uns dos
+outros.
+Então, essas habilidades técnicas...
+É... Você acaba...
+Você consegue ganhar com o
+exercício,
+né? Que dentro de uma...
+Historinhas.
+Você acaba sendo menor o tempo
+de exercício.
+Então, PIS ajuda esses exercícios
+técnicos,
+mas também você ganha essa
+maturidade, tipo, professora,
+o menino está se escorando. O que
+é que eu faço?
+Porque você vai precisar. Então,
+temos essa habilidade de conversar,
+de trabalhar na equipe, de cobrar,
+de...
+Uma sprint é mais Um vou colocar
+mais cards.
+Um sprint é menor, vou tirar cards,
+né? E essas habilidades
+acabam que nas disciplinas
+teóricas não se trabalha tanto.
+Então, acho que é isso. O melhor,
+maior contribuição
+de PIS é trabalhar soft skills. Soft
+skills.
+É isso mesmo. Teve um avanço.
+A pessoa chega no mercado, né?
+Tipo, já sabe de tudo.
+Sabe de Scrum, sabe de tudo. É
+importante.
+E só falou uma coisa bem
+importante que eu nunca tinha
+pensado,
+que era a parte de... comunicação
+com o cliente.
+Acho que é por isso que, hoje em
+dia, muitos devs,
+eu acredito que muitos, né?
+Porque muitos estão querendo
+meio que ser CNPJ e ser
+independentes,
+né? Conversar com o cliente.
+Porque acho que muitos dos
+desenvolvedores,
+eles têm esse problema de
+comunicação com o cliente.
+É tanto que essas empresas
+grandes têm um time de
+desenvolvimento,
+time de vendas.
+É separado, né? Hoje em dia, tem
+muitos desenvolvedores que eu
+sigo,
+né? Que tem essa... Que faz de
+tudo.
+Exatamente. Chega lá, chega lá
+pessoalmente mesmo, lá no
+estabelecimento,
+faz a venda e dá tudo certo, né?
+Eu nunca tinha pensado nisso.
+Bom ponto.
+Mas é, mas é importante, porque
+eu preciso compreender. É o
+que eu disse, não é só desenvolver
+o sistema e ele funcionar.
+Ele é funcionar para aquilo que foi
+pedido.
+Exato. E eu entender, eu tenho...
+Para eu desenvolver certo, tenho
+que entender o cliente.
+É, até para vender.
+Eu lembro do Arena Hub, né? Que
+nós desenvolvemos.
+Só que, beleza, desenvolvemos.
+E aí? Para botar no ar, né? Para a
+produção.
+E aí? Agora tem que fazer o
+marketing,
+que é para os clientes, que é para
+os clientes virem.
+E aí? É mais... Outros 500, né?
+Outros 500. Esse PS ainda não
+consegue trabalhar. Mas seria
+interessante.
+É, não consegue. Juntar isso com
+empreendedorismo, por exemplo.
+Empreendedorismo.
+É, essa eu achei
+empreendedorismo um pouco
+fraco.
+Ei, eu vou ter que... Eu tenho outra
+reunião.
+Não, tá bom. mais alguma
+pergunta? Essa foi a última
+pergunta.
+Só usar adicionais.
+Obrigado, viu, Leonara? De nada.
+Parabéns, Sávio, al pela pesquisa.
+Eu acho que vamos colher
+bastante coisas legais.
+Vamos sim, graças a Deus. Tchau,
+boa tarde. Tchau, Boa tarde.

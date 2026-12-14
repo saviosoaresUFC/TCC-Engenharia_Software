@@ -1,30 +1,10 @@
 \chapter{Fundamentação Teórica}
 \label{cap:fundamentacao-teorica}
 
-Para entender como a união de diferentes disciplinas ajuda a criar soluções de
-software melhores e mais eficientes, é preciso apresentar a base teórica desta
-pesquisa. Este capítulo discute a mudança de um modelo de ensino dividido em
-matérias isoladas para uma visão integrada, a importância das metodologias
-ativas para dar protagonismo ao estudante e como isso acontece na prática por
-meio do Projeto Integrador no curso de Engenharia de Software.
+Para entender como a conexão entre as disciplinas influencia a aprendizagem e a formação dos alunos na área de computação, este capítulo apresenta a base teórica da pesquisa\revverde{, abordando a transição do ensino tradicional dividido para a integração curricular (diferenciando multidisciplinaridade e interdisciplinaridade), o papel das metodologias ativas com foco na Aprendizagem Baseada em Projetos (ABP) e, por fim, o aprendizado colaborativo e a formação prática em Engenharia de Software}.
+Para fundamentar a análise de como a articulação entre componentes curriculares influencia a aprendizagem na área de Computação, este capítulo apresenta os referenciais conceituais da pesquisa. Discutem-se inicialmente a transição do ensino fragmentado para a integração curricular, diferenciando multidisciplinaridade e interdisciplinaridade; em seguida, examinam-se as metodologias ativas com ênfase na Aprendizagem Baseada em Projetos (ABP); por fim, abordam-se as práticas colaborativas, o desenvolvimento ágil e os desafios contemporâneos na formação prática em Engenharia de Software.
 
-A assertividade no desenvolvimento de software — ou seja, a capacidade de
-entregar exatamente o que é necessário da melhor forma possível — não depende
-apenas de saber programar. Ela depende da capacidade de fazer as diferentes
-áreas "conversarem" entre si. \citeonline{silva2024processo} destacam que,
-quando as barreiras entre os conhecimentos são derrubadas, as soluções criadas
-se tornam muito mais funcionais e adequadas.
-
-Nesse cenário, o protagonismo do aluno é o que garante que a integração
-funcione. Como afirma \citeonline{ribeiro2025interdisciplinaridade}, quando o
-estudante assume o comando do seu aprendizado e usa a interdisciplinaridade
-como ferramenta, ele desenvolve um pensamento crítico que permite criar
-soluções que realmente funcionam no mundo real. Portanto, integrar matérias
-como banco de dados, arquitetura e testes de forma simultânea não é apenas um
-método de ensino, mas a estratégia central para formar profissionais capazes de
-entregar tecnologia de alta qualidade e com valor real para a sociedade.
-
-\section{Do Ensino Dividido à Integração de Saberes: Multidisciplinaridade e Interdisciplinaridade}\label{sec:do-ensino-dividido}
+\section{Integração Curricular, Multidisciplinaridade e Interdisciplinaridade}\label{sec:do-ensino-dividido}
 
 Historicamente, o ensino superior foi organizado de forma muito fragmentada,
 separando o conhecimento em áreas isoladas. Segundo
@@ -36,234 +16,100 @@ estudos em áreas específicas no passado, hoje ele prejudica a formação prát
 No desenvolvimento de software, criar um aplicativo exige, ao mesmo tempo,
 conhecimentos de lógica de programação, facilidade de uso, regras de negócio e
 infraestrutura \cite{paulista2018desenvolvimento}.
+Historicamente, o ensino superior estruturou-se de maneira compartimentada, dividindo o conhecimento em disciplinas autônomas. Segundo \citeonline{ribeiro2025interdisciplinaridade}, essa organização fragmentada dificulta que os estudantes mobilizem os conteúdos aprendidos para solucionar problemas reais, os quais raramente se limitam a uma única especialidade. Embora a especialização disciplinar tenha favorecido o aprofundamento teórico em campos específicos, o isolamento entre as matérias compromete a formação profissional aplicada. Na Engenharia de Software, por exemplo, conceber um sistema funcional demanda articular simultaneamente lógica de programação, requisitos de negócio, usabilidade, persistência de dados e arquitetura \revatual{\cite{sommerville2011engenharia, paulista2018desenvolvimento}}.
 
 Para resolver essa divisão, a literatura recomenda integrar as matérias, com
 destaque para os conceitos de multidisciplinaridade e interdisciplinaridade. A
 multidisciplinaridade acontece quando várias disciplinas trabalham em um mesmo
 projeto lado a lado, mas cada uma mantém seu próprio foco. De acordo com
-\cite{bentes2024integracao}, usar uma visão multidisciplinar é o que faz a
+\revverde{\citeonline{bentes2024integracao}}, usar uma visão multidisciplinar é o que faz a
 diferença na hora de criar soluções integradas para problemas complexos. Na
 criação de um produto digital, equipes multidisciplinares são necessárias para
-cobrir todas as partes do sistema, mesmo que às vezes enfrentam dificuldades de
-comunicação por não compartilharem a mesma "língua" técnica
-\cite{silva2024processo}.
+cobrir todas as partes do sistema, mesmo que às vezes enfrentem dificuldades de
+comunicação por não compartilharem a mesma \enquote{língua} técnica
+\cite{pinheiro2018processo}.
+Para superar essa fragmentação, a literatura educacional destaca os conceitos de multidisciplinaridade e interdisciplinaridade. A multidisciplinaridade ocorre quando diversas disciplinas abordam um mesmo tema ou projeto paralelamente, porém mantendo suas fronteiras e métodos próprios \revatual{\cite{oliveira2012interdisciplinaridade}}. De acordo com \citeonline{bentes2024integracao}, a articulação multidisciplinar contribui para aproximar diferentes áreas na construção de soluções para problemas complexos. \revatual{No ensino de Computação e Engenharia de Software, projetos que reúnem múltiplos componentes curriculares permitem exercitar diferentes dimensões técnicas de um produto, embora possam enfrentar ruídos quando não há alinhamento prévio de vocabulário, processos e expectativas entre os envolvidos \cite{zorzo2017referenciais, lemos2019ensino}.}
 
 Por outro lado, a interdisciplinaridade vai além e cria uma união real e
 contínua entre os conhecimentos. Como definem
 \citeonline[p.~10]{scherer2011interdisciplinaridade}, a interdisciplinaridade é
-uma "maneira complexa de entendimento e enfrentamento dos problemas" que
+uma \enquote{maneira complexa de entendimento e enfrentamento dos problemas} que
 integra as disciplinas através do diálogo e da negociação constante. Na prática
 da sala de aula, isso significa que a escolha feita na arquitetura de um
 sistema (uma disciplina) afeta diretamente a qualidade do código e a estrutura
 do banco de dados (outras disciplinas). É dessa mistura que o ensino deixa de
 ser apenas a transmissão de regras isoladas e se torna um espaço para o
 desenvolvimento completo do aluno, preparando-o para o mercado.
+Por outro lado, a interdisciplinaridade avança no sentido de estabelecer uma interação recíproca e contínua entre os saberes. Como definem \citeonline[p.~73]{scherer2011interdisciplinaridade}, a interdisciplinaridade constitui uma \enquote{maneira complexa de entendimento e enfrentamento dos problemas} pautada pelo diálogo e pela negociação permanente entre áreas do conhecimento. No contexto acadêmico de desenvolvimento de software, essa relação manifesta-se quando uma decisão tomada na disciplina de arquitetura repercute diretamente na modelagem do banco de dados, na qualidade do código e na estratégia de testes trabalhada nas demais cadeiras. \revatual{Por meio dessa interação entre teoria e prática, o processo educativo supera a mera transmissão de regras isoladas e favorece uma formação integral mais aderente à realidade profissional \cite{oliveira2012interdisciplinaridade, ribeiro2025interdisciplinaridade}.}
 
-Para que essa integração de matérias funcione, é preciso mudar a forma de
-ensinar e de aprender. O modelo tradicional, no qual o professor apenas fala e
-o aluno escuta, não serve para resolver problemas práticos que exigem
-conhecimentos variados \cite{ribeiro2025interdisciplinaridade}. É aí que entram
-as Metodologias Ativas, com destaque para a Aprendizagem Baseada em Problemas
-(PBL) \cite{ribeiro2025interdisciplinaridade}. Essas metodologias mudam a
-rotina comum da sala de aula. Para
+Quando esses conceitos são levados para a organização de um curso, surge a ideia de \textbf{integração curricular}. Enquanto a multidisciplinaridade e a interdisciplinaridade tratam de como diferentes áreas do conhecimento conversam entre si \cite{oliveira2012interdisciplinaridade, scherer2011interdisciplinaridade}, a integração curricular diz respeito a como a universidade monta a sua grade, define a ordem das disciplinas (usando pré-requisitos, correquisitos ou projetos integradores) e planeja o ensino para que o aluno consiga conectar o que aprende ao longo dos semestres \cite{bentes2024integracao, ribeiro2025interdisciplinaridade}.
+\revatual{Quando esses princípios são transpostos para o planejamento institucional de um curso de graduação, configura-se o conceito de integração curricular.} Enquanto a multidisciplinaridade e a interdisciplinaridade descrevem o grau de diálogo epistemológico entre áreas do saber \cite{oliveira2012interdisciplinaridade, scherer2011interdisciplinaridade}, a integração curricular refere-se ao modo como a instituição estrutura sua matriz, define o encadeamento entre pré-requisitos, correquisitos e projetos integradores e organiza o trabalho pedagógico para que o discente conecte os conhecimentos ao longo dos semestres \revatual{\cite{zorzo2017referenciais, bentes2024integracao, ribeiro2025interdisciplinaridade}}.
+
+Porém, vale destacar que apenas colocar disciplinas integradoras no papel (dentro do PPC) não garante que a integração aconteça de forma tranquila na prática. Como explicam \citeonline{scherer2011interdisciplinaridade} e \citeonline{pinheiro2018processo}, conectar conhecimentos de cadeiras diferentes exige alinhamento entre os professores, cuidado com o momento em que cada assunto é ensinado e cobrado, além de diálogo constante no semestre. Por isso, estudar a integração curricular exige olhar não só para o documento oficial do curso, mas também para como os professores e os estudantes sentem essa experiência na prática.
+Entretanto, prever componentes integradores no texto do Projeto Pedagógico do Curso (PPC) não garante que a articulação ocorra sem atritos na sala de aula. \revatual{Conforme apontam \citeonline{scherer2011interdisciplinaridade} e \citeonline{lemos2019ensino}, conectar conhecimentos distribuídos em diferentes disciplinas exige planejamento coletivo entre os docentes, sincronia entre o momento em que os conceitos são ensinados e o momento em que são exigidos na prática e canais contínuos de comunicação durante o semestre letivo.} Assim, investigar a integração curricular demanda confrontar o currículo formalmente prescrito com a experiência vivida por professores e estudantes.
+
+Além do alinhamento entre os docentes, a forma como as ementas são escritas também interfere na integração ao longo do tempo. Quando o documento curricular prende uma disciplina a linguagens ou ferramentas muito específicas, o projeto corre o risco de ficar desatualizado rapidamente frente à evolução da indústria; por outro lado, diretrizes curriculares mais abertas permitem que os professores ajustem as tecnologias sem perder o objetivo formativo da matéria.
+\revatual{Além da coordenação docente, a redação das ementas curriculares também exerce influência direta sobre a sustentabilidade da integração ao longo dos anos. Conforme orientam os Referenciais de Formação para os Cursos de Graduação em Computação da Sociedade Brasileira de Computação \cite{zorzo2017referenciais}, os projetos pedagógicos devem priorizar competências e fundamentos duradouros em vez de engessar o currículo em linguagens ou ferramentas específicas, evitando a rápida obsolescência tecnológica frente à evolução da indústria de software.}
+
+\section{Metodologias Ativas e Aprendizagem Baseada em Projetos (ABP)}\label{sec:metodologias-ativas-abp}
+
+Outro ponto importante é diferenciar \textbf{integração curricular} de \textbf{metodologias ativas de aprendizagem}. Apesar de muitas vezes aparecerem juntas, elas não significam a mesma coisa: a integração curricular tem a ver com a estrutura da grade do curso e como as disciplinas se conectam, enquanto as metodologias ativas são as formas de dar aula e conduzir o aprendizado dos alunos \cite{bacich2018metodologias}. Um professor pode usar metodologias ativas dentro de uma única matéria isolada, assim como um curso pode ter disciplinas integradas na grade que acabam sendo conduzidas de forma tradicional. Mesmo assim, a literatura mostra que juntar um currículo integrado com metodologias ativas aumenta a participação dos alunos e ajuda a dar mais sentido ao conteúdo estudado \cite{bacich2018metodologias, ribeiro2025interdisciplinaridade}.
+\revatual{Na análise de currículos orientados a projetos, importa distinguir conceitualmente integração curricular e metodologias ativas de aprendizagem.} Embora frequentemente caminhem juntas, essas noções atuam em dimensões distintas: a integração curricular diz respeito à arquitetura da matriz e às conexões entre disciplinas, ao passo que as metodologias ativas correspondem às estratégias pedagógicas adotadas para conduzir o processo de ensino e aprendizagem \cite{bacich2018metodologias}. Um docente pode aplicar metodologias ativas no interior de uma disciplina isolada, assim como um currículo formalmente integrado pode ser conduzido de maneira expositiva tradicional. Ainda assim, a literatura demonstra que combinar currículos integrados com metodologias ativas amplia o engajamento discente e atribui significado concreto aos conteúdos teóricos \cite{bacich2018metodologias, ribeiro2025interdisciplinaridade}.
+
+O modelo tradicional, no qual o professor apenas fala e
+o aluno escuta, mostra-se limitado para preparar estudantes diante de problemas práticos que exigem
+conhecimentos variados \cite{ribeiro2025interdisciplinaridade}. É nesse cenário que entram as metodologias ativas, explicadas por \citeonline{bacich2018metodologias} como práticas de ensino que tiram o estudante da posição de apenas ouvir e o colocam como agente principal na busca por soluções, na tomada de decisões e na construção do conhecimento, com a orientação do professor. Para
 \citeonline{ribeiro2025interdisciplinaridade}, o uso de metodologias ativas
-"favorecem aprendizagens profundas e competências amplas". No ensino de
-tecnologia, isso imita os desafios reais das empresas de software. Quando os
-alunos recebem um problema aberto, como criar um sistema para organizar as
-demandas de um cliente real, eles precisam buscar os conhecimentos de várias
-matérias simultâneas para conseguir criar uma solução que funcione.
+\enquote{favorecem aprendizagens profundas e competências amplas}. No ensino de
+tecnologia, isso aproxima a vivência acadêmica dos desafios enfrentados no desenvolvimento profissional de software. Quando os
+alunos recebem um problema aberto, como conceber um sistema para atender às
+demandas de um cliente real, eles precisam mobilizar os conhecimentos de várias
+matérias para construir uma solução viável.
+O ensino centrado exclusivamente na exposição docente mostra-se insuficiente para preparar estudantes diante de problemas abertos que exigem tomada de decisão e síntese de múltiplos conteúdos \revatual{\cite{lemos2019ensino, ribeiro2025interdisciplinaridade}}. Nesse cenário inserem-se as metodologias ativas, definidas por \citeonline{bacich2018metodologias} como abordagens pedagógicas que deslocam o estudante da condição de receptor passivo para a posição de protagonista na investigação de problemas, na escolha de soluções e na construção do conhecimento sob mediação docente. Para \citeonline[p.~6]{ribeiro2025interdisciplinaridade}, tais práticas \enquote{favorecem aprendizagens profundas e competências amplas}. \revatual{Na educação em Engenharia de Software, quando os estudantes recebem o desafio aberto de conceber um sistema para atender às necessidades de um usuário ou cliente real, eles precisam articular saberes de diversas disciplinas para viabilizar uma solução funcional \cite{bender2014aprendizagem, santiago2023proposta}.}
 
-Esse esforço gera o protagonismo do estudante, que é o fator principal para um
-aprendizado de qualidade, pois faz o aluno deixar de ser um espectador e passar
-a ser o centro do próprio aprendizado \cite{ribeiro2025interdisciplinaridade}.
-O aluno protagonista entende o motivo de estar estudando aquele assunto, pois
-vê a teoria sendo aplicada na hora. Como reforça
-\citeonline{bentes2024integracao}, as universidades têm o dever de formar
-profissionais que saibam se adaptar e que consigam usar o que aprenderam em
-diferentes situações. Assim, ao invés de aprender apenas a usar uma ferramenta,
-o estudante ganha a flexibilidade necessária para inovar e criar produtos de
-software realmente úteis.
+Nos textos em inglês, a sigla \textit{PBL} costuma ser usada tanto para \textit{Problem-Based Learning} (Aprendizagem Baseada em Problemas) quanto para \textit{Project-Based Learning} (Aprendizagem Baseada em Projetos). Para não gerar confusão neste trabalho, será utilizado o termo em português \textbf{Aprendizagem Baseada em Projetos}, representado pela sigla \textbf{\revverde{ABP}}, deixando o termo Aprendizagem Baseada em Problemas apenas para os casos focados na discussão e resolução teórica de problemas específicos sem a obrigação de desenvolver um produto completo.
+\revatual{Na literatura internacional em língua inglesa, a sigla \textit{PBL} é empregada tanto para designar \textit{Problem-Based Learning} (Aprendizagem Baseada em Problemas) quanto \textit{Project-Based Learning} (Aprendizagem Baseada em Projetos) \cite{bender2014aprendizagem, bacich2018metodologias}. Para assegurar precisão terminológica nesta monografia, adota-se a denominação Aprendizagem Baseada em Projetos, abreviada como ABP, reservando-se Aprendizagem Baseada em Problemas para abordagens centradas na análise e resolução conceitual de situações-problema sem a exigência de construção contínua de um artefato ou produto final \cite{bender2014aprendizagem, santiago2023proposta}.}
 
-Embora a Aprendizagem Baseada em Problemas seja muito conhecida, existem outros
-modelos e métodos de trabalho que se alinham perfeitamente com a criação de
-sistemas. A Aprendizagem Baseada em Projetos, por exemplo, exige que os alunos
-construam um produto real do início ao fim
-\cite{ribeiro2025interdisciplinaridade}. No contexto tecnológico, isso
-significa planejar, programar e entregar um software completo e funcional ao
-longo de um semestre.
+Segundo \citeonline{bender2014aprendizagem}, a Aprendizagem Baseada em Projetos (ABP) é uma forma de ensino organizada em torno de projetos reais e desafiadores, em que os alunos trabalham em equipe durante um período mais longo para planejar, pesquisar, tomar decisões e entregar um produto concreto que resolva uma necessidade real. Ao contrário de listas de exercícios simples, a ABP envolve atender a uma demanda ou cliente, reunir conhecimentos de várias áreas, ter autonomia dentro da equipe, passar por revisões com base nos retornos (\textit{feedbacks}) do professor e apresentar o resultado final construído \cite{bender2014aprendizagem, bacich2018metodologias}.
+Segundo \citeonline{bender2014aprendizagem}, a ABP organiza o ensino em torno de projetos autênticos e desafiadores, nos quais os estudantes trabalham colaborativamente durante um período estendido para planejar, investigar, decidir e entregar um produto concreto. Diferentemente de exercícios isolados de fixação, a ABP pressupõe problemas contextualizados, integração de conhecimentos de diferentes áreas, autonomia discente na condução técnica, ciclos iterativos de revisão mediante retornos (\textit{feedbacks}) do professor e socialização pública do produto construído \cite{bender2014aprendizagem, bacich2018metodologias}.
 
-Para dar conta dessa entrega, as metodologias ágeis são trazidas do mercado de
-trabalho direto para a sala de aula. Os alunos se organizam em equipes de
+No contexto tecnológico, a ABP implica planejar, modelar, programar, validar e entregar incrementos de um software funcional ao longo do período letivo \cite{ribeiro2025interdisciplinaridade}. Como reforça
+\citeonline{bentes2024integracao}, as universidades têm o papel de formar
+profissionais que saibam se adaptar e que consigam articular o que aprenderam em
+diferentes situações.
+No ensino de Engenharia de Software, a aplicação estruturada da ABP envolve planejar, especificar requisitos, modelar, codificar, testar e validar incrementos de software ao longo do semestre letivo \revatual{\cite{santiago2023proposta, ribeiro2025interdisciplinaridade}}. Como reforça \citeonline{bentes2024integracao}, cabe às universidades formar profissionais capazes de adaptar-se a contextos dinâmicos e de articular conhecimentos teóricos diante de demandas reais.
+
+\section{Aprendizagem e Formação Prática em Engenharia de Software}\label{sec:aprendizagem-formacao-es}
+
+A formação em Engenharia de Software pede que o estudante desenvolva tanto habilidades técnicas (\textit{hard skills}) — como levantamento de requisitos, arquitetura, banco de dados, programação e testes — quanto habilidades interpessoais e de organização (\textit{soft skills}), como comunicação, conversa com clientes, trabalho em grupo e controle de prazos \cite{paulista2018desenvolvimento, pinheiro2018processo}. Quando as disciplinas de projeto usam a ABP para juntar os assuntos do curso, várias práticas comuns do mercado de software passam a ajudar diretamente no aprendizado dos alunos.
+\revatual{A formação do engenheiro de software requer o desenvolvimento equilibrado de competências técnicas (\textit{hard skills}), que abrangem engenharia de requisitos, projeto arquitetural, bancos de dados, codificação e verificação e validação, e de competências interpessoais e gerenciais (\textit{soft skills}), tais como comunicação, negociação com clientes, colaboração em equipe e gestão de prazos \cite{sommerville2011engenharia, zorzo2017referenciais, lemos2019ensino}.} Quando disciplinas integradoras adotam a ABP como eixo pedagógico, práticas consolidadas da indústria de software passam a apoiar diretamente a mediação formativa em sala de aula.
+
+Para organizar a execução dos projetos semestrais, as metodologias ágeis são frequentemente trazidas para o contexto acadêmico. Os alunos se organizam em equipes de
 desenvolvimento, dividem as tarefas em ciclos de entrega e gerenciam o próprio
-tempo para alcançar o objetivo final do projeto. Como define
-\citeonline{sutherland2019scrum} em sua obra "Scrum: a arte de fazer o dobro do
-trabalho na metade do tempo", esse formato ágil permite que as equipes resolvam
-problemas complexos de forma mais rápida e com foco na qualidade contínua, o
-que se adapta muito bem ao ritmo e aos prazos do ambiente acadêmico.
+tempo para alcançar o objetivo do projeto. Como define
+\citeonline{sutherland2019scrum} em sua obra \enquote{Scrum: a arte de fazer o dobro do
+trabalho na metade do tempo}, esse formato iterativo e incremental permite que as equipes organizem demandas complexas em ciclos curtos (\textit{sprints}), o
+que se adapta ao ritmo e ao acompanhamento processual do ambiente acadêmico \cite{cruz2024metodologia}.
+\revatual{Entre essas práticas destacam-se as metodologias ágeis de desenvolvimento de software, compreendidas como abordagens iterativas e incrementais voltadas à entrega contínua de software funcional, à colaboração próxima com o cliente e à capacidade de resposta a mudanças nos requisitos ao longo do projeto \cite{sommerville2011engenharia}. No âmbito das metodologias ágeis, \citeonline{sutherland2019scrum} estrutura o \textit{framework} Scrum a partir da divisão do trabalho em ciclos curtos de duração fixa (\textit{sprints}), acompanhados de reuniões frequentes de planejamento, inspeção e adaptação de papéis na equipe. Transposto para projetos educacionais multidisciplinares, esse modelo iterativo favorece o gerenciamento do tempo pelos estudantes e viabiliza o acompanhamento processual contínuo pelo docente ao longo do período letivo \cite{cruz2024metodologia, santiago2023proposta}.}
 
 Dentro dessas equipes, o desenvolvimento do software ocorre por meio da
 aprendizagem cooperativa. De acordo com \citeonline{johnson1994learning}, para
-que a cooperação exista de fato, é necessário que o sucesso do projeto dependa
-do esforço mútuo e da responsabilidade de todos. Na prática, cada estudante
-assume uma tarefa técnica no sistema, mas todos precisam dialogar
-constantemente para que as partes do código se conectem sem erros. Quando
-surgem bloqueios técnicos durante essa construção, aplica-se naturalmente a
-Instrução aos Pares (Peer Instruction). Criada pelo professor
-\citeonline{mazur1996peer} na década de 1990, essa abordagem foca na
-participação ativa, incentivando que os próprios alunos debatam os conteúdos e
-encontrem as respostas juntos. Dessa forma, um aluno que tem mais domínio sobre
-a infraestrutura pode explicar um conceito para um colega focado no visual do
-sistema, fortalecendo a compreensão de toda a equipe.
+que a cooperação exista de fato, é necessário que haja interdependência positiva, de modo que o avanço do projeto dependa
+do esforço mútuo e da responsabilidade individual e coletiva de todos. Na prática, cada estudante
+assume responsabilidades técnicas no sistema, mas todos precisam dialogar
+constantemente para que os artefatos de requisitos, banco de dados e código se integrem adequadamente. Quando
+surgem bloqueios técnicos durante essa construção, observa-se também a dinâmica de aprendizagem entre pares (\textit{Peer Instruction}). Proposta por
+\citeonline{mazur1996peer}, essa abordagem valoriza a
+interação ativa entre estudantes, incentivando que os próprios colegas debatam conceitos e
+busquem soluções conjuntamente. Dessa forma, um integrante com maior familiaridade em determinada tecnologia ou modelagem pode apoiar colegas focados em outras camadas do sistema, favorecendo a troca de saberes na equipe.
+No interior das equipes estudantis, a construção coletiva do sistema apoia-se nos princípios da aprendizagem cooperativa. De acordo com \citeonline{johnson1994learning}, a cooperação efetiva requer interdependência positiva e responsabilização tanto coletiva quanto individual, de modo que o progresso do grupo dependa da contribuição verificável de cada integrante. Em projetos de software, embora cada membro possa concentrar-se em frentes específicas do sistema, toda a equipe precisa manter diálogo constante para integrar requisitos, persistência de dados, regras de negócio e interface. Diante de impasses técnicos, manifesta-se também a aprendizagem entre pares (\textit{Peer Instruction}), proposta por \citeonline{mazur1996peer}, que valoriza a interação ativa e a explicação mútua entre estudantes na superação de dificuldades conceituais e práticas.
 
-Além da organização humana, a assertividade técnica da solução depende de
-métodos práticos de engenharia, destacando-se a prototipagem rápida e os ciclos
-curtos de revisão. Antes de gastar tempo escrevendo o código definitivo, os
-estudantes criam simulações visuais do sistema.
+Por fim, no acompanhamento das equipes em Engenharia de Software, destacam-se a prototipagem rápida e os ciclos de entregas e \textit{feedback}. Antes ou durante a implementação do código, os
+estudantes elaboram representações visuais e arquiteturais do sistema.
 \citeonline{coutinho2006prototipagem} explica que a prototipagem rápida
-funciona como uma etapa fundamental no desenvolvimento ágil para avaliar
-funcionalidades complexas e validar ideias de design de forma barata e
-antecipada. Trabalhando em conjunto com a prototipagem, as equipes fazem
-pequenas entregas parciais para receber avaliações (feedbacks) frequentes de
-professores e colegas. Esse processo contínuo garante que o grupo consiga
-ajustar a lógica do software e corrigir o rumo do projeto muito antes da
-apresentação final.
+atua como uma etapa relevante no desenvolvimento ágil para validar requisitos e ideias de interface junto aos usuários e clientes. Trabalhando em conjunto com entregas parciais ao longo do semestre, as equipes recebem orientações (\textit{feedbacks}) periódicas de
+professores e clientes. Para a formação do aluno, essas revisões e os ajustes feitos no código ou nos requisitos servem para que o professor acompanhe a evolução da turma e para que a equipe perceba, na prática, o impacto das escolhas técnicas tomadas durante o projeto.
+Outro componente relevante no acompanhamento de projetos de Engenharia de Software consiste na combinação entre prototipagem rápida e ciclos periódicos de entrega e \textit{feedback}. \citeonline{coutinho2006prototipagem} explica que a prototipagem rápida atua no desenvolvimento ágil como instrumento essencial para validar requisitos e fluxos de interface junto a usuários e clientes antes ou durante a codificação. \revatual{Aliadas a entregas parciais ao longo do semestre, essas revisões periódicas permitem que o docente acompanhe a evolução real do raciocínio técnico da equipe e que os estudantes compreendam, na prática, as consequências de suas decisões arquiteturais e de escopo \cite{bender2014aprendizagem, santiago2023proposta}.}
 
-\section{Eixos de Integração no Desenvolvimento de Software: O papel dos Projetos Integrados (PIES)}\label{sec:eixos-de-integracao}
-
-Os Projetos Integrados em Engenharia de Software (PIES) funcionam como o
-coração do currículo, pois é neles que o aluno deixa de ver as matérias de
-forma isolada e passa a aplicá-las na construção de um sistema real.
-\citeonline{scherer2011interdisciplinaridade} apontam que a união de diferentes
-conhecimentos ajuda o estudante a enxergar o aprendizado de um jeito mais amplo
-e serve para resolver problemas práticos do dia a dia. No contexto do curso,
-essa estratégia serve para quebrar a ideia de que cada disciplina é uma
-"caixinha" fechada e sem conexão com as outras. Essa integração acontece de
-forma progressiva ao longo do curso, dividida em três grandes etapas que
-aumentam de complexidade para simular os desafios reais do mercado de trabalho.
-
-\subsection{ PIES 1: O Alicerce do Desenvolvimento (Dados e Projeto)} \label{sec:pies-1}
-
-No primeiro estágio do projeto integrado, os alunos começam a definir o escopo
-do sistema que vão criar, focado em construir a base técnica e a estrutura
-inicial do software. Nesse período, as disciplinas de Projeto Detalhado de
-Software e Fundamentos de Bancos de Dados trabalham juntas e dão suporte uma à
-outra. Na matéria de Projeto Detalhado, o estudante aprende regras essenciais
-para organizar o código, como a separação de interesses, o encapsulamento de
-informações, a coesão e o acoplamento. Essas regras garantem que o código seja
-limpo e fácil de mexer no futuro. Além disso, o aluno precisa lidar com
-questões práticas como o tratamento de exceções (erros no sistema), a
-persistência dos dados e a programação orientada por responsabilidade,
-desenhando componentes e criando interfaces seguras entre os módulos do sistema
-por meio de padrões de projeto (design patterns).
-
-Ao mesmo tempo, todo esse desenho do software precisa ser guardado em algum
-lugar, e é aí que entra a disciplina de Fundamentos de Bancos de Dados. O aluno
-aprende a arquitetura de um Sistema Gerenciador de Banco de Dados (SGBD) e
-estuda como fazer a modelagem usando o Modelo Entidade-Relacionamento e o
-Modelo Relacional. Na prática do PIES 1, o estudante traduz os diagramas de
-classes que fez no projeto detalhado em tabelas reais no banco de dados,
-escrevendo comandos em SQL para inserir, buscar e alterar as informações. Para
-garantir que o sistema não tenha dados duplicados ou quebrados, aplicam-se
-conceitos avançados de restrições de integridade e normalização de tabelas.
-
-Como mostram \citeonline{paulista2018desenvolvimento}, quando o aluno usa a lógica de programação
-junto com a modelagem de dados para resolver um problema, ele consegue
-resultados muito mais precisos e corretos. A vivência prática no PIES 1 faz o
-estudante entender que um bom código não funciona sozinho se o banco de dados
-não estiver bem estruturado. Assim, a união dessas matérias evita erros logo no
-início do desenvolvimento, garantindo que o sistema comece com uma base firme
-para continuar crescendo nos semestres seguintes.
-
-\subsection{ PIES 2: Expansão para a Web e Visão de Negócio} \label{sec:pies-2}
-
-No segundo estágio, o projeto sai do computador local e ganha uma utilidade
-prática na internet, sendo preparado diretamente para o mercado de trabalho.
-Esse bloco é formado pelas disciplinas de Desenvolvimento de Software para Web,
-Verificação e Validação de Software \(V\&V\) e Empreendedorismo. O papel do
-Desenvolvimento Web é fazer o sistema funcionar no navegador. Para isso, os
-alunos aprendem sobre a internet e seus protocolos de comunicação, além de
-dominarem o uso de HTML e CSS para criar a estrutura e o visual das páginas. A
-disciplina também exige o uso de design responsivo e boas práticas de
-acessibilidade para que o site funcione bem em qualquer tamanho de tela. Com o
-uso do JavaScript, os estudantes aplicam lógica no navegador e fazem chamadas
-assíncronas, permitindo que o sistema atualize as informações na tela sem
-precisar recarregar a página inteira.
-
-Para garantir que esse sistema web funcione sem falhas e com segurança, os
-alunos aplicam ao projeto as técnicas da disciplina de Verificação e Validação
-\(V\&V\). Eles aprendem a fazer o planejamento e a documentação das estratégias
-de teste ao longo de todo o ciclo de vida do produto. Na prática, a equipe
-realiza a análise estática do código e faz revisões de software para achar
-problemas antes mesmo de rodar o programa. Em seguida, criam testes de unidade,
-analisam a cobertura do código e usam técnicas de teste funcional (caixa preta)
-e testes de integração, garantindo que a união do front-end com o banco de
-dados dê certo. Os casos de teste são criados com base nas histórias de
-usuários e casos de uso desenvolvidos no projeto. O grupo também usa
-ferramentas de teste automatizadas ligadas a sistemas de integração contínua,
-analisa relatórios de falha, aprende a isolar defeitos por meio da depuração
-(debug) e faz o acompanhamento dos problemas usando ferramentas de rastreamento
-(tracking), seguindo padrões conhecidos de qualidade.
-
-Essa maturidade técnica ganha um sentido comercial por meio do
-Empreendedorismo. Os alunos aprendem sobre o perfil do empreendedor, o
-desenvolvimento de habilidades de negócios e a importância das pequenas
-empresas na economia. A ementa aborda temas como inovação, propriedade
-intelectual, transferência de tecnologia e o papel de incubadoras e parques
-tecnológicos no suporte a novas ideias. Os estudantes utilizam ferramentas de
-plano de negócios para entender o mercado, avaliar fontes de financiamento e
-estruturar a viabilidade financeira do software que estão criando no PIES 2. De
-acordo com \citeonline{bentes2024integracao}, as universidades funcionam como
-motores de inovação quando conseguem conectar o que é estudado em sala de aula
-com o que a sociedade e o mercado realmente precisam, diminuindo a distância
-entre teoria e a prática. Desse modo, os testes de qualidade e o
-desenvolvimento web passam a valorizar o plano de negócios do grupo,
-transformando um exercício escolar em um produto com real potencial de mercado.
-
-\subsection{ PIES 3: Engenharia Avançada e Qualidade de Software} \label{sec:pies-3}
-
-Na fase final do ciclo de projetos integrados, o nível de exigência sobe para o
-padrão das grandes empresas de tecnologia, onde o foco vai além de apenas fazer
-o sistema funcionar: é preciso que ele seja seguro, aguente muitos acessos,
-seja fácil de gerenciar e agrade ao usuário. Esse eixo maduro reúne as
-disciplinas de Arquitetura de Software, Desenvolvimento para Dispositivos
-Móveis, Gerência de Projetos, User Experience (UX) e Qualidade de Software. Na
-matéria de Arquitetura de Software, o aluno aprende a definir a estrutura de
-alto nível do sistema e estuda diferentes estilos arquiteturais, como
-arquitetura em camadas, baseada em eventos, cliente-servidor ou filtros e
-tubulações (pipes-and-filters). O estudante analisa a relação de custo e
-benefício entre os atributos da arquitetura, cuida de questões de hardware,
-garante a reutilização de código e faz a rastreabilidade dos requisitos para
-que a estrutura do software respeite o que o cliente pediu.
-
-Essa arquitetura robusta serve de base para a disciplina de Desenvolvimento de
-Software para Dispositivos Móveis. Os alunos estudam os desafios da computação
-móvel e aprendem a programar para plataformas como o Android SDK, criando
-interfaces e layouts específicos para celulares e tablets. Eles aprendem a
-trabalhar com ciclos de vida de telas (activities e intents), serviços em
-segundo plano (services), mapas, localização e o uso de sensores disponíveis
-nos aparelhos, como o acelerômetro e o GPS. Para que o aplicativo seja
-realmente útil e fácil de usar, aplicam-se os conceitos de User Experience
-(UX). Os estudantes aprendem métodos e técnicas para conhecer o comportamento
-do usuário, aplicando o design de serviços no ambiente digital para criar
-fluxos de navegação que sejam agradáveis e evitem a frustração de quem está
-usando o aplicativo.
-
-Para organizar todo esse trabalho técnico e de design, a Gerência de Projetos
-traz os conceitos de ciclo de vida, gestão de interessados (stakeholders) e
-estratégias de seleção. Os alunos gerenciam o escopo, controlam os custos
-(orçamentos) e criam cronogramas gerenciando o tempo por meio da definição e
-sequenciamento de atividades. Eles aplicam metodologias ágeis de mercado, como
-o Scrum \cite{sutherland2019scrum}, dividindo as tarefas em ciclos de entrega e
-controlando os riscos e as comunicações da equipe de forma organizada.
-
-Por fim, a matéria de Qualidade de Software define as métricas e os padrões que
-o produto deve atingir, usando modelos conhecidos como a ISO 9126-1, o CMMI e o
-MPS.BR. Os alunos fazem o planejamento e a garantia da qualidade, realizam
-auditorias e inspeções no código e analisam as causas de defeitos para evitar
-que eles aconteçam novamente, desenvolvendo planos de qualidade oficiais.
-\citeonline{silva2024processo} defendem que o desenvolvimento de produtos
-digitais exige que diferentes visões trabalhem juntas para que o resultado
-final seja realmente bom para o usuário. O PIES 3 consolida essa união de
-gerência, arquitetura, desenvolvimento móvel, UX e qualidade, garantindo que o
-software final funcione perfeitamente tanto no computador quanto no celular,
-sem retrabalho e com o alto padrão exigido pelo mercado de tecnologia.
+Nesse acompanhamento em equipe, mecanismos de avaliação entre pares — como a avaliação 360 graus, em que os colegas avaliam a contribuição de cada integrante — ajudam a fortalecer a responsabilidade individual defendida por \citeonline{johnson1994learning} e a tornar as notas mais justas quando há participação desigual no grupo. Mais recentemente, somou-se a esse cenário o uso difundido de \revverde{Grandes Modelos de Linguagem (\textit{Large Language Models} -- LLMs)} pelos estudantes, o que exige práticas pedagógicas atualizadas — como entregas orientadas a especificações e inspeção contínua do processo — para que a Inteligência Artificial funcione como apoio, e não como atalho que substitua a aprendizagem técnica.
+\revatual{Para sustentar a equidade avaliativa no trabalho coletivo, instrumentos de avaliação entre pares, como a avaliação 360 graus na qual os integrantes avaliam mutuamente o comprometimento e as entregas de cada colega, contribuem para reforçar a responsabilidade individual defendida por \citeonline{johnson1994learning} e mitigar a sobrecarga desigual nos grupos. Mais recentemente, incorporou-se a esse cenário educacional o uso disseminado de Grandes Modelos de Linguagem (\textit{Large Language Models}, ou LLMs) pelos estudantes. Em estudo empírico sobre o uso de Inteligência Artificial generativa na aprendizagem de Engenharia de Software, \citeonline{choudhuri2024how} demonstram que tais ferramentas podem acelerar tarefas rotineiras de codificação, mas também ocasionar compreensão superficial, dificuldades de depuração e dependência excessiva quando utilizadas sem critério técnico. Esse contexto demanda estratégias pedagógicas atualizadas nos projetos integradores, valorizando a especificação prévia, a justificativa das decisões tomadas e a validação contínua do código produzido.}

@@ -1,0 +1,584 @@
+Tu explica, né, na gravação.
+Tá, eu explico. Eu não sei se
+você já olhou na agenda, eu só
+botei lá na descrição o tema. E
+o tema é a integração curricular
+nos projetos integrados em
+engenharia de software da UFC,
+no campus de Ixadá. E esse aqui
+é um estudo de caso sobre a
+percepção dos docentes e dos
+estudantes. Ou seja, estou
+fazendo uma pesquisa com os
+professores que deram os PIs e
+um formulário com os alunos.
+para entender a percepção dos
+dois, a percepção dos dois lados
+e como nós podemos melhorar. Aí
+eu vi que a senhora deu PIS em
+2023.1, foi a última vez que a
+senhora deu. foi, eu acho que eu
+dei só duas vezes e pronto. E
+eu, quando fui a coordenadora de
+gerente social, fui responsável
+por organizar os projetos
+curriculares, para justamente
+incluir projeto integrado, então
+eu sei, assim, de onde veio a
+demanda, né? Mas sem problemas.
+Problemas sérios. É exatamente
+isso que eu tô tentando
+investigar e solucionar. E qual
+foi o PIS que a senhora deu? Um,
+dois, três. Eu dei um pra
+desktop, que é o um, né? E dei
+um pra web. Deu pra web, que é o
+dois. É o dois, isso. Tudo no
+currículo de engenharia de
+software, né? Em outros cursos
+não. Certo, certo. Quais os
+outros que tem? SE tem também?
+Eu não sei se tem, mas Design
+tem, e são quatro. E os outros
+eu não sei, eu não sei
+realmente. Na visão da senhora
+como docente, quais são os
+conhecimentos, habilidade e
+competência que os estudantes
+devem desenvolver ali ao longo
+do PIS? Primeiramente, eles têm
+que ter conhecimento em
+programação, porque a gente
+precisa desenvolver um produto,
+né, que, assim, quando a gente,
+aí específico para a engenharia
+de software, quando a gente
+pensou no One, que eu acho que
+não faz mais sentido de desktop,
+inclusive, eu acho que a gente
+tem que, realmente rever essa
+questão de um ser web, outro
+desktop e outro mobile. O web e
+o mobile eu acho que ainda faz
+sentido, inclusive integrado com
+as disciplinas. No desktop a
+gente imaginou que ele tivesse
+conhecimento em Java. Java.
+Java, né, até por conta de
+disciplinas como P.O.O. e
+algumas disciplinas de
+programação, ele já tinha visto
+a disciplina de HC de
+requisitos, e, se eu não me
+engano, é no quarto semestre e
+tá alinhado com análise, né, e
+projetos sistemas. Então, assim,
+ele já teria visto os
+requisitos, já teria visto a
+parte, né, de modelagem. de
+sistema junto com a disciplina,
+né? No caso... PS, parece, né?
+Isso. Só que qual o problema,
+quando eu ministrei, é que a
+galera não sabia desenvolver um
+produto para desktop. Eles
+pegavam, desenvolviam o web e
+faziam engenharia reversa para
+gerar um desktop. Exato. Tive
+muito relato disso. Teve muitos
+grupos, eu acho que ao todo, não
+sei se eram seis grupos, acho
+que metade Desenvolvia no
+framework Electron, né? Eles
+meio que usavam ali o
+TypeScript, o JavaScript, pra
+fazer as telas no desktop. Aí
+não fazia sentido, né? Na
+verdade, eu acho que não faz
+sentido mais desenvolver a
+aplicação desktop. Realmente,
+não... assim... Eu retiraria,
+né? Esse projeto talvez
+incluiria uma outra tecnologia.
+Aí, o que que também isso
+pesava? Porque a Pauline, na
+época, ministrava aquela
+disciplina de... que ela sempre
+ministrou, meu Deus... PDS. PDS,
+de Projeto Detalhado de
+Software, né? Isso. Aí, quando
+ia para os padrões, como é que a
+pessoa sabia os padrões se não
+tinha desenvolvido em Java?
+Então, assim, a gente se juntou
+e aí teve realmente sérios
+problemas relacionados à
+identificação desses padrões
+nessa disciplina também. No de
+análise de projetos de sistemas
+não teve grandes problemas, mas
+para essa questão dos padrões em
+Java teve, porque ela se
+desenvolveu em Java, como é que
+vai identificar os padrões em
+Java, né? Um aluno no formulario
+até citou esses padrões de Java,
+só que ele falou o seguinte, que
+os conceitos e as boas práticas
+ali de como só de golfe, que a
+Pauline explicava, ela meio que
+ensinava no final. Então, na
+hora que você ia para a pupis,
+isso gerou uma complexidade e
+também uma parte de retrabalho,
+para refatoração. Isso, aí eles
+tiveram problema de refatoração
+por conta da disciplina da
+Pauline, exatamente. Pois é.
+Então, aí eles falam, então, ou
+seja, alguns conceitos-chave,
+né, sobre a disciplina, só são
+aprendidas lá no final de
+semestre. Isso. Aí, a partir
+disso, como é que a senhora...
+Não, pode falar. Na época, eu
+realmente tentei juntar os
+professores, assim, teve duas
+entregas, e eu tentei juntas
+essas entregas. Mas eu vejo hoje
+que isso não ocorre mais, e é
+responsabilidade do professor de
+projeto integrado, integrar as
+outras disciplinas, não é as
+disciplinas que tem que ser
+integradas a projeto integrado
+não. Então assim, quando a
+pessoa assume uma disciplina
+dessas, ela precisa ver as
+entregas conjuntas, e é a
+responsabilidade desse professor
+de projeto integrado, e o
+pessoal não tá fazendo isso.
+Sim. Então, acho que a Samir já
+respondeu, né? Tipo, no PPC, ele
+não deixa claro, não obriga o
+professor a fazer aquele
+planejamento conjunto entre os
+docentes, né? Não acontece isso.
+Eu não sei se... Vai de
+professor por professor. Não sei
+se tá, é porque talvez não
+esteja explícito. Implicitamente
+seria. Porque assim, de quando
+foi montado o projeto integrado
+sempre teve essa ideia. Porque
+veio do design, né? Veio do
+design e o design sempre fez
+isso. De uma forma muito
+natural. Mas em AES a galera, é
+cada um por si e Deus por todos,
+né? Então, é... Aí, para não ter
+trabalho, o professor já fica só
+com dois créditos e não quer ter
+esse trabalho, né, de juntar.
+Então, as entregas têm que ser
+conjuntas. Tem que ser conjunta.
+A senhora observava, né, quando
+os estudantes, tipo, quais são
+as dificuldades que a senhora
+observava quando os estudantes
+precisavam aplicar no projeto,
+né, no PIS, os conteúdos de
+outras disciplinas? Por exemplo,
+as BDS, né, aqueles
+correquisitos. Assim, uma das
+maiores dificuldades é
+justamente, um professor pede
+uma coisa, outro professor pede
+outra. Aí, como é que você vai
+atender tudo, né? O ideal era
+ser alinhado, né, as
+disciplinas, e aí ter entregas
+realmente alinhadas, não pode
+ser assim, individuais. Então,
+assim, é um projeto só. né, pra
+tudo. Então, eu acho que essa é
+a principal dificuldade. Sim,
+entendo. Uma das entrevistas que
+eu fiz com um dos professores
+que deu PIS 3, né, que é o
+Maubalho, o professor, tipo,
+eles não tiveram alinhamento,
+né, porque tem a matéria de PIS
+3 e tem a de arquitetura, né,
+porque a pessoa, aí a
+arquitetura, geralmente, num
+projeto de SOCHI, ela vem
+primeiro, né, primeiro você
+arquiteta, depois você
+desenvolve. Ou seja, aí como era
+co-requisito a arquitetura IPs
+3, o professor ou professora de
+IPs 3 quer a arquitetura antes,
+mas aí como é que faz antes se
+ela é co-requisita e tá junto
+ali? Ou seja, a arquitetura o
+professor ensina da metade pro
+fim, não no começo, entende?
+Sim. Aí se sente essa
+dificuldade dos alunos. Agora
+vou fazer umas perguntas na
+parte de aprendizagem e
+acompanhamento dos projetos
+deles. Quais evidências a
+senhora costuma observar para
+identificar se os estudantes
+compreenderam e conseguiram
+aplicar os conhecimentos
+trabalhados nas disciplinas?
+Repete a pergunta. Quais
+evidências a senhora costuma
+observar para identificar se os
+estudantes compreenderam e
+conseguir aplicar os
+conhecimentos trabalhados nas
+disciplinas? Tá, inicialmente a
+gente pede um GitHub, né, que
+tenha todas as possíveis
+entregas, as evidências, elas
+são todas incluídas nesse
+GitHub, né. Então, inicialmente,
+Toda disciplina começa com
+requisitos, sendo antes, ela
+começa com requisitos. Depois
+vai para os diagramas. Então,
+são possíveis as evidências que
+a gente vê que eles estão
+entregando. Mesmo não fazendo a
+parte de arquitetura, eu não
+lembro se eu pedi realmente
+arquitetura, acho que não.
+Então, se eu não pedir, não.
+Não, eu não pedi, não. pedir não
+porque era mais pra frente, mas
+a parte de diagramas e
+requisitos a gente solicitava,
+eram evidências que tinha que
+ter nesse GitHub. Eu pedia
+também a parte de prototipagem
+do Figma, né? Protótipos, isso.
+Por quê? Porque eles já viram o
+IHC no início, embora talvez não
+tenham visto a questão do Figma
+direito, mas eles aprendiam ali
+no início, era como se fosse uma
+base mais concreta, e isso eu
+fiz especialmente em web. a
+parte do protótipo. Sim. Eu
+lembro que, desde então, eu acho
+que eu não fiz a parte do
+protótipo, mas web eu fiz e deu
+muito, muito, muito certo. Na
+parte, né, do Figma. E aí, eu
+acho que na parte web também
+tinha a parte VIV. E aí, eu pedi
+a parte de testes unitários e
+testes funcionais pra eles. na
+metade, no meio, mais para o
+final, mais para o final, a
+parte de testes era mais para o
+final. E aí eu lembro que muitos
+utilizaram o JASH, Então, assim,
+eles estavam usando ferramentas
+ali pela primeira vez, né?
+Muitos fizeram a parte de VIEW,
+porque VIEW Web, o VIEW é a
+disciplina de Web, se você for
+ver, ela geralmente é em VIEW,
+mas muitos fizeram em React
+também. E eu pedia toda a
+descrição do sistema, o sistema
+tinha que ser disponibilizado em
+um... Você tinha que fazer
+deploy do sistema em um
+servidor, enfim. Na época a
+gente ainda tinha uma... Agora é
+um problema maior, né, porque
+era na... geralmente era na
+Vecel. Dependendo do tipo de
+aplicação, talvez eu não consiga
+colocar o deploy de forma
+gratuita, mas eles fazem na
+nuvem também, e dá certo. Tinha
+a Scrum, só usava acompanhamento
+semanais, não? Eu não usava, não
+usava, eu fazia quase um cascata
+mesmo. Eu vejo que alguns
+professores hoje fazem um
+cascata no início e depois vão
+para as sprints. Sim. Mas na
+época eu não fiz por sprint, eu
+fiz várias entregas, entregas
+assim, até a parte de
+implementação tinha, tinha
+algumas entregas, mas ele não
+era baseado na metodologia
+Scrum, não era. Em 2023, foi a
+última vez que a senhora
+assinou, eu não lembro, mas eu
+acho que já tinha IA, ela só não
+era tão forte, né? Não, não
+tinha. Foi ótimo. Eu ia
+perguntar como é que a senhora
+pegava ali as justificativas
+técnicas, as decisões técnicas
+deles, né? Porque hoje em dia tá
+complicado, né? É, não tinha A,
+era ótima, Maria. Então, assim,
+eles, apesar do GPT ser formado
+em 2023, não tinha disseminado
+para cá. 2024 foi que
+disseminou, então, foi tudo sem
+A. Sim. Outra coisa que a
+senhora falou também foi a parte
+de web, envio, né, que a senhora
+disse. Só que, em ES, o
+obrigatório, né, que segue ali o
+PIS2, é o desenvolvimento para o
+dispositivo, para a web. Só que
+o 1, ele, alguns estudantes, né,
+eles comentaram, né, que o 1,
+ele só tem HTML, CSS e
+Javascript. Só que ele sentiu
+dificuldade em desenvolver o web
+por causa disso. Porque quando
+você quer desenvolver alguma
+coisa... Porra, eu ignorei isso.
+Ou seja, quando vai desenvolver
+alguma coisa real para subir
+para a produção, geralmente usa
+Next. né, Vue. Foi, a gente usou
+tudo isso aí. Pois é, no Pi,
+você usa frameworks já que
+auxilia você. Só que aí você só
+vê Vue, né, o Backend ali em
+Java, em Node, só no Web 2. Só
+que o Web 2 não é obrigatório, é
+opcional. Aí teve uns que
+sentiram essa dificuldade. Teve.
+Não realmente assim teve
+dificuldade de integração do
+Back-end com o Front-end.
+Geralmente as equipes dividiam.
+Alguns ficavam mais para o
+Back-end outros ficavam para o
+Front-end mas a integração era
+muito difícil. Não era não era
+fácil. Mas assim eu acho que eu
+ignorei essa pardaimenta e pedi
+para eles utilizarem todas as
+tecnologias mais novas. É o
+pessoal que da um P22 geralmente
+faz isso. só que ele não tem
+culpa né porque pra ele ele
+segue a emenda de web 1 aí o
+html css javascript fazer só
+nesses só nesses três essas três
+linguagens assim fica meio
+complicado para desenvolver um
+software real. Eu acho que aqui
+não deveria ter tecnologia na
+emenda porque as tecnologias
+mudam. Sim dá todo Não pode
+colocar, por exemplo, o franguor
+específico, a linguagem
+específica, não. Tem que ser
+mais genérico, assim. É, só que
+aí tem outro ponto, porque,
+tipo, é... É, acho que é. Não,
+não pode. Não pode. Deixa
+genérico, porque aí, porque a
+gente não pode ficar mudando
+elemento, assim, direto. Eita,
+tô com pouca bateria, volto já.
+Tá bom. Aí continuando, eu quero
+que uma emenda dessa dure pelo
+menos 10 anos. 10? Pelo menos.
+Entrou, mas só que dura a
+emenda. A emenda que a senhora
+fala da disciplina, não é o PPC.
+PPC geralmente muda, né? A
+emenda da disciplina. Da
+disciplina. Isso, a emenda da
+disciplinação, que tem lá
+escrito que é capaz de a gente
+ensinar. Ela precisa ser
+genérica, ela não pode ter
+tecnologia, não pode ser
+exatamente É, aí o professor tem
+que estar sempre atualizado, né?
+É, aí ele vai mudando, né? De
+acordo com o que ele acha, cada
+professor tem uma linguagem mais
+querida, um framework mais
+querido, né? Então, é de acordo
+com o professor. Isso aí é
+independente de amenta, certo?
+Vai mudar, vai mudar de acordo
+com o professor, e isso já é
+esperado, tá? Sim. Isso já
+realmente é esperado, que vai
+mudar de acordo com o que o
+professor se sente mais à
+vontade. Agora vou fazer duas
+perguntas só para finalizar, que
+é uma parte agora de avaliação e
+possibilidade de melhoria.
+Então, o pergunto, que mudanças
+na organização curricular, no
+planejamento entre os docentes,
+ou nas práticas pedagógicas,
+poderia melhorar essa integração
+entre as disciplinas? E também
+na experiência do aprendizagem
+dos estudantes? A primeira coisa
+que o professor que ministra a
+disciplina de projeto integrado,
+ele disse até obrigatoriamente
+lá, que ele é responsável por
+unir as disciplinas. Ele é
+responsável. Ele precisa unir.
+Ah, não tem cronograma, não tem
+coisa. O pessoal faz na hora do
+almoço essas entregas. Sabia?
+Sabia. O pessoal design faz na
+hora do almoço. E é o horário
+que se encontra e pronto, e tá
+resolvido. Então, assim, se for
+pra ser de noite, se for pra ser
+na hora do almoço, se for pra
+ser... Precisa ter essas
+entregas integradas. Então, isso
+é obrigatório. E precisa ter um
+planejamento logo de início,
+antes da... No início da
+disciplina, ou mesmo antes da
+disciplina começar, é de
+responsabilidade do professor
+integrar esses professores. É
+uma agenda, né? Então, o...
+precisa alguém forçar a
+coordenação, alguém precisa, né,
+tá realmente fazendo isso, já
+que não é natural, né? Só em
+estar no PPC, tipo, essa
+obrigatoriedade aí, os
+professores seguem? Não, tem que
+ter uma cobrança da coordenação.
+É, né? É. não vai ser natural
+não, tem que realmente a
+coordenação tá no pé. até a
+gente se acostumar, que as
+disciplinas são assim, elas já
+acontecem assim, mas tem que ter
+um esforço aí de uns três anos,
+mais ou menos, cobra. Sim. Outra
+mudança que a senhora sugeriria?
+Tirar o Web1, né, que a senhora
+disse? Tirar o Web1. Web1 não, é
+desktop. Agora, eu não sei te
+dizer uma sugestão, talvez algo
+relacionado Não, se bem que a
+desenvolvimento com I.A. já é,
+já é algo, já é algo assim,
+inerente, assim, eu nem, é, e
+dependendo do professor, ele
+pode, ele pode cobrar ou não, a
+questão de I.A. depende. Então,
+a parte de I.A., eu não
+colocaria ainda, não. Tem que
+inventar um outro projeto, sabe?
+Um web, um mobile, o que a gente
+poderia inventar? Então, eu não
+sei se te sugerir agora. A
+emenda não pode ter tecnologias,
+ela tem que ser genérica. Todas
+as emendas têm que ser
+genéricas, não pode ter
+tecnologia, nem framework,
+nem... Elas precisam Ao longo,
+então, por exemplo, se eu botar
+a parte de IA ou não IA, é a
+mesma coisa, então, por isso que
+eu não, que eu não, não, vai ter
+professor que vai querer botar
+IA e vai ter professor não, não
+pode fazer com IA, que é
+difícil, né, não fazer. É
+difícil controlar isso. É, não,
+dá para controlar, você consegue
+detectar, mas, mas pode ter
+algumas formas de burlar também.
+O que mais? Acho que é isso.
+Minhas principais sugestões,
+assim. Certo. É uma boa. Anotar.
+Existe algum aspecto na
+experiência da senhora com os
+pies que a senhora considera
+importante para essa pesquisa e
+que não foi abordada ainda nas
+perguntas? Assim, os meus
+principais... Como é que se diz?
+Minhas principais reclamações,
+elas já foram abordadas aí,
+sabe? Logo, acho que inclusive
+eu comecei já com elas,
+porque... Foi. Eu já sabia o que
+precisava realmente mudar. Esse
+é o principal problema. Depois,
+se conseguir resolver isso,
+talvez surjam outros problemas.
+Outros problemas. Para trabalhos
+futuros. Exatamente. Mas se
+conseguir resolver isso...
+Porque eu acho que tem que olhar
+para o design. No design
+funciona bem. Eles têm
+relatórios imensos. Entendeu?
+Agora, eu acho que talvez lá, um
+ponto fraco é a questão de
+programação. Mas... Eles têm
+quatro projetos integrados.
+Quatro projetos integrados, tem
+que olhar pra lá. Tem que olhar,
+lá tá dando certo. E o negócio é
+pesado, assim, não é trivial
+não, como é em ES, sabe? Em ES
+parece que é mais largado. Eu
+acho que seria uma boa
+entrevistar alguns alunos de lá
+para entender. Eu acho um
+professor específico Alan Nara
+já deu já deu. Eu entrevistei
+ela para cá. Ela deu uns pontos
+bons também. A Leonardo, ela
+ministrou lá em design, ela
+sabe. Inclusive, eu não quis ir
+pra lá. Quiseram me colocar lá,
+eu não. Não ministro disciplina
+pra design. Engraçado é que eles
+programam, né, nesses projetos
+integrados, algumas coisas. Acho
+que é no 4, né, que eles têm que
+fazer um web. Se eu não me
+engano, é. É, mas é uma
+dificuldade que eles têm. É, não
+acredito. Não é tão simples pra
+eles, não, sabe? Para a gente é
+mais natural, mas para eles é
+mais difícil, tem umas coisinhas
+ali de programação que deveria
+ser resolvida ali no início do
+curso, que não é resolvida
+ainda. Entendi. Carla, obrigado,
+é isso.

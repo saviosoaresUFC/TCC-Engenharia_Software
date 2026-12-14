@@ -1,0 +1,679 @@
+Pronto, tá gravando.
+Eu segui as sugestões do Suas
+e da Diana, né? Mudei até o tema do TCC.
+O antigo, ele focava em
+proporcionar o desenvolvimento de soluções mais assertiva,
+só que eu troquei, né? Vocês pediram para fazer
+um estudo de caso ali sobre a percepção dos docentes
+e dos estudantes. E eu escolhi esse.
+O novo tema ficou assim. A integração curricular nos
+projetos integrados em engenharia de sócio da UFC Campus Quixadá,
+um estudo de caso sobre a percepção de docentes e estudantes.
+O que você acha? Achou um bom? Eu acho ótimo.
+E acho que o timing é muito bom,
+na linha do que eu tinha comentado contigo, né?
+Que a gente está na eminência
+de fazer uma revisão aí desses projetos integrados.
+Eu acho que todo o trabalho pode ser bastante
+útil para a gente melhorar, né? Para subsidiar a nossa decisão,
+né? Sim, também. É uma boa. A Leonara também aprovou.
+Então, eu queria só fazer algumas perguntas.
+Porque eu estou fazendo entrevista com todos os professores que deram PIS,
+né? Até pedi para a coordenação, todos.
+Já mandei um e-mail para todos.
+Só o senhor e a Leonara respondeu.
+Então, ela que é a Leonara, que é a minha orientadora,
+ela vai entrar em contato pessoalmente com os professores,
+porque no e-mail nem todos responderam.
+E...
+Podemos começar? Posso fazer a pergunta? Claro.
+Aí, meu chapéu aqui é o chapéu de professor da disciplina,
+não de coordenador, né? Isso, é. É, eu como professor de PIS.
+Porque eu não sei se você está dando esse semestre,
+né? Não, não, não estou. Mas o senhor me deu PIS 1.
+É, em geral eu fico com o projeto 1 mesmo.
+1, pois é. E a primeira pergunta é isso, né?
+A quanto semestre você leciona ou lecionou PIS 1, 2 ou 3?
+E quais dessas disciplinas você ministrou?
+E em quais períodos? Aqui é só para saber. Só para saber.
+É, não vou saber. Não, obrigado. Exatamente não.
+Eu posso tentar recuperar nos meus dados aqui.
+Espera aí, deixa eu ver.
+Ó, eu já ministrei projeto 1 e projeto 3. Nunca projeto 2.
+Nunca o 2. 2 é web, né? 2 é web.
+Projeto 3, eu acho que foi uma vez. Em 2023.
+E eu acho que eu nem terminei essa disciplina.
+Não lembro agora se eu terminei ela.
+Repassou no meio da disciplina. Não, não, não. Não, eu terminei.
+Eu terminei ela. Eu terminei, eu terminei.
+É, aí eu acho que eu comecei
+projeto 2 em algum momento e não terminei.
+Eu acho que foi isso. Hum,
+sei. E aí projeto 3,
+eu acho que eu já peguei ela 3, 4 vezes, acho.
+E todo ano PIS 1, então só pega, né?
+É, esse ano foi uma exceção.
+Esse ano não foi, porque eu acabei pegando uma disciplina de SI.
+Mas, via de regra, é projeto 1 mesmo. Projeto 1, pronto. Pronto.
+Na sua visão, quais conhecimentos,
+habilidade e competência os estudantes,
+eles devem desenvolver ao longo dos PIS?
+De cada um deles,
+ou você quer uma análise de cada projeto integrado,
+ou você quer uma análise do geral,
+ou só das que eu já ministrei?
+Só dos que o senhor ministrou.
+Das que eu ministrei, tá, beleza. Então, talvez eu tenha mais propriedade,
+mais memória fresca para falar de projeto 1.
+Porque como eu falei, projeto 3 já tem 3,
+4 anos que eu ministrei,
+então acho que a memória já não é tão boa.
+É, eu posso pegar isso como professor.
+E aí eu quero lhe responder não como coordenador,
+né? Eu quero lhe responder como professor,
+por isso que eu vou falar talvez de projeto 1,
+porque eu conheço como professor, né? Sim.
+Tá, eu acho que, assim,
+acredito que no geral essa é uma disciplina
+que busca dar uma primeira experiência prática de desenvolvimento de software.
+Simulando o ambiente real da indústria, certo?
+Para os alunos. Sim.
+Então, ela acaba fomentando muito a ideia do trabalho em equipe, né?
+Então, é um exercício forte, né? Que é o que
+o profissional de engenharia de software faz no mercado,
+né? Então, ele basicamente trabalha em equipe.
+Então, é um exercício de trabalho em equipe.
+É um exercício para treinar
+as habilidades técnicas que ele adquiriu ou está adquirindo no semestre, né?
+Adquiriu nos semestres anteriores ou está adquirindo no semestre atual, né?
+Em especial, projeto 1, né? Tem questões relacionadas a requisitos,
+que os alunos já viram essa disciplina no curso, né?
+Então, é uma forma deles exercitarem isso e colocar isso na prática.
+Não só...
+Porque, assim, quando eles veem requisitos, eles veem requisitos de forma isolada.
+Quando vocês, né? Vêem requisitos.
+Sim. Não necessariamente vocês desenvolvem a solução que
+vocês mapearam, que vocês estudaram. Que os requisitos, né?
+Sim, mas a parte teórica, né? Vocês até fazem uma prática.
+Vocês até fazem uma prática, mas se limita a levantar os requisitos.
+Os requisitos. Mas vocês não chegam a implementar o requisito na disciplina.
+Vocês não chegam desenvolver o software, né? Sim, é.
+É isso mesmo. Então, nessa disciplina de projeto integrado,
+dá a possibilidade de vocês verem o ciclo completo, né?
+Então, começa levantando requisitos que vocês já viram na teoria.
+A parte de IHC também é uma questão que vocês já trabalharam
+no primeiro semestre. Então, a gente retoma.
+gente isso nos protótipos que vocês constroem, né? Nos protótipos de tela.
+Então, assim, exercita o trato com o cliente, né?
+Então, vocês vão lá, identificam as necessidades com os clientes.
+Transformam isso numa solução, né? Então, pensam na solução
+e aí a prototipação nos ajuda, ajudam vocês nesse sentido, né?
+E nesse semestre, vocês estão vendo o projeto do TDS,
+né? TDS e Banco de Dados,
+que são as duas disciplinas que são com requisitos de Projeto 1.
+Então, além desse conhecimento anterior que vocês têm das
+disciplinas que vocês já viram, tem essas disciplinas que vocês estão executando
+no semestre de corrente, né? Junto com o Projeto 1.
+Então, Banco de Dados e TDS.
+Então, dando Banco de Dados é no 3, né?
+Não, é no 1.
+É? É no 1. Projeto de Banco...
+Fundamentos de Banco de Dados é junto com o Projeto 1.
+Fundamentos de Banco de Dados. É.
+É junto com o TDS. É junto com o TDS.
+Ah, É, tá certo, tá certo, tá certo. Então, é isso, assim.
+Acho que, de maneira geral, é uma disciplina que vai te ajudar,
+que vai ajudar o aluno a ter a experiência completa, full, né?
+Full experience do desenvolvimento de um software.
+E aí, vê, nessa disciplina, por exemplo, de Projeto 1 especificamente,
+vocês não exercitam teste de software.
+Teste, tá. Porque vocês não viram ainda.
+Então, não é cobrado isso de vocês, né? Então, vocês não precisam...
+Não precisam realizar testes. Então, fica limitado a, basicamente, requisitos,
+IHC com prototipação,
+em linhas gerais, a implementação, que aí vem PDS,
+que ajuda vocês nesse sentido, ou que deveria, na verdade, é dá.
+Eu sei que vocês não acabam indo para outras linguagens e outras tecnologias.
+Sim. Mas a ideia é o PDS desce
+a base ali de Java, que vocês já vêm ali
+com alguma coisa de POO e tal também, e
+o Banco de Dados, né? Para construir o banco que vocês...
+vocês precisam na aplicação.
+Então, acho que, basicamente, é esse o objetivo da disciplina. Sim.
+É, acho que senhor respondeu algumas perguntas aqui, já só nessa.
+Mas, quando o senhor falou que os estudantes,
+né? O senhor até falou de PDS,
+aí eu queria pular bem aqui algumas perguntas e ir para essa aqui.
+Porque eu fiz um... Eu fiz umas perguntas,
+né? Eu fiz um formulário para os alunos e alguns deles responderam.
+Eu deixei uma pergunta aberta.
+E lá, um deles falou o seguinte, um dos alunos.
+Não sei que eu não posso generalizar,
+mas um deles falou o seguinte, ele
+destacou que os conceitos de boas práticas,
+como ele deu o exemplo, né? Sódio, golf, eles só foram compreendidos
+ao final de PIS1, né? E projeto é detalhado, que são juntos.
+E ele disse o seguinte, isso gerou código de alta complexidade
+e muito retrabalho para refatoração.
+Sim. Ou seja, alguns alunos ali, eles consideram que conceitos-chave
+sobre disciplinas só são aprendidos no final de semestre.
+Então, é por isso que eu pergunto. Como é que o senhor
+avalia a relação entre o momento em que os conteúdos são ensinados
+e o momento em que os estudantes precisam utilizar ali nos PIS?
+Eu acho um baita desafio, certo? Eu acho um baita desafio.
+Mas, para isso, eu vou primeiro entrar em defesa desse formato, tá?
+Depois eu vou para a crítica.
+Tá bom. Esse formato, ele foi pensado pelo seguinte motivo, assim.
+A ideia era que os alunos pudessem aproveitar o esforço.
+O desenvolvimento de projeto e compartilhar esse esforço entre as disciplinas.
+Então, a ideia era, por exemplo, imagina
+nesse semestre que a gente não... No quarto semestre.
+Quarto semestre, né? Que é projeto um ano quarto. Isso, no quarto.
+Imagina no quarto semestre que vocês não tivessem a disciplina de projeto integrado
+um. Vocês teriam uma disciplina de PDS,
+onde vocês fariam um projeto, certo? Sim.
+Vocês teriam a disciplina de banco de dados, que vocês fariam outro projeto.
+Separados. Separados. Então, vocês fariam dois projetos.
+Diferentes. semestre, o que aumentaria a carga de trabalho de vocês,
+que vocês trabalhariam em dois projetos, que poderia ser igual, mas
+poderia não ser, né? Não existiria quem...
+Não existiria a função de alguém ou de um professor
+de uma disciplina para juntar essas coisas num lugar só.
+Então, o projeto integrado surge muito nesse propósito.
+Eu não participei da construção desse PPC,
+que criou o projeto integrado de ES,
+mas eu sei que ela teve essa função, assim, de vamos juntar.
+Então, disciplinas do semestre, que tem o propósito de desenvolver um projeto,
+e ao invés de a gente dividir esforços,
+vamos juntar num projeto só,
+a gente coloca um professor para acompanhar esse projeto,
+e ele passa a ser compartilhado entre outras disciplinas, certo?
+Certo. Então, essa é a ideia linda, mágica, perfeita,
+que deveria funcionar projeto integrado, tá?
+O que é que acontece na prática?
+Como você falou, existem conteúdos
+que são necessários para o começo do projeto, já,
+de projeto, da execução do projeto, que em projeto em PDS,
+por exemplo, vocês só vão ver mais para o final, né?
+A questão dos padrões de projeto e tal, tal, tal, que
+é o propósito da disciplina final, né?
+Isso vale também para outros projetos integrados, mas eu não vou falar
+deles porque não é o meu foco aqui como professor, né?
+Eu nunca ministrei, eu sei porque eu sou coordenador, né? Sim, sim.
+Mas esse é o desafio, né?
+Porque acaba que a velocidade em que a disciplina caminha
+não é a mesma velocidade em que o projeto precisa para seguir.
+E aí, isso vocês sentem menos, por exemplo, com requisitos,
+porque requisitos vocês já viram por completo,
+vocês já conheceram toda a estrutura de requisitos,
+como é funciona e tal, tal, tal, e
+aí já entra na disciplina com toda aquela carga de conhecimento
+de requisitos e vocês já conseguem colocar a
+mão na massa de cara, né?
+É, mais rápido ali no começo, né? Exato.
+Mas eu concordo que esse é um desafio, é uma limitação,
+talvez, da disciplina, né?
+Por esse motivo. Mas o propósito dela tem... Essa outra intenção.
+Ao mesmo tempo que eu entendo
+que esse também é um exercício de aprendizado, né?
+Então, na medida em que vocês constroem um projeto, por exemplo, sem
+seguir as boas práticas de padronização, e depois, de repente,
+vocês se deparam com uma situação em que vocês são apresentados
+a uma solução mais otimizada,
+que pode melhorar o código de vocês, e vocês fazem um esforço
+de melhoria daquele código, eu acho que isso também é aprendizado, sabe?
+Como se
+vocês tivessem tido a experiência do antes e do depois, entende?
+Sim, entendo.
+Então, mas eu reconheço o desafio,
+enquanto aluno da disciplina, de acompanhar essas questões,
+que eu acho que a gente precisa, em algum lugar, enquanto professores,
+repensar isso para tentar minimizar o impacto disso na disciplina.
+E eu digo mais,
+eu não sei se essa é uma pergunta mais para frente sua,
+talvez seja, mas eu já vou me adiantar aqui.
+O que acontece muito nessa disciplina...
+É que, talvez, vocês não tenham,
+até então, e durante o semestre,
+o conteúdo suficiente,
+por exemplo, para implementar um sistema completo,
+em termos de tecnologia, sabe? Eu estou falando.
+A gente sabe das limitações do Java,
+em especial de questões relacionadas à interface, né? E
+a gente sabe que, por exemplo, o PDS não tem o propósito
+de ensinar vocês a programar em Java, não tem o propósito
+de ensinar vocês a desenvolver uma interface em Java, né?
+O máximo que vocês viram foi ali em P.O., alguma coisa,
+mas nem P.O. precisa, assim, estar na ementa e chegar,
+por exemplo, no desenvolvimento de interface com Java, né?
+É muito mais os conceitos de orientação ao objeto.
+PDS também não tem esse propósito, né?
+O PDS tem o propósito de apresentar
+os padrões de projeto e tal, tal, tal. Mas não tem, necessariamente,
+o propósito de apresentar desenvolvimento de uma solução completa,
+back-front com Java. Sim.
+E o que acontece é que vocês acabam indo para outras tecnologias
+que vocês não,
+na grade do curso, vocês não tiveram acesso a elas ainda,
+em geral, tecnologias web, para emular o ambiente desktop, né?
+Sim. Então,
+eu acho que esse é um outro desafio que a gente tem,
+em especial em Projeto 1, que vocês acabam precisando buscar
+fora o conhecimento, né, não
+só das disciplinas do semestre atual, mas também das disciplinas anteriores,
+buscar mais para frente o conhecimento que vocês já, que
+a disciplina espera que vocês já tenham, entendeu? Entendo.
+Isso, pronto. É, eu ia fazer essa pergunta aí mesmo.
+Só que essa pergunta,
+acho que, deixa eu ver, acho que essa aqui
+tinha um complemento. Mas se você quiser perguntar
+de novo, eu posso ver se faltou alguma coisa, tá?
+E eu posso complementar, se for o caso. Tá.
+Bom, acho que como o professor falou sobre isso aí,
+eu queria perguntar, tipo assim,
+porque nem sempre, o professor disse, né, que nem sempre os
+alunos fazem um sistema completo, né, um sistema fechado,
+porque é PIS 1. E ele
+só tem, a bagagem dele é muito pouca, né? Então,
+tipo, quais evidências o senhor costuma, deixa eu ver aqui.
+É, quais evidências o senhor costuma observar,
+né, nos alunos, para identificar se eles compreenderam e conseguiram
+aplicar os conhecimentos trabalhados nas disciplinas?
+Tá, tá, tá, essa pergunta é boa. Vê, até
+então, eu acho que nunca nenhuma equipe chegou no final do projeto,
+sem entregar o produto final funcionando.
+Sim, funcionando. Isso é importante, certo? Então, acho que vocês conseguem.
+E, via de regra, vocês conseguem desenvolver, com suas limitações,
+com suas dificuldades, mas vocês conseguem.
+Depois da IA é que consegue mesmo, né? Antes tinha alguma dificuldade,
+mas vocês conseguiam mesmo assim, tá? Mas, vê, nessa disciplina,
+eu costumo dizer que eu pouco me preocupo com o resultado final.
+Eu tendo a avaliar o processo.
+Processo. E aí, o processo não necessariamente é o processo de desenvolvimento,
+mas o processo enquanto uma sequência
+de ações que vocês executam,
+que ao final vocês chegam no produto final.
+Eu acompanho o dia a dia de vocês.
+Meu interesse nessa disciplina é acompanhar a evolução, o passo a passo,
+até para não correr o
+risco, em especial agora na época das IAs, né, de vocês passarem
+três meses sem entregar nada, e no último mês, na última semana,
+vocês precisam prunhar, implementar o negócio, chegar e implementar.
+Porque, assim, essa não é uma disciplina,
+ela não é uma disciplina de revisão de código.
+Pelo menos, eu não executo ela dessa forma.
+Eu não atuo como um tech lead que vai lá revisar
+o código de vocês e avaliar código.
+Eu não acho que esse seja o propósito da disciplina.
+Até porque nenhum professor daria conta também.
+Imagina aí, você ter por semestre dez projetos
+e você ter que revisar código de todos os alunos e tal,
+para ver se você fez, se você fez.
+Se foi, se foi IA que fez e tal, tal, tal. Então,
+eu não acho que essa seja uma disciplina de revisão de código.
+Então, eu não olho para isso. Eu não estou interessado nisso.
+Mas eu estou interessado na evolução do aluno, sabe?
+Desde o começo, assim, eu faço acompanhamento semanais,
+né, então, toda
+semana os alunos estão lá, me fazendo um repórter do que fizeram,
+apontando as dificuldades, a gente vai ajustando, vai calibrando.
+Então, eu funciono muito mais como um mediador,
+barra gerente do projeto, porque, de toda forma, acaba que eu cobro,
+né, a execução do cronograma tal, tal, tal.
+Mas é muito mais como um mediador para tentar resolver algumas dificuldades
+e eu acompanho, e a minha avaliação é no sentido de acompanhar
+a evolução de vocês, assim, do que vocês tinham no começo,
+de quando vocês saíram, até o momento final que vocês entregam, né.
+Então, eu vou fazendo avaliações constantes
+ao longo do semestre para evitar de avaliar só o produto final.
+O produto final é uma parte pequenininha
+dentro do meu ciclo maior de avaliação.
+Então, eu me preocupo muito mais com o acompanhamento, com o dia-a-dia,
+o processo, do que com o produto final, entendeu? Sim.
+E aí, nisso, eu vou acompanhando,
+né, em relação ao conhecimento das outras disciplinas,
+né. Vou pedindo os artefatos que são produzidos nas outras disciplinas
+também para compor os entregáveis do projeto, né.
+Mas, no meu olhar, no meu entender,
+a disciplina é de acompanhar o processo de execução do projeto.
+A evolução de vocês no projeto de uma maneira geral. Sim.
+Certo. Vai entender.
+O Sol, quando, tipo, quando é para os estudantes,
+quando é para eles integrarem as disciplinas que no
+PPC, né, elas são juntas, né, com comitantes.
+O Sol acha que os alunos,
+eles sentem dificuldade quando eles precisam aplicar os conceitos no projeto,
+esses conteúdos dessas outras disciplinas.
+Eu acho que no cenário de casar bem,
+o que não é o que acontece, né, os tempos, por exemplo.
+Ah, eu consigo, nesse momento aqui,
+cobrar isso aqui, quando o banco de dados também cobra isso lá.
+Eu acho que quando isso casa, isso tende a ser fácil.
+Quando não casa, isso não tende.
+O que é que eu faço na disciplina para minimizar esse impacto?
+Eu tento ser o mais flexível possível em relação a entregas.
+Eu não exijo,
+por exemplo, que o aluno já entregue no começo do semestre
+o diagrama de banco de dados,
+o MR que eles fazem lá na disciplina de banco porque não
+necessariamente o timing do professor
+de banco de dados vai ser o mesmo quando ele vai pedir.
+Então, eu deixo os alunos se organizarem para
+verem quando é que os outros professores vão pedir aqueles artefatos
+para que eles entreguem aqui na disciplina.
+Mas, mesmo assim, eu ainda converso no
+começo do semestre com os professores das outras disciplinas para ver,
+mais ou menos, como é que o cronograma deles.
+E eu tento me encaixar nesse cronograma.
+Às vezes, isso não é possível, mas eu tento.
+Se todos os professores fizessem isso, era bom.
+Era até uma pergunta minha aqui,
+né? Se existe esse planejamento conjunto entre os docentes ali que estão...
+que fazem... os docentes que ministram as disciplinas.
+Formal não existe.
+É, formal não existe. Se eu não me engano, no documento
+que cria a disciplina, no programa da disciplina,
+eu acho que tem alguma coisa em relação a isso,
+assim, como uma atribuição da disciplina,
+né? Que é fazer essa liga entre as disciplinas.
+Então, eu entendo que essa seja uma atribuição do professor da disciplina.
+Mas, assim, não é uma coisa que é cobrada.
+Eu não sei te dizer, por exemplo, se
+isso é feito quando eu não sou professor da disciplina.
+Não sei, mas eu faço.
+Todo começo do semestre, eu mando um mensagenzinho para o professor,
+peço o cronograma e tento adequar nesse sentido.
+Mas eu não sei se os outros fazem, não, tá?
+Isso é bom. É bom quando isso acontece.
+Eu fiz três com a Diana.
+Ela fez isso junto com o Mobalho.
+Ou seja, nós apresentamos um trabalho só no final e os dois sentaram,
+os alunos apresentaram o trabalho e ficou muito bacana.
+Pois é, o ideal é que isso aconteça,
+mas eu não sei se isso acontece sempre, não, tá? Certo, certo.
+Bom, agora eu quero falar um pouco sobre o retrabalho,
+né? Sobre o acompanhamento dos projetos. Que tipo de revisão ou retrabalho
+você costuma observar durante os projetos?
+Na sua percepção, quais são as principais causas dessa situação?
+Tipo, o retrabalho de...
+de código, o retrabalho de documentação, o solver isso.
+Isso é mais para eu entender sobre a qualidade, né?
+Revisão ou retrabalho? Porque são coisas diferentes.
+Eu só... deixa eu só entender o que é a tua pergunta.
+Me dá um exemplo aí. Retrabalho.
+Você fazer uma coisa, depois fazer de novo. Retrabalho. Tá, retrabalho, retrabalho.
+Ah, revisão no sentido de alterar, né? Não de revisar...
+Isso, não de revisar. Não código. Tá, tá, tá, Só alterar. Retrabalho.
+Vê, eu... Eu acho
+que tem um momento da disciplina, alguns marcos da disciplina,
+em que eu faço uma revisão nos artefatos
+que são entregues, certo? Existe essa revisão contínua.
+Então, por exemplo, eu divido a disciplina em sprints,
+né? Então, a cada sprint ou a cada semana,
+meio que eu já vou fazendo,
+durante as reuniões ali, uma revisão no material que vocês estão construindo,
+vou fazendo apontamentos e tal. E tem
+um momento em que eu paro,
+em geral, o que eu chamo de status reports, né?
+Que é quando vocês fazem uma entrega formal daquele artefato
+e eu faço uma revisão mais profunda naquele artefato.
+Periodicamente, né? No fim da sprint.
+É, mas dura mais do que uma sprint.
+Em geral, eu faço dois status,
+que é um encerramento...
+Como se fosse uma entrega maior, né? Uhum, sim.
+E a entrega final, né?
+E aí, essas entregas parciais são compostas por sprints.
+E aí, acho que assim, o retrabalho, os ajustes que existem,
+pelo menos ao meu ver, são muito mais relacionados a esses pedidos
+de ajustes que eu faço, ou então que os outros professores fazem,
+né? Os apontamentos que os outros professores fazem,
+os alunos acabam ajustando, revisando.
+É isso. Talvez isso aconteça muito, por exemplo, com o PDS, né?
+Como você falou, né? Que os alunos acabam vendo alguns padrões
+e o projeto final lá da disciplina é exigir que o projeto
+que vocês implementem x padrões que foram vistos ao longo da disciplina,
+só que vocês só encerram
+a parte teórica dos padrões na metade para o final da disciplina.
+Na metade para o final, é.
+Quando vocês já desenvolveram muita coisa do código, né?
+E acabam tendo que refatorar isso, né?
+Aí, talvez, eu acho que sejam esses dois pontos
+que eu enxergo como mais necessidade de retrabalho,
+assim, né? O primeiro eu entendo que é natural.
+Nós estamos numa disciplina que vocês vão ter que aprender.
+A gente vai revisar e vocês vão melhorar.
+Então, acho que é esperado que isso aconteça.
+Segundo, talvez seja pela natureza das disciplinas co-comitantes, né? Sim.
+O fato de elas serem juntas acaba gerando esse problema aí.
+Entendo. Bom, eu vou para a parte final aqui.
+Eu queria fazer só mais duas perguntas.
+A primeira é que mudanças na organização do currículo, né?
+Na organização curricular, no planejamento entre os docentes,
+ou então nas práticas pedagógicas,
+poderiam melhorar a integração entre as disciplinas
+e a experiência de aprendizagem dos estudantes?
+Sim. Você acha que alguma coisa podia melhorar, mudar?
+Eu confesso que eu estou curioso para ver a resposta dos outros.
+Tu perguntou isso para os alunos também, né? Perguntei.
+Perguntou, né? Deixei aberto.
+Mas veja só.
+Por um tempo, eu acreditei, e eu acho que ainda hoje acredito,
+no potencial dessa disciplina como ela é hoje.
+Certo? No sentido de elas acontecerem juntas,
+das disciplinas acontecerem em conjunto com o projeto integrado.
+Mas eu reconheço e entendo que isso impõe desafios
+tanto para os alunos quanto para os professores que vão executar a disciplina.
+Então, isso acaba exigindo um planejamento
+maior por parte dos professores, uma integração maior por parte dos professores,
+e um reconhecimento de que os alunos talvez precisam ter retrabalhos,
+e eu já preciso reconhecer isso, pela natureza,
+dos projetos que são nesse formato mesmo, tá? Então, vai ser
+necessário ter algum retrabalho porque é o que é esperado, tá? Sim.
+Então, eu acho que, pelo menos para projeto 1, isso funcionou.
+Isso funciona com algum esforço de planejamento conjunto aí, tá?
+Mas eu reconheço, e talvez gostaria de tentar, de experimentar,
+a inexistência dos cor-requisitos.
+Ou então, o mínimo possível disso, sabe?
+Meio que os alunos começarem a disciplina já com o conhecimento
+mínimo necessário para a gente executar ela.
+Sim. Então, por exemplo, vocês chegarem em projeto 1 com
+a bagagem técnica necessária para a gente começar a desenvolver o projeto.
+Sim. Sabe? Então, vocês já serem treinados numa linguagem específica
+que a gente já consegue,
+de cara, começar a desenvolver com aquela linguagem. Sim.
+Não esperar o PDS avançar para que vocês consigam aquele conhecimento, certo?
+Certo. Então, eu reconheço que eu tenho
+curiosidade para entender esse outro formato para ver se funcionaria.
+Então, talvez
+como uma sugestão que eu penso que o curso pode caminhar,
+é para tentar minimizar o impacto desses cor-requisitos na disciplina de vocês.
+Talvez manter um ou outro cor-requisito,
+mas tentar mapear quais são os cor-requisitos que são mais críticos,
+que eu acho que eles deveriam ser conhecimento prévio.
+Sim. por exemplo, requisitos.
+Ó, requisitos é muito importante
+que vocês comecem o projeto já com conhecimento de requisitos.
+Então, vocês precisam ter essa informação antes. Sim. A linguagem,
+né? No caso, é que eu tenho uma crítica sobre a tecnologia
+de projeto 1, que eu falo já sobre isso, tá? Sim.
+Mas vamos imaginar, projeto 1, que vocês já soubessem,
+já dominassem o conhecimento técnico para implementar solução,
+ou pelo menos já tivessem algum conhecimento técnico mais avançado para implementar
+essa solução. Na disciplina, certo? Então, acho que é tentar isso,
+tentar identificar quais são os cor-requisitos que têm mais impacto no
+projeto, tentar minimizar esses cor-requisitos e ampliar os pré-requisitos, certo? Certo.
+Então, acho que essa poderia ser a forma
+da gente melhorar aí essa disciplina.
+Acho que o planejamento entre os professores deveria acontecer.
+Sim. Ó, obviamente deveria, eu não consigo enxergar essa disciplina acontecendo sem
+uma conversa mínima entre os professores que vão executar essa disciplina.
+Na minha cabeça, isso não funciona.
+Mas a gente precisa controlar isso de alguma forma,
+porque isso fica a cargo de cada professor fazer, né? É.
+o professor faz e o professor não faz, isso não... acaba não...
+fica do professor, né? Com uma dependência do professor.
+Sim. Mas eu acho que o planejamento deveria acontecer de
+forma mais obrigatória ou com algum acompanhamento, sabe?
+Para a gente garantir que isso vai acontecer.
+Mas eu não sei se isso possível.
+Acho que é mais fácil a gente ajustar os cor-requisitos
+do que esse outro ponto. E aí,
+talvez para fechar a minha crítica, é em relação ao projeto 1.
+Eu acho que a indústria caminhou para um contexto de
+que soluções
+desktop são desenvolvidas com tecnologias web.
+Sim. Electro, né? Isso.
+O Minitão pegando na minha época. Exato, exato.
+Então, eu acho que a gente tem que pensar nisso, assim.
+Será se a gente deve continuar exigindo que o aluno...
+desenvolva uma solução desktop com Java,
+sendo que a indústria está caminhando para tecnologias web em geral?
+A gente quer mesmo que o aluno continue com essa expertise em Java,
+nesse sentido, né? Se for, a precisa amarrar.
+Porque no começo, quando eu comecei essa disciplina, era sempre Java.
+Sempre Java, sempre Java. Muito por definição da Pauline.
+Pela bíblia de PDS, ela sempre exigia Java.
+E aí, em algum momento ali,
+no meio do caminho, o Pauline fez, ó, eu vou abrir.
+Vocês podem escolher qualquer tecnologia.
+O que acontece hoje é, um grupo fica com Java,
+um grupo de 10, os outros 9 vão para Electro.
+E aí, a confusão se instaura.
+Porque a Pauline já não dá mais o suporte técnico
+na linguagem como ela daria em Java, porque ela não domina,
+não é a área dela. Os alunos ficam meio que perdidos,
+vão tendo que buscar essa informação e essa formação de outras formas,
+né? Então, eu acho que a gente tem que repensar isso aí.
+Se a gente quer ainda manter essa ideia de uma solução desktop.
+E se a gente quer manter essa solução desktop, se as tecnologias,
+a gente deve deixar isso em aberto mesmo para os alunos escolherem.
+Se a gente vai caminhar mesmo para tecnologias web.
+Se for para tecnologias web, a gente vai precisar repensar a disciplina
+para trazer esse conhecimento para o semestre atual ou para semestres anteriores.
+Sim. Porque isso acaba gerando esse desafio aí.
+E os alunos sentem muito. Muito.
+Sim. Mas usando essas tecnologias web, já
+é quase PIS 2, então.
+Chega lá em PIS 2, eles podem só aproveitar,
+né? Por isso que eu não sei se ainda faz sentido
+ter uma solução desktop, entendeu? Pois é. Sim.
+Se a gente não deveria, talvez,
+pensar em um outro tipo de solução, né? Sim. É.
+É de se pensar, né? Mas é um desafio, assim.
+E eu acho que dos três projetos integrados,
+esse é o mais desafiador por isso.
+Fora que, assim...
+É uma disciplina de extensão, certo?
+Então ela tem esse caráter extensionista.
+Soluções desktop, elas são mais comuns em organizações, instituições,
+né? E isso aumenta o desafio da disciplina, de executar a disciplina.
+Porque você vai ter que ter um cliente que é uma organização.
+Porque você não... Ah, vou desenvolver uma solução desktop para,
+sei lá, para atender a uma demanda dos alunos do campus.
+Não existe isso.
+É solução mobile para isso, no máximo web, né? Sim.
+Então isso acaba adicionando uma complexidade na disciplina,
+que é achar essa instituição,
+essa organização que queira desenvolver uma solução desktop para ela.
+Ao mesmo tempo que, vê, acaba gerando uma expectativa para aquela instituição,
+para aquela organização que você vai desenvolver essa solução.
+Que nem sempre a disciplina consegue suprir essa expectativa, entende? Sim.
+Então, o formato desktop acaba trazendo
+esse outro desafio aí para a construção da disciplina.
+É. E como o senhor falou,
+quase sempre a gente nem no PIS 1, nem completa,
+nem faz o soft todo, né?
+Aí você vai atrás ali da organização,
+o cara fecha o negócio com você e...
+E você não entrega no final a expectativa dele, né? Não né?
+Entrega uma parte e fica a desejar. E frustra.
+Aí isso é uma coisa cíclica a cada ano.
+A gente vai precisar de novos clientes.
+Vai chegar uma hora que a gente vai voltar naquele cliente
+que a gente não atendeu e ele não vai querer
+que a gente volte, porque a gente não entregou a primeira vez,
+né? É. Então esse é um desafio. O web é mais fácil.
+O mobile é muito mais fácil ainda, né?
+É, só você pensar num aplicativo que atenda a sociedade de maneira geral,
+né? Que vai ter múltiplos clientes, não tem um cliente específico.
+É. Então acaba ficando mais fácil, né? Desktop tem esse desafio
+maior aí que a gente tem que pensar no que fazer.
+É. Só uma última pergunta. É só... Se existe algum aspecto
+da sua experiência com os PIS que você considera
+importante para essa pesquisa e que não foi abordado nas pesquisas anteriores?
+Não, eu acho que eu... Eu desabafei aqui.
+Eu acho que eu falei tudo.
+Tô tentando lembrar se eu esqueci de alguma coisa
+que acho que é importante.
+Não, acho que não. Mas assim, acho que... Vê, sabe?
+Temos os desafios? Temos.
+Eu acho que eu lido bem enquanto professor com esses desafios.
+E aí pode ser muita
+presunção da minha parte, né? De achar que eu lido bem
+e às vezes os alunos não estão achando a mesma coisa, né?
+Sim. Mas eu acho que tem funcionado.
+No final das contas, entre mortes feridos, tem escapado todos, sabe? Uhum.
+Os alunos reclamam por essas questões
+que eu te falei que são da natureza da disciplina, sabe?
+Mas no final, eu vejo, assim, quando acaba a disciplina,
+eu vejo quantos alunos evoluíram nela, sabe? Sim. Sábio.
+Então, eu vejo muito valor na disciplina,
+mesmo com os desafios que ela tem.
+Que alguns talvez nem sejam superáveis,
+porque é da natureza da disciplina mesmo.
+Entender que a gente está emulando um ambiente real,
+mas é uma simulação, certo?
+Não é um ambiente real, então a gente vai ter características
+que a gente não vai conseguir ser 100%.
+Por exemplo, sei lá, senhora vai ter que refatorar o código porque
+a gente só viu o padrão depois que a gente executou.
+Mas está tudo bem.
+Ok. É o esperado para essa disciplina que isso aconteça mesmo, sabe?
+Uhum. Os alunos precisam entender isso também desde o começo,
+que é uma disciplina que não é o mundo real,
+é uma simulação com limitações.
+Mas eu acho que, assim, podemos pensar em ajustes para a disciplina.
+Eu acho que eu estou aberto a pensar em ajustes.
+Tenho sugestões, como eu falei para você aqui, de possíveis ajustes,
+mas eu vejo muito valor na disciplina.
+Eu acho que vocês saem outros profissionais por conta dessas experiências, sabe?
+Sim, isso com certeza.
+Então, se eu pudesse escolher uma disciplina
+do curso que eu acho que elas são essenciais
+para a boa formação dos profissionais do curso,
+são as disciplinas de padrão integrado. Integrado, é mesmo.
+Nós botamos em prática mesmo o que a indústria pede, né? Exato.
+Eu lembro que nós tivemos que ir atrás de um pet shop,
+tivemos que mandar mensagem para várias
+empresas para poder fazer um desktop para ela.
+E a mulher tinha vários estabelecimentos.
+Pois é.
+E aí você consegue treinar tudo isso em um ambiente seguro, sabe?
+Que é em um ambiente de sala de aula e tal, controlado.
+Então, assim, com todos os desafios que a disciplina nos impõe,
+pela sua natureza, eu acho que é a disciplina do currículo.
+Sim, é.
+Então é isso, Jess.
+Só queria agradecer mesmo, senhor, pela ajuda da minha pesquisa.
+Valeu, Você vai me agradecer entregando o relatório final dessa sua pesquisa,
+que eu estou super curioso de conhecer.
+Quantos alunos responderam ao teu questionário?
+Há poucos, 30.
+Vai atrás de mais gente, viu? Eu quero mais... Estou indo atrás.
+Acho que todo dia eu posto no grupo
+geral para ver se o povo responde.
+Só que eu estou pedindo só para o pessoal de engenharia de software,
+né? Sim, claro. Mas mesmo assim, eu pedi a Leonara para obrigar
+os alunos delas no final da disciplina do semestre passado.
+É estratégia pedir para a Leonara mandar.
+Se tu quiser, eu posso até mandar no fórum do curso.
+Pois pronto. Eu encaminho o link para o senhor no e-mail.
+Mas me encaminhe só o link, não.
+Me encaminhe um convite bonitinho, assim, explicando o que é a pesquisa,
+quanto tempo eles vão demorar para responder. Para pessoal encaminhar, entendeu?
+Não, pronto. Já está feito já o que eu mando no WhatsApp.
+Uma mensagem bonita. Tá bom. Faça isso.
+Mande por e-mail, que aí eu encaminho lá no fórum do grupo,
+dos alunos também.
+Beleza? Beleza. Obrigado, Jess. Valeu, Sábio. Bom trabalho para você, tá?

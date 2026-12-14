@@ -1,55 +1,135 @@
 \chapter{Metodologia}
 \label{chap:metodologia}
 
-Esta seção descreve o planejamento metodológico que será executado na segunda
-etapa deste trabalho (TCC2). A pesquisa classifica-se como exploratória e
-descritiva, utilizando uma abordagem mista (qualitativa e quantitativa) para
-compreender a fundo o fenômeno estudado \cite{creswell2010projeto}. O objetivo
-é garantir que os métodos escolhidos respondam diretamente à hipótese de que o
-protagonismo do aluno e a integração de saberes geram soluções de software mais
-assertivas.
+Esta pesquisa foi delineada como um estudo de caso único \cite{yin2015estudo} de natureza exploratória e descritiva \cite{gil2008metodos}, adotando uma abordagem mista com predominância qualitativa \cite{creswell2010projeto, ludke2013pesquisa}. O caso investigado corresponde ao curso de Bacharelado em Engenharia de Software da Universidade Federal do Ceará (UFC), Campus de Quixadá, tendo como unidade de análise a integração curricular nas disciplinas obrigatórias de Projetos Integrados em Engenharia de Software (PIES 1, PIES 2 e PIES 3).
 
-\begin{figure}[h!]
+A escolha do estudo de caso justifica-se pela necessidade de examinar em profundidade um fenômeno educacional contemporâneo inserido em seu contexto institucional real \cite{yin2015estudo}, no qual as fronteiras entre o currículo formalmente prescrito e as práticas cotidianas de ensino e aprendizagem se entrelaçam. Nessa combinação metodológica, os dados quantitativos obtidos em questões fechadas dimensionam a distribuição das percepções discentes, ao passo que a análise documental dos Projetos Pedagógicos do Curso, as entrevistas com docentes e os relatos abertos dos estudantes permitem compreender as razões pedagógicas e operacionais subjacentes aos indicadores observados \cite{creswell2010projeto}.
+
+\section{\revatual{Escopo, Delimitações e Operacionalização da Pesquisa}}\label{sec:escopo-delimitacoes}
+
+\begin{revisaoatual}
+Para assegurar clareza metodológica sobre os limites da investigação, definiram-se explicitamente os elementos incluídos e excluídos do recorte empírico. Estão inseridos no escopo desta pesquisa a análise documental das duas matrizes curriculares que regem o alunado atual do curso de Engenharia de Software da UFC Quixadá (correspondentes ao PPC implantado para os ingressantes de 2019 a 2023 \cite{ufc2019ppc} e à atualização curricular vigente a partir de 2023/2024 \cite{ufc2023ppc}, abrangendo diretrizes de projetos integradores, regras de pré-requisitos e correquisitos, ementas e procedimentos avaliativos dos PIES 1, 2 e 3), bem como a percepção de docentes efetivos ou substitutos do campus que ministraram ao menos uma oferta dessas disciplinas e de estudantes regularmente vinculados ao curso que já cursaram ou estavam cursando, no momento da coleta, ao menos um dos PIES.
+
+Por outro lado, encontram-se fora do escopo deste estudo os estudantes dos semestres iniciais que ainda não cursaram nenhuma disciplina de Projeto Integrado, cujos registros no formulário eletrônico foram descartados por critério de elegibilidade para manter o foco analítico exclusivamente sobre quem vivenciou os PIES. Também foram excluídos a avaliação direta da qualidade interna do código-fonte, da cobertura de testes ou dos artefatos de software produzidos pelas equipes estudantis, entrevistas com docentes que atuaram apenas nas disciplinas teóricas ou correquisito sem terem lecionado diretamente turmas de PIES e, por fim, a análise empírica dos projetos integradores ofertados nos outros cinco cursos de graduação em Tecnologia da Informação do Campus de Quixadá, os quais são mencionados apenas pontualmente quando referenciados pelos próprios docentes entrevistados.
+\end{revisaoatual}
+
+Para alinhar o referencial teórico aos objetivos específicos e aos instrumentos de coleta sem pressupor conclusões prévias, os conceitos estruturantes do estudo foram operacionalizados conforme apresentado no Quadro \ref{qua:operacionalizacao-conceitos}.
+
+\begin{quadro}[!htb]
 	\centering
-	\Caption{\label{fig:fluxo-metodologico} Etapas do Processo Metodológico.}
-	\includegraphics[width=0.9\textwidth]{figuras/metodologia_pesquisa_academica.png}
-	\Fonte{Elaborado pelo autor.}
-\end{figure}
+	\Caption{\label{qua:operacionalizacao-conceitos} Conceitos investigados, evidências buscadas e fontes de dados da pesquisa.}
+	\UFCqua{}{
+		\footnotesize
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{3.8cm}|>{\raggedright\arraybackslash}p{4.3cm}|>{\raggedright\arraybackslash}p{3.1cm}|}
+			\hline
+			\textbf{Conceito investigado} & \textbf{Significado no contexto do TCC} & \textbf{Evidências buscadas} & \textbf{Fonte dos dados} \\
+			\hline
+			\textbf{Integração curricular} & Articulação institucional e pedagógica entre os PIES e os demais componentes da matriz. & Regras de pré-requisitos e correquisitos, ementas, atribuições docentes e práticas de planejamento conjunto. & \revatual{PPCs (2019 e 2023/2024), docentes e estudantes.} \\
+			\hline
+			\textbf{Contribuições para a aprendizagem} & Percepções sobre como os PIES favorecem a consolidação técnica e socioemocional em ES. & Relatos sobre conexão entre disciplinas, autonomia, visão sistêmica, interação com clientes e trabalho em equipe. & Entrevistas com docentes e questionário com estudantes. \\
+			\hline
+			\textbf{Sincronia entre teoria e prática} & Relação temporal entre o ensino dos conteúdos nas cadeiras correlatas e sua cobrança nos PIES. & Evidências de conteúdos estudados antes, em paralelo ou somente após serem exigidos nas entregas de cada PIES. & \revatual{PPCs, docentes e estudantes.} \\
+			\hline
+			\textbf{Acompanhamento e avaliação} & Estratégias adotadas para orientar equipes, aferir aprendizagem individual e lidar com IA. & Ciclos de entregas, \textit{feedbacks}, inspeção de decisões técnicas, avaliação entre pares e diretrizes sobre LLMs. & \revatual{PPCs, docentes e estudantes.} \\
+			\hline
+			\textbf{Desafios e retrabalho} & Entraves operacionais, curriculares ou de equipe que dificultam a integração em cada etapa. & Desalinhamento entre turmas, lacunas tecnológicas nas ementas, sobrecarga desigual e causas de refatoração. & \revatual{PPCs, docentes e estudantes.} \\
+			\hline
+			\textbf{Recomendações de melhoria} & Ajustes curriculares, gerenciais e pedagógicos sugeridos para aprimorar os PIES. & Propostas sobre matriz, ementas, ritos de governança docente, escalonamento de \textit{sprints}, avaliação e IA. & Docentes, estudantes e síntese da triangulação. \\
+			\hline
+		\end{tabular}
+	}{
+		\Fonte{Elaborado pelo autor.}
+	}
+\end{quadro}
 
-Para garantir que todos os objetivos específicos sejam alcançados de forma
-coerente, o processo de pesquisa foi dividido em 3 etapas sequenciais.
-Esse fluxo metodológico guiará a execução do TCC2, conectando a base teórica
-com a coleta e análise de dados reais.
+\section{População, Amostra e Instrumentos de Coleta de Dados}\label{sec:coleta-de-dados}
 
-A Figura \ref{fig:fluxo-metodologico} ilustra visualmente o fluxo dessas
-etapas e resume o detalhamento técnico de cada passo que será adotado.
+A coleta de dados foi conduzida no segundo semestre de 2026 em três etapas complementares: análise documental dos PPCs do curso, entrevistas semiestruturadas com docentes e aplicação de questionário misto aos estudantes que cursaram os PIES.
 
-\newpage
-\section{Coleta de Dados (Pesquisa de Campo)}\label{sec:coleta-de-dados}
-Para coletar dados e métricas reais sobre a percepção dos estudantes a respeito
-do uso conjunto de múltiplas áreas do conhecimento, será aplicado o método de
-Survey (Pesquisa de Levantamento) \cite{gil2008metodos}.
+Na primeira etapa, realizou-se o levantamento e o exame documental \cite{gil2008metodos, ludke2013pesquisa} do Projeto Pedagógico do Curso de Engenharia de Software da UFC, Campus de Quixadá, contemplando o documento base do currículo de 2019 a 2023 \cite{ufc2019ppc} e as alterações implantadas na atualização curricular de 2023/2024 \cite{ufc2023ppc}. \revatual{Foram analisadas não apenas a distribuição semestral das disciplinas e as ementas dos PIES 1, 2 e 3 e de seus correquisitos, mas também as diretrizes institucionais do documento sobre projetos integradores, política de pré-requisitos mínimos, submissão de planos de ensino nos sistemas acadêmicos, desdobramento de turmas práticas e composição de bancas avaliadoras.}
 
-Serão desenvolvidos três formulários digitais direcionados especificamente aos
-alunos que cursam ou cursaram PIES 1, PIES 2 e PIES 3. As perguntas utilizarão
-a Escala Likert de 5 pontos \cite{joshi2015likert}, permitindo quantificar o
-nível de concordância dos alunos sobre o impacto das disciplinas complementares
-(como Banco de Dados, Web e UX) no sucesso dos seus projetos práticos. Além
-disso, o formulário conterá perguntas abertas para identificar as barreiras que
-eles enfrentam com a fragmentação do ensino.
+Na segunda etapa, conduziram-se entrevistas semiestruturadas \cite{ludke2013pesquisa, gil2008metodos} com docentes do campus que ministraram PIES 1, PIES 2 ou PIES 3. \revatual{Considerando que o universo histórico de professores que assumem diretamente as disciplinas de Projeto Integrado no curso é restrito a um subconjunto específico da área de Engenharia de Software, adotou-se amostragem intencional buscando cobrir todas as três disciplinas da sequência curricular. Foram realizadas seis entrevistas válidas, identificadas pelos códigos Docente 1 a Docente 6. Cinco entrevistas ocorreram de forma oral síncrona, mediante gravação de áudio autorizada e posterior transcrição integral, e uma entrevista (Docente 6) foi respondida de forma escrita detalhada a partir do mesmo roteiro estruturado, em razão de disponibilidade de agenda. Em conjunto, a amostra contemplou três professores com experiência no PIES 1, cinco no PIES 2 e quatro no PIES 3, conforme detalhado no Quadro \ref{qua:perfil-docentes-entrevistados}.}
 
-\section{Análise e Avaliação dos Resultados}\label{sec:analise-e-avaliacao-dos-resultados}
-Com os dados coletados, a pesquisa passará para a etapa de análise mista. As
-respostas quantitativas da Escala Likert passarão por uma Análise Estatística
-Descritiva, gerando gráficos que demonstrarão o impacto das metodologias ativas
-na redução do retrabalho e na aceleração do desenvolvimento. Já as respostas
-abertas passarão por uma Análise de Conteúdo \cite{bardin2016analise} para
-categorizar as principais dificuldades relatadas pelos estudantes.
+O roteiro de entrevista (Apêndice \ref{ap:A}) compôs-se de nove questões distribuídas em quatro blocos temáticos: (1) experiência docente nos PIES e competências formativas esperadas (Questões 1 e 2); (2) articulação com as disciplinas correlatas, existência de planejamento conjunto e sincronia temporal entre teoria e prática (Questões 3 a 5); (3) evidências observadas na avaliação da aprendizagem e natureza do retrabalho nas equipes (Questões 6 e 7); e (4) sugestões de melhoria curricular, docente e pedagógica (Questões 8 e 9).
 
-Por fim, para analisar se a integração de diferentes saberes resultou na
-entrega de softwares mais assertivos para o mercado, será utilizado o método de
-Estudo de Caso \cite{yin2015estudo}. Serão selecionados projetos reais
-desenvolvidos pelos alunos nas disciplinas de PIES. A avaliação focará em
-cruzar as respostas dos alunos com a qualidade técnica do software entregue,
-provando (ou refutando) a hipótese de que o protagonismo estudantil e a
-integração de matérias geram inovação prática.
+\begin{quadro}[!htb]
+	\centering
+	\Caption{\label{qua:perfil-docentes-entrevistados} Caracterização dos docentes entrevistados quanto às disciplinas de PIES lecionadas e modalidade de coleta.}
+	\UFCqua{}{
+		\footnotesize
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{6.0cm}|>{\raggedright\arraybackslash}p{5.0cm}|}
+			\hline
+			\textbf{Participante} & \textbf{Disciplinas de PIES lecionadas} & \textbf{\revatual{Modalidade de registro}} \\
+			\hline
+			\textbf{Docente 1} & PIES 1 e PIES 3 & \revatual{Entrevista oral gravada e transcrita} \\
+			\hline
+			\textbf{Docente 2} & PIES 1, PIES 2 e PIES 3 & \revatual{Entrevista oral gravada e transcrita} \\
+			\hline
+			\textbf{Docente 3} & PIES 2 & \revatual{Entrevista oral gravada e transcrita} \\
+			\hline
+			\textbf{Docente 4} & PIES 1 e PIES 2 & \revatual{Entrevista oral gravada e transcrita} \\
+			\hline
+			\textbf{Docente 5} & PIES 2 e PIES 3 & \revatual{Entrevista oral gravada e transcrita} \\
+			\hline
+			\textbf{Docente 6} & PIES 2 e PIES 3 & \revatual{Entrevista estruturada por escrito} \\
+			\hline
+		\end{tabular}
+	}{
+		\Fonte{Elaborado pelo autor.}
+	}
+\end{quadro}
+
+\begin{revisaoatual}
+Na terceira etapa, aplicou-se um questionário eletrônico estruturado via plataforma \textit{Google Forms} \cite{gil2008metodos} aos discentes do curso de Engenharia de Software da UFC, Campus de Quixadá (Apêndice \ref{ap:B}). Para dimensionar a representatividade da amostra obtida, cabe contextualizar o porte do curso segundo os parâmetros oficiais do PPC \cite{ufc2019ppc}: o bacharelado oferta 50 vagas anuais em entrada única pelo Sistema de Seleção Unificada (SiSU), com tempo padrão de integralização de oito semestres (quatro coortes anuais simultâneas). Como o PIES 1 é ofertado apenas a partir do 4º semestre da matriz, os ingressantes do 1º ao 3º semestre ainda não integram o público que vivenciou os projetos. Desse modo, o universo elegível restringe-se às três coortes em trânsito do 4º ao 8º semestre (teto nominal de 150 vagas de ingresso acumuladas, que, descontadas a evasão e a retenção iniciais típicas da graduação em Computação, corresponde a um contingente estimado entre 90 e 120 estudantes ativos com experiência em ao menos um PIES).
+
+A divulgação do instrumento ocorreu nos canais institucionais e grupos acadêmicos das turmas, configurando uma amostragem não probabilística por conveniência. Após a aplicação do critério de elegibilidade que excluiu respondentes sem experiência nos projetos integrados, consolidou-se uma amostra final válida de $N = 40$ estudantes distribuídos entre o 4º e o 8º semestre, o que representa aproximadamente entre um terço e 44\% do universo discente estimado com vivência nos PIES no campus, incluindo 24 concluintes ou cursistas das três etapas (PIES 1, 2 e 3).
+
+A aplicação do questionário ocorreu em duas rodadas complementares ao longo do semestre de coleta. Na primeira rodada ($n = 24$ respondentes válidos, codificados de \texttt{E1} a \texttt{E24}), o formulário contemplou a caracterização do semestre atual e dos PIES cursados, oito afirmações centrais em Escala Likert de 5 pontos \cite{joshi2015likert}, variando de 1 (\textit{Discordo totalmente}) a 5 (\textit{Concordo totalmente}) e divididas entre ensino em disciplinas isoladas (itens A1 a A3) e experiência nos PIES (itens B1 a B5), além da questão fechada sobre o momento adequado para início dos projetos e da questão discursiva aberta sobre as dificuldades enfrentadas pela equipe. Na segunda rodada ($n = 16$ respondentes válidos, codificados de \texttt{E25} a \texttt{E40}), preservaram-se integralmente todos os itens da primeira rodada, garantindo $N = 40$ respostas completas no núcleo central da pesquisa, e adicionou-se um bloco complementar de aprofundamento composto pelo ano de ingresso na matriz, foco de atuação na equipe, disciplinas efetivamente utilizadas, quatro afirmações Likert sobre dinâmica interna de aprendizagem (autonomia, construção de sistema completo, troca entre colegas e \textit{feedbacks} parciais), questões de múltipla seleção sobre causas de retrabalho, dificuldades de integração e mudanças prioritárias, e uma segunda pergunta aberta de síntese propositiva.
+\end{revisaoatual}
+
+\section{\revatual{Procedimentos de Análise de Dados, Triangulação e Cuidados Éticos}}\label{sec:analise-e-avaliacao-dos-resultados}
+
+\begin{revisaoatual}
+Os dados quantitativos provenientes das questões fechadas foram processados por meio de estatística descritiva, apurando-se frequências absolutas ($n$), frequências relativas percentuais (\%), percentual de concordância agregada (soma das respostas nos níveis 4 e 5 da Escala Likert) e média aritmética simples de cada item \cite{joshi2015likert}. Além da consolidação global ($N = 40$) e do detalhamento do bloco complementar ($n = 16$), realizou-se uma estratificação exploratória dos indicadores Likert segundo os grupos de disciplinas de PIES cursadas pelos estudantes, a fim de observar variações de percepção entre quem vivenciou apenas o PIES 1 e quem percorreu toda a sequência até o PIES 3.
+
+Os dados qualitativos, compostos pelas cinco transcrições integrais de entrevistas orais, pelo registro escrito da sexta entrevista docente e pelas respostas discursivas abertas de 24 estudantes (dentre os 40 participantes válidos), foram submetidos à Análise de Conteúdo temática proposta por \citeonline{bardin2016analise}, executada sistematicamente em suas três fases cronológicas:
+\begin{enumerate}
+	\item \textbf{Pré-análise:} reunião e padronização do \textit{corpus} textual completo, seguida de leitura flutuante integral de cada entrevista e das respostas abertas dos discentes para apreensão do sentido global dos relatos e verificação de aderência aos objetivos específicos;
+	\item \textbf{Exploração do material e codificação:} desmembramento dos textos em unidades de registro de base temática (segmentos de fala com sentido completo acerca de uma prática, dificuldade, causa de retrabalho ou proposta), preservando a identificação da etapa correspondente (PIES 1, PIES 2 ou PIES 3). Em seguida, essas unidades foram agrupadas por convergência semântica em códigos intermediários e consolidadas em categorias temáticas não apriorísticas nas respostas discentes e em eixos analíticos estruturados nas entrevistas docentes, conforme exemplificado no Quadro \ref{qua:exemplo-codificacao-bardin};
+	\item \textbf{Tratamento dos resultados, inferência e interpretação:} análise qualitativa interpretativa das categorias formadas, priorizando a compreensão das relações causais, das diferenças entre os PIES 1, 2 e 3 e das nuances pedagógicas entre ofertas, evitando reduzir a evidência qualitativa à mera contagem mecânica de menções.
+\end{enumerate}
+\end{revisaoatual}
+
+\begin{quadro}[!htb]
+	\centering
+	\Caption{\label{qua:exemplo-codificacao-bardin} \revatual{Exemplos operacionais do processo de codificação temática aplicado ao \textit{corpus} segundo \citeonline{bardin2016analise}.}}
+	\UFCqua{}{
+		\footnotesize
+		\renewcommand{\arraystretch}{1.25}
+		\begin{tabular}{|>{\raggedright\arraybackslash}p{2.1cm}|>{\raggedright\arraybackslash}p{5.4cm}|>{\raggedright\arraybackslash}p{3.0cm}|>{\raggedright\arraybackslash}p{3.3cm}|}
+			\hline
+			\textbf{\revatual{Fonte}} & \textbf{\revatual{Unidade de registro (trecho original)}} & \textbf{\revatual{Código intermediário}} & \textbf{\revatual{Categoria / Eixo final}} \\
+			\hline
+			\revatual{Entrevista (\textbf{Docente 1})} & \revatual{\enquote{O aluno não conseguiu pegar aquele conteúdo no começo do semestre para aplicar durante o semestre todo no projeto integrado; só lá no final é que ele entendeu}} & \revatual{Assincronia temporal entre PDS e PIES 1} & \revatual{Articulação curricular e relação temporal teoria-prática} \\
+			\hline
+			\revatual{Entrevista (\textbf{Docente 6})} & \revatual{\enquote{O aluno como desenvolvedor não é o mesmo depois de 2 meses a mais de prática [...] faz parte do aprendizado}} & \revatual{Distinção entre retrabalho formativo e falta de planejamento} & \revatual{Acompanhamento pedagógico, evidências e retrabalho} \\
+			\hline
+			\revatual{Questionário (\texttt{E13})} & \revatual{\enquote{Em PI 1, precisávamos criar o banco muito antes de aprendermos a fazer isso em FBD; em PI 2 [...] só viu JS no final da cadeira}} & \revatual{Cobrança prática anterior ao ensino no correquisito} & \revatual{Cat. 1: Falta de sincronia entre correquisitos e entregas dos PIES} \\
+			\hline
+			\revatual{Questionário (\texttt{E15})} & \revatual{\enquote{Muito comum 2 ou 3 pessoas fazerem tudo que uma equipe de 5 deveria fazer [...] cada um faz sua parte e depois monta tudo no final}} & \revatual{Participação desigual e integração tardia do código} & \revatual{Cat. 3: Dificuldades de comunicação, escopo e divisão na equipe} \\
+			\hline
+		\end{tabular}
+	}{
+		\Fonte{\revatual{Elaborado pelo autor com base nos dados da pesquisa (2026).}}
+	}
+\end{quadro}
+
+\begin{revisaoatual}
+Concluída a análise individual de cada fonte, executou-se o procedimento de triangulação metodológica entre fontes de dados \cite{yin2015estudo, creswell2010projeto}. Operacionalmente, construiu-se uma matriz comparativa estruturada em quatro eixos analíticos (valor formativo dos PIES, funcionamento temporal dos correquisitos em cada projeto, adequação tecnológica das ementas e governança docente, avaliação e uso de IA). Em cada eixo, confrontaram-se sistematicamente três vértices empíricos: (i) as regras formais previstas nos PPCs de 2019 e 2023/2024; (ii) as interpretações e práticas relatadas pelos seis docentes; e (iii) as frequências estatísticas e os depoimentos abertos dos 40 estudantes. Esse cruzamento permitiu distinguir pontos de convergência plena, tensões entre o currículo prescrito e o currículo praticado (como atribuições previstas no PPC que não se efetivam sem ritos institucionais) e divergências explicadas pela maturidade das turmas ou pela estratégia didática adotada, fundamentando as recomendações práticas propostas no Capítulo \ref{chap:discussao}.
+
+Em compromisso com a transparência metodológica e a integridade científica, registra-se o papel auxiliar de ferramentas computacionais durante a pesquisa. Recursos de transcrição automatizada apoiaram a geração do rascunho textual inicial das cinco entrevistas gravadas em áudio, e ferramentas de Inteligência Artificial generativa foram utilizadas de forma complementar como apoio na organização preliminar de notas e na revisão gramatical de trechos redigidos pelo pesquisador. Em nenhuma etapa houve delegação autônoma da análise ou da interpretação dos dados à ferramenta: todas as transcrições foram integralmente conferidas e corrigidas pelo autor mediante escuta e leitura direta dos registros originais, os indicadores estatísticos foram calculados diretamente sobre a base bruta de 40 respondentes elegíveis e cada unidade de registro, citação textual e categoria analítica foi verificada manualmente frente às fontes primárias.
+
+Quanto aos procedimentos éticos, todos os estudantes manifestaram anuência prévia ao Termo de Consentimento Livre e Esclarecido (TCLE) na abertura do formulário eletrônico, tendo suas identidades substituídas sequencialmente pelos códigos \texttt{E1} a \texttt{E40}. De igual modo, os seis docentes concederam consentimento informado para participação acadêmica voluntária, sendo identificados exclusivamente como Docente 1 a Docente 6, com supressão de nomes próprios, semestres exatos de oferta e cargos de gestão que pudessem permitir identificação indireta.
+\end{revisaoatual}

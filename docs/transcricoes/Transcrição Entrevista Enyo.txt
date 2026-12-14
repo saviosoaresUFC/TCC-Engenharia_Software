@@ -1,0 +1,1088 @@
+Pois pronto. Professor, eu vi aqui
+que senhor iniciou um...
+Bom, para começar, eu vou falar
+meu tema, né?
+Que é para o senhor ficar por
+dentro.
+Meu tema é a integração curricular
+nos projetos integrados
+em engenharia de software, né? Da
+UFC, do campus Kishadá.
+E isso aqui vai ser um estudo de casos
+sobre a percepção
+dos docentes e também dos
+alunos.
+Então, eu vi aqui que a última
+vez que o senhor deu um projeto
+integrado
+em engenharia de software foi em
+2024.2, né? Foi.
+Foi qual o PIS que o senhor deu?
+Foi o projeto integrado 3.
+3. Mobile, né? Foi.
+Aí eu me instei também para
+o projeto integrado 2, mas só com
+um pouquinho mais de tempo.
+E o 1 eu acho que nunca me instei.
+Só o 2 e o 3.
+0 2 foi o quê? De 2019 para cá ou
+foi antes?
+O 2 foi de 2019 para cá.
+Foi, né? Foi.
+Talvez eu tenha falado no lento,
+né?
+Certo. Como é que acontecia essa
+articulação entre os PIS, né?
+Que é os projetos integrados,
+e as disciplinas que são
+relacionadas a cada etapa do
+projeto?
+Existia... Pode responder.
+É, assim, os projetos integrados,
+os engenharia de software, eles
+são pensados para
+serem executados em conjunto
+com alguma disciplina. Não.
+Naquela semestre, aquela
+disciplina de desenvolvimento.
+Ou no caso do 1, que está mais
+alinhada a requisitos,
+aquelas definições iniciais, com o
+background do curso em si.
+Então, por exemplo, no 2 a gente
+fez
+as atuais disciplinas durante
+a equipe de desenvolvimento web
+que os alunos fizeram.
+E no projeto integrado 3,
+a gente fez com comitante com
+desenvolvimento mobile. Então...
+Na época do Mobile, o professor
+da disciplina, na época do Projeto
+Integrado 3, o
+professor da disciplina de Mobile
+era o Vitor,
+e aí a gente foi alinhando algumas
+coisas,
+né, de cronograma das disciplinas,
+e o trabalho final, ele,
+da disciplina de Mobile, ele,
+basicamente,
+os alunos apresentaram lá o que
+vinham fazendo,
+o acompanhamento em Projeto
+Integrado,
+e no final das contas,
+a gente teve alguns trabalhos bem
+interessantes,
+inclusive alguns deles foram, a
+gente submeteu artigo e teve
+aceitação.
+Nossa. Então, eu acho que os
+artigos submetidos,
+eles são meio que uma evidência,
+né, de que essa parceria,
+ou de que houve essa integração.
+Ah, então, quando o senhor
+ministrou, né, teve uma
+articulação,
+ou, teve ali um planejamento
+conjunto entre o senhor,
+docente do PIS, e o outro docente
+de Mobile.
+Então, existiu, né, esse
+planejamento?
+Existiu, até porque a gente
+tinha que pensar
+nas entregas, nas Projeto
+Integrado, né, alinhadas
+com o que os alunos estavam
+vendo na disciplina de Mobile, né.
+É diferente, por exemplo, do
+Projeto Integrado, que
+a gente tá, que eu tô sendo
+professor agora esse semestre,
+em CC, lá eles têm só um Projeto
+Integrado.
+Então, eles chegam no Projeto
+Integrado pra desenvolver
+os conceitos de web, que eles já
+viram no semestre anterior.
+Então, eles já chegam com o
+background, essa parte de web.
+Eu vou mais pro impor em prática.
+No caso dos Projetos Integrados
+DS, é um pouquinho diferente,
+porque o aluno tem que pôr em
+prática,
+ao mesmo tempo em que ele tá
+aprendendo o conceito.
+Conceito, exatamente. Que é tão
+comunicante. Então, a gente tem
+que entender,
+né, tem uns componentes lá de
+Mobile,
+que o Vitor ia apresentando,
+ia usando ao longo das aulas, e que
+a gente...
+né, se planejava de uma forma, de
+modo que, olhando
+para o planejamento da disciplina
+de Mobile, né. Uhum.
+No PIS 3, tem também,
+concomitante, é, arquitetura.
+O senhor lembra se o senhor teve
+algum contato, assim, com
+docente?
+Porque ela é, ela é co-requisita,
+também, a arquitetura de soft.
+Acho que é.
+Pois é. Como docente de
+arquitetura, assim,
+eu não lembro de ter feito um
+alinhamento mais direcional,
+né, relacionado para datas da
+disciplina,
+mas eu tive um contato, acho que
+era o Sidarco,
+também, na época, e eu conversei
+com ele para a gente definir uma
+arquitetura para os meninos
+utilizarem,
+que ele tivesse abordado lá.
+Aí ele me sugeriu o MVVM, al foi
+meio que um padrão.
+Esse contato, também, se
+é essa articulação entre
+professores que você imagina, que
+você quer identificar,
+eu acho, também, que o aluno, ele
+é mediador dessa... Sim.
+Dessa... Dessa integração, né?
+Porque ele tá nos dois espaços,
+toda semana,
+então é natural que os professores
+não fiquem constantemente se
+perguntando como
+é que tá a disciplina e o que é que
+fez.
+É lógico, a gente conversa alguns
+momentos pontuais
+do semestre para alinhar algumas
+coisas, compartilhar algumas
+informações.
+Mas, no decorrer do semestre... É
+quem vai canalizando essa
+comunicação,
+o que é que tá acontecendo em
+paralelo,
+são os próprios alunos que trazem.
+Ah, professor, esse componente
+aqui não utilizou ainda,
+então não dá para a gente fazer
+esse requisito,
+então vamos pegar esse outro.
+Então, acho que os próprios alunos
+funcionam como...
+Uma ponte, né, entre os dois
+professores.
+Esse semestre, a gente tá com...
+Eu tô com um programa integrado
+no CC e é, por exemplo,
+em paralelo com engenharia de
+software. Então, o que a gente
+entregava?
+Meus, que eu ia... Que eu
+especifiquei
+que ia receber e os próprios alunos
+iam alinhando algumas dadas.
+Ó, Carla colocou
+uma semana a mais, será que dá
+para a colocar aqui também?
+Aí, em alguns momentos, a gente
+conseguiu dar uma flexibilizada
+para ter
+compatibilidade entre as entregas
+das duas disciplinas.
+Sim. Aí, teve uma das entregas que
+eu não conseguia.
+Eu digo, olha, a gente já tá no
+limite.
+Lá, vocês têm entrega da
+documentação.
+Aqui, vocês têm entrega da
+documentação.
+Então, a gente não pode estar
+adiantando tanto essa entrega.
+Tem que focar no código. Sim.
+Então, só via um pouco de
+dificuldade,
+assim, quando os estudantes
+precisavam aplicar
+no projeto os conteúdos
+estudados em outras disciplinas?
+É, dificuldade em que sentido?
+Acho que, assim,
+os projetos integrados que eu
+fiquei em
+engenharia de software foram bem
+tranquilos, sabe? Sim.
+Eles conseguiam aplicar, assim,
+sem dificuldade, arquitetura.
+Eu toda a disciplina que eu fiquei,
+mas
+a gente conseguiu ter bons
+projetos lá. Até na do Web
+também,
+eu lembro de vários projetos que,
+assim, muito bons.
+E era um pessoal, nas duas
+turmas, que a grande maioria dos
+alunos, eles já
+tinham experiência de mercado.
+Eles já tinham vários semestres
+estagiando. E
+já conheciam as tecnologias de
+Web.
+Tinha uns membros lá das equipes
+que eram designers.
+Então, ficou, assim, eu não acho,
+eu não, pelo menos eu não
+consegui perceber uma
+grande limitação dos alunos em
+implementar,
+em seguir os conceitos das
+disciplinas
+e aplicá-los em projeto integrado.
+Assim, nos acompanhamentos
+semanais.
+Né? Durante as aulas, a gente
+definia entregáveis
+e via como era que estava o
+andamento das atividades.
+Sim. De um, a grosso modo, eu não
+lembro agora de
+grande dificuldade que os alunos
+tiveram.
+Eu acho que foi tranquilo para eles
+desenvolverem.
+Lógico, uma ou outra equipe, como
+é natural em qualquer disciplina,
+vai ter um pouco de dificuldade,
+um pouco de dificuldade técnica.
+Mas, no geral, eu acho que todos
+conseguiram entregar o trabalho.
+E não percebi,
+não, a dificuldade neles fazerem o
+trabalho.
+Certo. É porque, eu estou fazendo
+um formulário com os alunos
+também,
+e um deles disse assim, é, os
+conceitos de boas práticas. né?
+Aqui, ele citou
+o PIS 1, que é porque o som não
+deu ainda.
+É porque, tipo assim, é porque eles
+falaram que, tipo,
+conceitos de Solid Golf, né? Que é
+de PDS,
+que é junto com o PIS 1. Eles só
+foram compreendidos
+ao final do PIS 1 e ao final,
+também, de PDS.
+E ele disse que isso gerou uma alta
+complexidade e muito retrabalho.
+Então, não sei se essa pergunta
+vale para o senhor, né?
+Porque são outras matérias.
+Mas, o eu queria saber era, como é
+que o senhor avaliaria,
+como é que o senhor estava
+avaliando
+a relação entre o momento em que
+os conteúdos são ensinados
+e o momento em eles precisam
+botar isso
+na prática nos projetos
+integrados? O time. O entre as
+duas disciplinas.
+Isso, o time. O foi ok.
+Eu acho que teve, nos semestres
+que eu fiquei, com as disciplinas,
+foi ok. Porque, é,
+acho que a abordagem de web, até
+onde eu lembro,
+o professor canalizava os
+conteúdos no início da disciplina.
+Uhum. Então, eles, rapidamente,
+em pouco tempo, eles já viam o
+conteúdo e iam exercitando,
+até onde eu lembro, né?
+Já faz um tempinho. No D-Mobile,
+os componentes básicos,
+em boa parte das telas, eles
+também viam no começo.
+Então, o que é que a gente
+recomendou na época?
+Olha, pessoal, pega as func...
+Eu sei que o ideal é a
+funcionalidade mais complexa.
+Mas, pega, nas primeiras sprints,
+aquelas funcionalidades, não é
+nem que são mais simples, mas é...
+E tem os componentes que vocês
+já abordaram.
+Sim. Então, também para a seleção
+das funcionalidades.
+Sim. tem uma outra vantagem
+também, no projeto
+integrado 2 e 3,
+que é a questão do aluno já chegar
+com um tema.
+Então, assim, boa parte das
+equipes,
+ela já chegou com um tema para
+mim.
+É, tipo assim, no projeto integrado
+2,
+a grande maioria das equipes já
+chegou com a documentação
+pronta,
+com diagramas prontos, com o
+tema definido,
+com o escopo já vendo ali. Al, fica...
+Bem melhor. Um início de
+semestre.
+Da gente pensar o que é vai fazer.
+Da gente definir o que é que vai ser
+feito.
+Da gente buscar um cliente, um
+tema.
+Assim... Lógico, uma ou outra
+equipe chegou
+e teve que se formar a equipe
+naquele momento.
+Mas, a grande maioria das equipes
+já chegou no projeto integrado 2
+vindo junto do projeto integrado 1.
+Sim. Então, assim, foi... Foi...
+Teve esse ganho também, né?
+De você iniciar um projeto
+integrado já com definições.
+É... Do que é que vai ser feito.
+Já muito bem amadurecidas, né? É.
+Eles vêm com uma bagagem já tipo
+de PDS, né?
+De requisitos também, acho que
+eles já vêm.
+E, ou seja, eles já vêm já com essa
+bagagem,
+né? E dá para iniciar o projeto.
+Só que no 3 tem arquitetura. E
+arquitetura, geralmente,
+os professores de PIS 3, eles
+querem arquitetura no começo,
+né?
+Porque, em engenharia de
+software, a arquitetura vem antes
+de você desenvolver.
+Sim. Então, é por isso que eu
+pergunto, né? Isso aí.
+Como é funciona o timing da
+arquitetura e do projeto integrado?
+A arquitetura, é como eu comentei
+contigo.
+A gente escolheu uma arquitetura
+que é a mais intuitiva
+para desenvolvimento mobile. É.
+E a gente seguiu ela, né? Os
+projetos também não eram
+projetos
+que tinham uma grande
+complexidade arquitetural.
+Não eram projetos que acessavam
+serviços, que eram...
+Não teve projeto baseado em
+microserviços.
+Não teve, assim,
+nem projeto integrado 2, nem no 3.
+No 2, porque eles não tinham visto
+arquitetura ainda. Sim.
+E no 3, talvez, pela natureza de ser
+um desenvolvimento mobile, né?
+Que, assim... Sim.
+Lógico, você pode incluir um ou
+outro conceito de arquitetura.
+Mas, de
+um modo geral, a gente está um
+pouco mais engessado ali, né?
+Sim. Na complexidade arquitetural.
+E acabamos optando,
+na época, dada a natureza dos
+projetos, por
+utilizar o MVVM sem grandes
+alterações.
+A gente não tinha necessidade
+de fazer... De usar conceitos de V3,
+né?
+De arquitetura baseada em
+eventos. Não tinha...
+Enfim... Conceitos de arquitetura
+que... É...
+Aquele conceito de... De... De
+quadro negro, né? De arquitetura
+do quadro negro.
+Onde você tem um local que
+centraliza mensais.
+De pipe and filter. A gente, assim,
+nem teve necessidade
+de explorar mais conceitos
+arquiteturais.
+Dado o... A natureza dos projetos
+em si.
+Então, não se adiantava a gente
+estar aumentando a complexidade
+da arquitetura.
+Se a natureza das funcionalidades
+era mais trivial, entendeu? Sim.
+É como se uma arquitetura...
+Tipo... Arquitetura...
+Microserviços, né? Que é para
+sistemas... É... Que precisa de
+muita requisição.
+E chega no PIS, é um projeto meio
+simples.
+Que pode fazer com um
+monolítico, um MVP.
+Tipo isso, né? O que quer dizer? É...
+E aí, de repente, eu não sei... Se...
+Que esse seria um ponto que,
+talvez...
+Poderia ser pensado em explorar
+um pouco mais, né? É...
+Eu acho... Talvez... Aí tem um...
+Um dilema... No...
+Entre o... O que você falou, né?
+Se a gente precisasse explorar
+conceitos mais avançados de
+arquitetura...
+Pela necessidade dos requisitos...
+É... Talvez tivesse um descompasso
+das disciplinas.
+Mas, no semestre que eu fiquei
+com o Projeto Integrado III...
+Eu não percebi isso.
+Né? Sim... Por conta...
+A arquitetura, ela tem que ser
+definida olhando para os
+requisitos.
+Então, se a gente olha para os
+requisitos...
+E não tem necessidade de
+explorar...
+Né? Conceitos arquiteturais mais
+complexos...
+Sítios simples... Alguém que
+resolve... A
+gente não vai estar incluindo
+conceitos arquiteturais só para
+tudo em prática.
+É... Porque não faz sentido. Vai
+estar... Sim, não faz. Adicionando
+complexidade...
+E, às vezes, não é nem aplicável,
+né? Aquele conceito, aquele...
+Sim... Então... Pois,
+agora eu vou para a parte de
+acompanhamento dos projetos.
+É... Quais evidências que o senhor
+costumava observar...
+Para identificar se os estudantes
+compreenderam...
+E conseguiram aplicar os
+conhecimentos trabalhados nas
+disciplinas?
+A gente discutia os entregados.
+Eles mostravam o código...
+Perguntavam algumas coisas...
+Ah, mas como é isso aqui foi feito?
+Como é que você fez essa
+integração?
+Aí... Não, professor. Quem fez essa
+integração foi tal pessoa.
+Tá bom. Então, vamos mostrar
+aqui. Aí, eu mostrar...
+A gente discutia algumas coisas...
+É... E foi mais nesse sentido.
+A gente fazia acompanhamento
+semanais, né? É uma disciplina de
+dois créditos.
+Tem um encontro por semana.
+E...
+E a gente fazia esse
+acompanhamento dos entregáveis,
+né?
+Definia metas, semanais ou
+quinzenais.
+E nos encontros, a gente fazia o
+acompanhamento.
+Todos os alunos apresentavam o
+que foi feito.
+E eu fazia algumas perguntas.
+Tá? Sim. A partir do documentário,
+A eles entregavam...
+A documentação, ela já vinha...
+Poxa, eu vou espirrar.
+Desculpa. Não, sem problema.
+A documentação, como eu
+comentei, da grande maioria dos
+trabalhos,
+ela já veio pronta de Projeto
+Integrado I.
+Sim. Eles chegaram com os
+requisitos prontos, com diagramas,
+com...
+Com a grande maioria dos
+artefatos pronta.
+E a parte arquitetural, no Projeto
+Integrado III, a gente incluiu.
+Mas, mais uma vez. Foi um... Era
+uma documentação bem simples.
+Mas mostrando a estruturação do
+MDVM.
+Como era que isso al ia fazer
+sentido dentro do projeto deles.
+Mas, teve também. Foi um dos
+entregáveis.
+Apresentação no final para a
+turma, teve?
+Apresentação no final... Eu,
+geralmente,
+no Projeto Integrado, eu vou aqui
+fazer uma análise 360,
+né? Eu pego...
+Pego e peço para eles avariarem
+cada membro da turma.
+A gente tem notas individuais.
+Porque, às vezes, a gente tem
+alunos que são mais participativos
+e outros que ficam mais esperando
+pelo coleguinha, né? Sim.
+Exato. Al, para a gente ser justo na
+avaliação,
+aí, geralmente, eu aplico.
+Entendi.
+Hum... Deixa eu ver aqui.
+Eu só vi, assim, alguma coisa de
+retrabalho no final.
+Porque, aquela parte que eu
+expliquei,
+né? A parte do time entre as
+disciplinas.
+Isso poderia acontecer alguma
+parte de retrabalho,
+assim, durante os projetos?
+Principalmente no final, né?
+Eles podiam voltar ali com o
+assunto que ele estudou só depois.
+Tinha essa parte, assim, no PIS 3?
+Ou 2?
+Olha,
+eu não percebi muito retrabalho.
+Não, Eu não percebi tanto
+retrabalho, não.
+É porque o Marlos só teve, assim,
+uma comunicação com os
+professores. O que eu percebi um
+pouco... O Foi assim.
+Boa parte dos trabalhos do Projeto
+Integrado, todos,
+né? A tinha o papel do cliente.
+Alguém fazendo o papel do cliente.
+Então, naqueles trabalhos, enfim,
+os
+alunos chegaram no Projeto
+Integrado 3 com um tema novo.
+Teve o caso, entendeu? O requisito
+não chegou tão amadurecido.
+Eles tiveram que levantar requisito
+e me entregar ao longo do
+semestre.
+Requisitos que não já... Que não
+estavam previamente escritos.
+E aí, nesse caso,
+a gente teve uma situação no
+Equipe, que eu lembro bem, em
+que eles tiveram dificuldade,
+por conta do cliente, de fechar a
+implementação de alguns
+requisitos.
+Porque era um contexto de um
+aplicativo
+para ensino de cardiologia. Então,
+primeiro eles tiveram uma
+dificuldade no...
+Na representação, no uso de um
+componente. Porque eles... O
+pessoal da...
+O cliente queria uma
+representação em 3D do coração.
+Que eles pudessem ver o coração
+em todos os lados,
+ver por frente...
+Aí eles demoraram um pouquinho,
+mas conseguiram fazer. Al cumpriu.
+E depois, ou mais por final, tinha
+uma funcionalidade
+que era tipo um quiz dentro do
+aplicativo.
+E esse quiz, os alunos
+implementaram a funcionalidade.
+O quiz.
+Só que, para ter o quiz, tem que ter
+as perguntas
+e as respostas corretas.
+E aí, para ter as perguntas e as
+respostas corretas,
+eles precisavam dos clientes lá,
+que eram os alunos
+de uma liga dessas, de Cardiologia
+da UFC.
+Então, esse pessoal, no final do
+semestre, estava meio que
+indisponível.
+Então, eles tinham já um conjunto
+de algumas perguntas e acabaram
+colocando.
+Então, eu não... Não foi bem
+retrabalho. Mas...
+Acho que foi uma dificuldade
+relacionada à elicitação do
+requisito.
+Uhum. Uma dificuldade
+relacionada
+à elicitação do requisito para eles
+conseguirem fechar a
+implementação disso dal.
+Para ter o aplicativo OK.
+Por mais que foi uma dificuldade
+de comunicação com o cliente, né?
+Cliente indisponível.
+Foi. Foi. E aí, se eles tivessem já
+chegado com os requisitos,
+com essa lista de questões,
+eles não teriam tido esse
+problema, né? Sim, desde o
+começo.
+Sim. Bom, agora eu vou para as
+últimas duas perguntas.
+É só sobre possibilidade de
+melhoria mesmo. Que mudanças
+na organização curricular,
+ou no planejamento entre os
+docentes, ou nas práticas
+pedagógicas, poderia melhorar
+essa integração entre as
+disciplinas e a experiência de
+aprendizagem dos estudantes?
+Porque, por exemplo, o
+planejamento entre os docentes,
+ela não está no PPC, né? Alguns
+professores fazem isso porque
+acham que é interessante. E é
+interessante, né?
+Por exemplo, eu entrevistei vários
+professores que deram PIS
+e acho que só o senhor e outro que
+fazem esse planejamento
+em conjunto com as outras
+matérias. É.
+Acho que é uma boa prática, né?
+Fazer esse contato inicial no
+começo do semestre.
+E, conforme eu comentei,
+ao longo do semestre ir aliando
+com os alunos. Fica mais prático.
+Então, acho
+que seria, no contexto do seu
+trabalho,
+seria uma recomendação de uma
+boa prática.
+Para os professores que ficarem
+alocados
+em projeto integrado, de fazer esse
+contato inicial com o professor da
+disciplina correlata,
+né? Que é com requisito.
+Tentar fazer alguns alinhamentos
+no início do semestre.
+É um
+contato que eu acho que não
+considero muito burocrático ou
+demorado.
+Pode ser algo meio pontual.
+Sim. E que
+pode trazer benefícios ao longo do
+semestre, né? Sim.
+De repente, a nível de
+funcionalidade, se
+o SIGAR permitisse algum
+compartilhamento
+de plano de disciplina entre as
+disciplinas correlatas,
+isso já ficaria mais fácil e
+operacionalizado
+de uma maneira que não
+dependesse de
+uma comunicação
+pontual.
+E voluntária dos docentes que
+estivessem ministrando.
+Isso já seria algo meio que
+automático, né? Coisa ideal.
+Se tivesse o plano da disciplina,
+alguma ferramenta dessa de
+suporte acadêmico...
+Cronograma, né?
+De cada assunto, para saber o
+timing. Isso. O plano da disciplina,
+aquele do começo do semestre,
+ele é exatamente isso.
+Então, as disciplinas que são com
+requisitos poderiam compartilhar
+os planos.
+E a atualização desses planos entre
+si.
+Eu acho que isso facilitaria um
+pouco, né? Sim.
+Eu não lembro qual... A pergunta
+era um pouco mais comprida,
+né? O que é poderia ajudar, o que
+era mais...
+É. Organização do currículo,
+né? Planejamento entre os
+docentes ou nas práticas
+pedagógicas.
+A organização do currículo, eu
+acho, assim...
+É lógico
+que se o aluno conseguisse
+chegar... A gente tem dois cenários
+possíveis.
+Eu já passei pelos dois em...
+Nos projetos integrados. E esse é o
+que é no mesmo semestre.
+O aluno vai aprendendo e já vai
+praticando aqui.
+Isso aí tem vantagens e tem
+desvantagens.
+A vantagem principal é que não dá
+até para o aluno esquecer.
+Ele está aprendendo aqui, ele já
+vai...
+Ou na prática ele tem um
+professor de web ou de mobile,
+que se ele tiver uma dúvida,
+ele chega para o professor da
+disciplina e consegue...
+Explorar, né? O que é que ele
+recomenda que seja usado.
+Dentre as opções que ele está
+administrando durante aquele
+semestre.
+E isso é uma vantagem.
+Que eu vejo.
+Ao mesmo tempo, tem esse trade-
+off de você...
+Não chegar no início do semestre
+conhecendo todos os recursos
+web
+ou todos os recursos mobile.
+O que pode limitar um pouco. E
+exige um planejamento de
+implementação.
+Que torne viável.
+Que o aluno vai implementar na
+medida que ele vai vendo os
+conceitos.
+Então, um cenário ou outro, sabe?
+Tem vantagens e desvantagens.
+Nesse semestre eu estou com o
+projeto integrado em CC.
+Que é o aluno ver o web antes
+e depois ele vai para a disciplina
+para praticar.
+Então... Deixa eu ver que os alunos
+têm mais engajamento.
+Engajamento. Tipo...
+Porque eles já vêm com a bagagem
+antes. E depois pegam piso.
+Só vê que eles esqueceram ou eles
+já estão no embalo.
+Percebi. Não percebo não. Essa
+perda de conceitos não.
+Percebo a continuidade.
+E aí quando é dessa forma...
+Esse semestre eu até comecei a...
+Porque assim...
+Um dos grandes pontos hoje. Você
+falou também de... De
+tática. Enfim...
+Pedagógica da disciplina.
+Eu acho que um grande desafio
+hoje. De dar docência.
+Não só do projeto integrado 3. Mas
+do TCC.
+Enfim... De tudo que a gente faz.
+É a questão do uso de LLMs.
+Que pode ser um grande trunfo
+para o aluno.
+Ou pode ser um grande vilão.
+Então o maior ponto hoje em dia
+para a gente pensar.
+E também na disciplina de projeto
+integrado. Nas disciplinas.
+É a questão dos LLMS.
+Porque muitas vezes os alunos
+optam por usar LLMs.
+Não tem como fugir mais. É. Não
+tem como fugir.
+Só a gente tem que ponderar essa
+questão do aprendizado.
+Se eu só uso LLM.
+Que gera tudo. Como é vai ter
+aprendizado. E vice-versa.
+Então é algo que é bem... É uma
+linha tênue.
+É. Quase não tem como fugir.
+E a gente também ao mesmo
+tempo. Não pode.
+Impedir que o aluno use. Porque a
+realidade do desenvolvimento das
+empresas também é essa.
+Então a gente tem que tentar ir
+dosando.
+Até que ponto.
+Ou como usar. Ou não sei. De
+repente definir alguma política.
+Que use do LLM no contexto do
+projeto integrado.
+Esse semestre.
+Nos projetos integrados de
+engenharia de software.
+Eu não tive tanto esse problema.
+Porque na época.
+Já está com o tempinho. E os LLMs
+não estavam tão.
+Avançados. Avançados.com
+resultados tão bons como hoje.
+Mas esse semestre. Em projetos
+integrados de CC.
+É uma realidade. Então.
+Eu levei algumas orientações para
+os alunos.
+Inclusive a gente está fazendo um
+estudo lá.
+Envolvendo espectrismo de
+software de developer.
+Não é essa. É em CC. Mas no
+começo da disciplina.
+Eu já dei recomendações para os
+alunos. De uso de LLM.
+Na sprint 1, 2 e 3. Dividiu as
+entregas em 3 sprints.
+De código. Teve a parte de
+requisito.
+Teve a parte lá. Eles não chegam
+com requisito.
+Não chegam. Então a gente tem
+que fazer tudo do zero.
+Então a gente definiu 3 sprints. De
+código.
+E aí. Eu especifiquei.
+Como era que eu queria que eles
+usassem LLMs.
+Em cada sprint dessa. A primeira.
+Era livremente. Sugeri para ajudar.
+Para tirar alguma dúvida. Algum
+autocomplete. Alguma coisa do
+tipo.
+Nas outras duas sprints.
+A gente usou. Alinhado a
+espectrismo em software de
+developer.
+E aí. Mesmo assim. Eles tiveram
+que. Colocar a mão no código.
+Para fazer. Algumas
+implementações. Que o
+espectrismo não.
+Não fez a contenda. Então eles
+tiveram que fazer algumas
+modificações.
+Bom. É isso. Eu acho que esse é um
+dos desafios.
+Eu não sei se era a próxima
+pergunta. Que eu estou
+participando.
+É. Acho que é. A próxima pergunta.
+É quase a coisa que essa. É só para
+saber.
+Se existe algum aspecto. Da sua
+experiência. Nos PIS. Que seja
+importante.
+Para essa pesquisa. E que não foi
+abordada ainda. Nessas perguntas.
+Acho que deu para.
+É. Eu acho que eu falei tanto.
+Pelo menos. É. Eu recordo agora.
+Eu recordo. Muito bem. Agora não.
+Eu
+recordo.
+Assim. Só um comentário geral.
+Eu acho. Que a disciplina. De
+programa integrado.
+Ela. É uma disciplina. Um pouco
+diferente.
+Das disciplinas. Tradicionais. Que a
+gente tem. Convencionais.
+Eu acho. Que esse é um ponto. A
+gente destacar.
+E que. Ela traz. Um ganho. Muito
+grande. Para o aluno.
+Não é. Ela traz. Uma experiência.
+Prática.
+E.
+Eu acho. Que aluno. Isso é. A gente
+consegue perceber.
+Que o aluno. Chega no final do
+semestre. Que ele cumpriu.
+Direitinho.
+O que é. A disciplina. Que. Que
+propõe. Que o professor trouxe.
+Ele chega. No final do semestre.
+Faz amadurecer.
+Profissionalmente. Do que no
+início.
+E aí. Eu digo. Amadurecer. Não é só.
+De conceitos.
+De desenvolvimento. De
+conceitos. Pontuais. De uma
+tecnologia.
+Mas é. De entendimento. Do
+desenvolvimento. De um projeto.
+Maior.
+É diferente. Do.
+Da maioria. Dos. Trabalhos finais.
+De disciplina
+Até o momento. Né. Sim. Eu
+percebo.
+Essa diferença. Por exemplo. Dos
+trabalhos. De geófilo. A disciplina.
+Que ministro.
+Administrei. A área. De requisitos.
+E. No projeto. Integrado. A
+percepção. Que eu tenho. É essa.
+Né. Eles têm. Que lidar. Ali. O
+projeto.
+Primeiro. Que eles têm. Mais
+tempo.
+Projeto final. De uma disciplina.
+Até. Pelo tempo. Eles têm
+condições. De desenvolver. Um
+trabalho. Bem maior.
+E conseguem. Chegar. No final. Do
+semestre. Um. Produto.
+Finalizado. Né. Então. Eu acho. Que
+isso. É gratificante.
+Até. Para os alunos.
+É. Acho. Até. Que os. Outros
+cursos.
+Deveriam. Até.
+Olhar. Mais. Para essa. Experiência.
+Boa. Dos cursos. Que têm. Projeto.
+Integrado.
+Porque. Por exemplo. Em CC. A
+gente. Só tem. Um projeto.
+Integrado.
+Em design. Eu acho. Que tem. Mais.
+De um. Tem. Vários.
+Igual. A essa. Tem. Quatro. Quatro.
+Então. Tem. Um a mais. Só que. Lá.
+Eles. Não. São.
+É.
+Se. Acho. Não. Tem. É. Se. Não.
+Tem. Poderia. Ter.
+Poderia. Ter. Alguma. Sugestão.
+Boa.
+Tem. Projeto. Integrado. Em. SI.
+Deveria. Ter.
+É. Senta.
+Em. Contato. Ali. Com. Cliente.
+Real. No. Mercado.
+É. Eu. Acho. Um. Outro. Ponto.
+Também. É. Que. Projeto.
+Integrado. É. Não. Recorda. Agora.
+De. Corpo.
+A. Coloca. Até. Onde. O. Semestre.
+Integrado. É. Mas.
+Salvo. Engano. Ele. Vai. Até. Um.
+Semestre. Antes. De. Estágio.
+É. O.
+Projeto. Integrado. A. Ideia. É. Essa.
+Lição.
+Preparatório. Para. O. Estágio.
+Estágio. Aluno. Do.
+Curso. Quando. Ele. Termina. O.
+Projeto. Integrado. Três.
+Aí. Ele. Já. Passou. Por. Já. Passou.
+Por. Requisito. Já. Passou. Por.
+Desenvolvimento. Já. Passou.
+O. O. Perú. O. Completo. Já. Teve.
+Projetos. Emprego. Web. Mobile. Aí.
+Ele. Chega. Bem. Amadurecido.
+Mas. Isso. Aí. É. Outro. Ponto. De.
+Vista. Que. Talvez.
+Eu. Sei. Talvez. Não. Seja. Público.
+Alvo. Seu. Estudo.
+Mas. Um. Professor.
+Orientador. De. Estádio. Talvez.
+Consiga. Trazer. Algum. Site.
+E.
+No. Perfil. Os. Alunos. Que.
+Acabam. Chegando. Lá. Estádio.
+O. Formação. Diferente. Mas. Em.
+Comparação. Com. Aluno. Que.
+Não.
+Tem. Uma. Formação. De. Projeto.
+Integrado. O. Tem. Uma. Por.
+Exemplo. C. C. S. I. Comparar. Com.
+S.
+Percepção. Eu. Não. Tenho. Essa.
+Percepção. Porque.
+Faz. Muito. Tempo. Que. Eu. Era.
+Responsável. Por. Estar. No.
+Campo. Faz. Um. Período. Há.
+Muito. Tempo. Atrás.
+Aí. Mas. Não. Tem. Projeto.
+Integrado. Então. Não. Tem. Como.
+Te. Dar.
+Essa. Análise. Não. Tem. Como.
+Trazer. Esse.
+Comparativo. Minha. Percepção.
+Sobre. Isso.
+Mas. O. Que. Imagina. Que. Que.
+Fazem. Projeto. Integrado. Tem.
+Uma. Maturidade.
+Chegam Com Uma Maturidade
+Maior. No. Estágio. Sim. É.
+Só. Não. Sei. Se. Serviria. Para. O.
+TCC. Poderia. Servir. Para. Futuros.
+Projetos. Futuros. TCC. Porque. Eu.
+Estou. Estudando. Mais. Um.
+Estudo. De. Caso.
+Em. S.
+Entendeu.
+O. Renho. É. Isso. Obrigado. Viu.
+Tranquilo.
+Vou. Sobrar.
